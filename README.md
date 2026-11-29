@@ -88,7 +88,16 @@ Cada concurso é uma pasta com o identificador do padrão de nome (`louveira-pro
    Configurar login por código de e-mail (One-time PIN), sessão de 30 dias e a política "Allow" com a lista de e-mails das alunas. **Não** proteger a raiz, `/louveira`, `/privacidade`, `/termos` nem `/aberto`.
    - Em *Settings* do Pages, ligar o Access também nas *preview deployments*.
 6. **Hubla:** o link de acesso do produto e a mensagem de boas-vindas apontam para `https://curso.efetiveconcursos.com.br`.
-7. **Webhook Hubla → Access (quinta, 26/11):** Worker que recebe a venda (`x-hubla-token`), põe o e-mail na lista do Access e tira no reembolso ou chargeback. Enquanto não existir, liberar o e-mail à mão na lista do Access.
+7. **Aviso de venda por e-mail (29/11):** a Hubla só avisa a venda por push no app. O Worker [workers/hubla/](workers/hubla/) recebe o webhook, confere o `x-hubla-token` e manda um e-mail ("Nova venda: liberar fulana@... no Access"; no reembolso, "remover"). Com o aviso, o Tiago libera o e-mail à mão na lista do Access. Testado em `tests/hubla.test.js`.
+   ```bash
+   cd workers/hubla
+   npx wrangler deploy                    # publica em efetive-hubla.<conta>.workers.dev
+   npx wrangler secret put HUBLA_TOKEN    # token da aba Autenticação do webhook na Hubla
+   npx wrangler secret put AVISO_PARA     # caixa verificada no Email Routing (várias: separar por vírgula)
+   ```
+   - Na Hubla: Integrações > Webhooks > Adicionar regra, com a URL do Worker, os eventos **Pagamento da fatura realizado** e **Fatura reembolsada** e o modo **Integração recomendada**.
+   - O remetente `avisos@efetiveconcursos.com.br` não precisa existir como caixa. O destino precisa estar verificado em Email Routing > Destination addresses.
+   - **Próximo passo (liberação automática):** em `tratar`, chamar a API do Access para pôr o e-mail na política na venda e tirar no reembolso.
 8. Rodar `npm run teste:navegador` e fazer o teste com 2 ou 3 professoras "não do computador".
 
 ## Fica para depois

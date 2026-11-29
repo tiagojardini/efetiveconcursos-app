@@ -1,0 +1,18 @@
+# Worker do aviso de venda da Hubla. Deploy separado do Pages:
+#   cd workers/hubla && npx wrangler deploy
+# Segredos (não ficam no git):
+#   npx wrangler secret put HUBLA_TOKEN   # token da aba Autenticação do webhook na Hubla
+#   npx wrangler secret put AVISO_PARA    # caixa verificada no Email Routing; várias separadas por vírgula
+name = "efetive-hubla"
+main = "index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+# Envio pelo Email Routing: só entrega para caixas verificadas em
+# Email Routing > Destination addresses.
+[[send_email]]
+name = "AVISO"
+
+[vars]
+AVISO_DE = "avisos@efetiveconcursos.com.br"
+ACCESS_URL = "https://one.dash.cloudflare.com/"
