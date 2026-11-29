@@ -39,7 +39,7 @@
     <h2>Gostou? O curso completo segue esse formato até a prova.</h2>
     <p>São 30 aulas no seu ritmo: você escolhe quando começa e em que dias estuda, e o plano mostra o que estudar hoje. Tem quiz no formato da banca em toda aula, revisão pelos seus erros e 3 simulados completos na reta final.</p>
     <a class="btn prim" data-checkout href="#">Quero o curso completo</a>
-    <a class="btn sec" data-whatsapp href="#">Tenho uma dúvida</a>
+    <a class="btn sec" data-duvida href="mailto:contato@efetiveconcursos.com.br">Tenho uma dúvida</a>
   </section>
 
   <footer class="legal">Material de uso individual. É proibido reproduzir, revender ou compartilhar este conteúdo, no todo ou em parte (Lei 9.610/1998). Vídeos de terceiros são exibidos a partir dos canais oficiais de seus autores.<br><a href="/privacidade/">Privacidade</a> · <a href="/termos/">Termos de uso</a></footer>
@@ -47,7 +47,7 @@
 
 <div class="venda"><div class="in">
   <a class="btn prim" data-checkout href="#">Quero o curso completo</a>
-  <a class="btn sec zap" data-whatsapp href="#" aria-label="Tirar dúvida pelo WhatsApp">Dúvida?</a>
+  <a class="btn sec zap" data-duvida href="mailto:contato@efetiveconcursos.com.br" aria-label="Tirar dúvida por e-mail">Dúvida?</a>
 </div></div>
 
 <script type="module">
@@ -56,19 +56,17 @@ import { criarStore, carregarAula, montarAula } from "/assets/aula.js";
 const ID = document.body.dataset.concurso;
 const store = criarStore(`efetive:${ID}:amostra:`);
 const cfg = await (await fetch(`/aberto/${ID}/concurso.json`)).json();
-const zap = (texto) => cfg.venda.whatsapp
-  ? `https://wa.me/${cfg.venda.whatsapp}?text=${encodeURIComponent(texto)}`
-  : null;
+// Sem WhatsApp no teste (29/11): dúvida por e-mail ao contato@ e a resposta
+// do "O que falta" vai para o Worker, que a manda por e-mail (venda.resposta).
+const CONTATO = "contato@efetiveconcursos.com.br";
 
 // Links de compra e de dúvida (preencher "venda" no concurso.json).
 document.querySelectorAll("[data-checkout]").forEach((a) => {
   if (cfg.venda.checkout) a.href = cfg.venda.checkout;
   else { a.setAttribute("aria-disabled", "true"); a.textContent = "Link de compra em breve"; a.addEventListener("click", (e) => e.preventDefault()); }
 });
-document.querySelectorAll("[data-whatsapp]").forEach((a) => {
-  const url = zap(`Oi! Fiz a Aula 1 do ${cfg.nomeVenda} e tenho uma dúvida:`);
-  if (url) { a.href = url; a.target = "_blank"; a.rel = "noopener"; }
-  else a.hidden = true;
+document.querySelectorAll("[data-duvida]").forEach((a) => {
+  a.href = `mailto:${CONTATO}?subject=${encodeURIComponent(`Dúvida sobre o ${cfg.nomeVenda}`)}&body=${encodeURIComponent("Oi! Fiz a Aula 1 e tenho uma dúvida:\n\n")}`;
 });
 
 const caixa = document.getElementById("aula");
@@ -80,18 +78,36 @@ try {
     aoResponderQuiz: () => `<div class="cartao" style="margin-top:14px;box-shadow:none;border:1.5px solid var(--borda)">
         <label class="campo"><span>O que falta para você fazer o curso completo?</span>
         <textarea id="falta" rows="3" maxlength="500" placeholder="Pode ser sincera: preço, tempo, dúvida sobre o conteúdo…"></textarea></label>
-        <button class="btn sec" id="enviar-falta" type="button">Enviar pelo WhatsApp</button></div>`,
+        <input type="text" id="falta-site" name="site" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+        <button class="btn sec" id="enviar-falta" type="button">Enviar</button>
+        <p class="muted" id="falta-status" role="status" style="margin-top:8px"></p></div>`,
   });
 } catch (e) {
   caixa.innerHTML = `<div class="cartao"><p>Não conseguimos abrir a aula. Confira a internet e recarregue a página.</p></div>`;
 }
 
-document.addEventListener("click", (e) => {
-  if (!e.target.closest("#enviar-falta")) return;
-  const t = document.getElementById("falta").value.trim();
-  const url = zap(`Fiz a Aula 1 do ${cfg.nomeVenda}. O que falta para eu fazer o curso completo: ${t || "(não escrevi)"}`);
-  if (url) window.open(url, "_blank", "noopener");
-  else alert("Obrigada! O canal de resposta entra em breve.");
+document.addEventListener("click", async (e) => {
+  const botao = e.target.closest("#enviar-falta");
+  if (!botao) return;
+  const status = document.getElementById("falta-status");
+  const texto = document.getElementById("falta").value.trim();
+  if (!texto) { status.textContent = "Escreva sua resposta antes de enviar."; return; }
+  botao.disabled = true;
+  status.textContent = "Enviando…";
+  try {
+    const r = await fetch(cfg.venda.resposta, {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ concurso: cfg.nomeVenda, texto, site: document.getElementById("falta-site").value }),
+    });
+    if (!r.ok) throw new Error(String(r.status));
+    document.getElementById("falta").disabled = true;
+    botao.hidden = true;
+    status.textContent = "Obrigada! Recebemos sua resposta.";
+  } catch {
+    botao.disabled = false;
+    status.innerHTML = `Não conseguimos enviar agora. Tente de novo em instantes ou escreva para <a href="mailto:${CONTATO}">${CONTATO}</a>.`;
+  }
 });
 </script>
 </body>
