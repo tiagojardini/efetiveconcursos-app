@@ -76,7 +76,8 @@ const ID = document.body.dataset.concurso;
 const store = criarStore(`efetive:${ID}:amostra:`);
 const cfg = await (await fetch(`/aberto/${ID}/concurso.json`)).json();
 // Pixel da Meta (venda.pixel): PageView ao abrir, ViewContent ao ver a oferta,
-// InitiateCheckout no "Quero o curso", Lead na dúvida enviada.
+// AddToCart no "Quero o curso" (o InitiateCheckout vem do checkout da Hubla;
+// repetir aqui contaria em dobro), Lead na dúvida enviada.
 const produto = { content_name: cfg.nomeVenda, content_ids: [ID], content_type: "product", currency: "BRL" };
 ligarPixel(cfg.venda.pixel);
 marcarAoVer(document.getElementById("oferta"), "ViewContent", produto);
@@ -112,7 +113,7 @@ const comRastreio = (url) => {
 document.querySelectorAll("[data-checkout]").forEach((a) => {
   if (cfg.venda.checkout) {
     a.href = comRastreio(cfg.venda.checkout);
-    a.addEventListener("click", () => marcar("InitiateCheckout", produto));
+    a.addEventListener("click", () => marcar("AddToCart", produto));
   } else { a.setAttribute("aria-disabled", "true"); a.textContent = "Link de compra em breve"; a.addEventListener("click", (e) => e.preventDefault()); }
 });
 // Caixa "Dúvida?": texto + e-mail para resposta, enviados sem sair da página.
