@@ -69,11 +69,17 @@
 <script type="module">
 import { criarStore, carregarAula, montarAula } from "/assets/aula.js";
 import { preencherEmpresa } from "/assets/empresa.js";
+import { ligarPixel, marcar, marcarAoVer } from "/assets/pixel.js";
 preencherEmpresa();
 
 const ID = document.body.dataset.concurso;
 const store = criarStore(`efetive:${ID}:amostra:`);
 const cfg = await (await fetch(`/aberto/${ID}/concurso.json`)).json();
+// Pixel da Meta (venda.pixel): PageView ao abrir, ViewContent ao ver a oferta,
+// InitiateCheckout no "Quero o curso", Lead na dúvida enviada.
+const produto = { content_name: cfg.nomeVenda, content_ids: [ID], content_type: "product", currency: "BRL" };
+ligarPixel(cfg.venda.pixel);
+marcarAoVer(document.getElementById("oferta"), "ViewContent", produto);
 // Sem WhatsApp no teste (29/11). A dúvida (venda.duvida) e a resposta do
 // "O que falta" (venda.resposta) vão para o Worker, que as manda por e-mail.
 // Nada de mailto: no PC ele abria o assistente do Outlook (30/11).
@@ -104,8 +110,10 @@ const comRastreio = (url) => {
 
 // Links de compra e de dúvida (preencher "venda" no concurso.json).
 document.querySelectorAll("[data-checkout]").forEach((a) => {
-  if (cfg.venda.checkout) a.href = comRastreio(cfg.venda.checkout);
-  else { a.setAttribute("aria-disabled", "true"); a.textContent = "Link de compra em breve"; a.addEventListener("click", (e) => e.preventDefault()); }
+  if (cfg.venda.checkout) {
+    a.href = comRastreio(cfg.venda.checkout);
+    a.addEventListener("click", () => marcar("InitiateCheckout", produto));
+  } else { a.setAttribute("aria-disabled", "true"); a.textContent = "Link de compra em breve"; a.addEventListener("click", (e) => e.preventDefault()); }
 });
 // Caixa "Dúvida?": texto + e-mail para resposta, enviados sem sair da página.
 const dlg = document.getElementById("duvida");
@@ -130,6 +138,7 @@ dEnviar.addEventListener("click", async () => {
     await enviarMensagem(cfg.venda.duvida, { texto, email, site: document.getElementById("duvida-site").value });
     dTexto.disabled = dEmail.disabled = true;
     dEnviar.hidden = true;
+    marcar("Lead", produto);
     dStatus.textContent = "Recebemos! Respondemos no seu e-mail em até 1 dia útil.";
   } catch {
     dStatus.textContent = erroEnvio;

@@ -123,6 +123,12 @@ ok(await ev(`!!document.querySelector('.day-art h2')`), "aula grátis carrega a 
 ok(await ev(`document.querySelector('footer.legal').innerText.includes('Efetive Concursos · CNPJ 51.248.829/0001-49') && !/TIXOOM/.test(document.querySelector('footer.legal').innerText)`), "rodapé da aula grátis: nome fantasia + CNPJ, sem razão social");
 ok(await ev(`(()=>{const u=new URL(document.querySelector('[data-checkout]').href);return u.host==='pay.hub.la'&&u.searchParams.get('utm_source')==='meta'&&u.searchParams.get('utm_campaign')==='teste'&&u.searchParams.get('fbclid')==='abc'})()`), "UTMs do anúncio chegam ao link do checkout");
 await foto("09-aula-gratis");
+// Pixel da Meta: desligado com venda.pixel vazio; ligado, marca os eventos (fbq simulado, sem rede).
+const pixelVazio = await ev(`fetch('/aberto/louveira-professor-2027/concurso.json').then(r=>r.json()).then(c=>!c.venda.pixel)`);
+if (pixelVazio) ok(await ev(`typeof window.fbq === 'undefined' && !document.querySelector('script[src*="facebook"]')`), "sem venda.pixel, nada da Meta carrega");
+ok(await ev(`(async()=>{const m=await import('/assets/pixel.js');const ch=[];const antes=window.fbq;window.fbq=(...a)=>ch.push(a);
+  const recusa=m.ligarPixel('abc');const liga=m.ligarPixel('1234567890');m.marcar('InitiateCheckout',{currency:'BRL'});window.fbq=antes;
+  return !recusa&&liga&&ch[0][0]==='init'&&ch[0][1]==='1234567890'&&ch[1][1]==='PageView'&&ch[2][1]==='InitiateCheckout'&&!document.querySelector('script[src*="facebook"]')})()`), "pixel: recusa ID inválido; com ID, init + PageView + InitiateCheckout");
 await ev(`(async()=>{for(let i=0;i<10;i++){const q=document.querySelectorAll('[data-quiz] .q')[i];q.querySelectorAll('.opt')[0].click();await new Promise(r=>setTimeout(r,30));}})()`);
 ok(await ev(`!!document.querySelector('#falta')`), "pergunta 'O que falta' aparece no fim do quiz");
 await ev(`document.querySelector('#falta').scrollIntoView({block:'center'})`); await foto("10-pergunta");
