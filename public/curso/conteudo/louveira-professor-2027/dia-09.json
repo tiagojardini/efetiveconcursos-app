@@ -1,0 +1,207 @@
+{
+ "dia": 9,
+ "titulo": "AEE, Res. 2/2001, Mantoan e pontuação",
+ "passos": [
+  "Ler o Bloco A até o Resumo de 1 minuto",
+  "Assistir ao vídeo-resumo do livro de Mantoan",
+  "Estudar o Bloco B e assistir ao vídeo sobre vírgula",
+  "Revisar os flashcards",
+  "Fazer o quiz de 10 questões"
+ ],
+ "flash": [
+  [
+   "Res. 4/2009: onde e quando ocorre o AEE?",
+   "Prioritariamente na sala de recursos multifuncionais, no turno inverso, sem substituir a classe comum."
+  ],
+  [
+   "Res. 4/2009: público-alvo do AEE.",
+   "Deficiência, transtornos globais do desenvolvimento e altas habilidades/superdotação."
+  ],
+  [
+   "Quem elabora o plano de AEE (Res. 4/2009)?",
+   "O professor de AEE, em articulação com os demais professores e com a família."
+  ],
+  [
+   "O que é a dupla matrícula?",
+   "Matrícula na classe comum e no AEE, contadas em dobro no Fundeb."
+  ],
+  [
+   "Res. 2/2001: a educação especial pode substituir o ensino comum?",
+   "Sim, “em alguns casos”: classes e escolas especiais em caráter extraordinário."
+  ],
+  [
+   "Res. 2/2001: professores capacitados × especializados.",
+   "Capacitados: atuam nas classes comuns. Especializados: formados em educação especial, atuam no apoio."
+  ],
+  [
+   "Mantoan: integração × inclusão.",
+   "Integração: parcial, condicionada, sistema em cascata, o aluno se adapta. Inclusão: total, incondicional, a escola muda."
+  ],
+  [
+   "Mantoan sobre currículo adaptado.",
+   "Não é o caminho: ensinar a turma toda, diversificando atividades sem separar o aluno com deficiência."
+  ],
+  [
+   "Vírgula entre sujeito e verbo.",
+   "Proibida, mesmo com sujeito longo."
+  ],
+  [
+   "Oração adjetiva restritiva × explicativa.",
+   "Restritiva: sem vírgula, restringe (só alguns). Explicativa: entre vírgulas, generaliza (todos)."
+  ]
+ ],
+ "quiz": [
+  {
+   "s": "De acordo com a Resolução CNE/CEB 4/2009, o atendimento educacional especializado:",
+   "o": [
+    "é realizado prioritariamente na sala de recursos multifuncionais da própria escola ou de outra escola, no turno inverso da escolarização, não sendo substitutivo às classes comuns.",
+    "substitui a classe comum para os alunos com deficiência intelectual.",
+    "deve ocorrer no mesmo turno das aulas, retirando o aluno da sala comum.",
+    "é oferecido exclusivamente em escolas especiais.",
+    "dispensa a articulação com os professores da sala comum."
+   ],
+   "a": 0,
+   "e": "Art. 5º da Resolução 4/2009."
+  },
+  {
+   "s": "Segundo a Resolução CNE/CEB 4/2009, a elaboração e a execução do plano de AEE são de competência:",
+   "o": [
+    "da direção da escola, exclusivamente.",
+    "do médico responsável pelo aluno.",
+    "dos professores que atuam na sala de recursos multifuncionais ou nos centros de AEE, em articulação com os demais professores do ensino regular, com a participação das famílias.",
+    "do Conselho Tutelar.",
+    "da Secretaria Municipal de Saúde."
+   ],
+   "a": 2,
+   "e": "Art. 9º da Resolução 4/2009."
+  },
+  {
+   "s": "São atribuições do professor do AEE previstas no art. 13 da Resolução CNE/CEB 4/2009, exceto:",
+   "o": [
+    "ensinar e usar a tecnologia assistiva de forma a ampliar habilidades funcionais dos alunos.",
+    "estabelecer articulação com os professores da sala de aula comum.",
+    "orientar professores e famílias sobre os recursos pedagógicos e de acessibilidade utilizados pelo aluno.",
+    "substituir o professor da sala comum nas aulas regulares dos alunos com deficiência.",
+    "organizar o tipo e o número de atendimentos aos alunos na sala de recursos multifuncionais."
+   ],
+   "a": 3,
+   "e": "O professor de AEE não substitui o professor da classe comum: o AEE é complementar ou suplementar e acontece no turno inverso."
+  },
+  {
+   "s": "Segundo a Resolução CNE/CEB 2/2001, a educação especial, como modalidade da educação escolar, deve assegurar recursos e serviços educacionais especiais organizados para:",
+   "o": [
+    "exclusivamente substituir os serviços educacionais comuns.",
+    "apoiar, complementar, suplementar e, em alguns casos, substituir os serviços educacionais comuns.",
+    "apenas suplementar o ensino de alunos com altas habilidades.",
+    "oferecer atendimento clínico aos alunos.",
+    "substituir a escola regular em todos os casos de deficiência."
+   ],
+   "a": 1,
+   "e": "Art. 3º da Resolução 2/2001. A possibilidade de substituir em alguns casos é marca dessa norma, anterior à política de 2008."
+  },
+  {
+   "s": "De acordo com a Resolução CNE/CEB 2/2001, as classes especiais podem ser criadas:",
+   "o": [
+    "como regra para todos os alunos com deficiência.",
+    "sem necessidade de previsão no projeto pedagógico.",
+    "somente em escolas particulares.",
+    "para alunos com altas habilidades, como forma de aceleração.",
+    "em caráter extraordinário e transitório, para alunos que apresentem dificuldades acentuadas e demandem ajudas intensas e contínuas."
+   ],
+   "a": 4,
+   "e": "Art. 9º da Resolução 2/2001."
+  },
+  {
+   "s": "Para Maria Teresa Eglér Mantoan, a diferença entre integração e inclusão está em que:",
+   "o": [
+    "na integração, a escola se transforma para receber todos; na inclusão, o aluno se adapta à escola.",
+    "na integração, a inserção é parcial e condicionada, e o aluno circula entre serviços, como numa cascata; na inclusão, a inserção é total e incondicional, e a escola muda para atender a todos.",
+    "integração e inclusão são sinônimos.",
+    "a inclusão vale apenas para alunos com deficiência física.",
+    "a integração dispensa a escola especial, e a inclusão a exige."
+   ],
+   "a": 1,
+   "e": "É a distinção central do livro: o sistema em cascata da integração e a mudança da escola na inclusão."
+  },
+  {
+   "s": "Assinale a alternativa corretamente pontuada:",
+   "o": [
+    "Os professores, da escola municipal participaram da formação.",
+    "Os professores da escola municipal participaram, da formação.",
+    "Os professores da escola municipal participaram da formação, e, das reuniões.",
+    "No último sábado, os professores da escola municipal participaram da formação.",
+    "Os, professores da escola municipal participaram da formação."
+   ],
+   "a": 3,
+   "e": "Adjunto adverbial deslocado para o início pode vir seguido de vírgula. Nas outras, a vírgula separa sujeito e verbo, verbo e complemento, ou partes que não podem ser separadas."
+  },
+  {
+   "s": "Compare: (1) “Os alunos que fizeram a tarefa ganharam um ponto.” (2) “Os alunos, que fizeram a tarefa, ganharam um ponto.” É correto afirmar que:",
+   "o": [
+    "em (1), apenas os alunos que fizeram a tarefa ganharam o ponto; em (2), todos os alunos fizeram a tarefa e ganharam o ponto.",
+    "em (1), todos os alunos fizeram a tarefa; em (2), apenas alguns.",
+    "as duas frases têm o mesmo sentido.",
+    "a frase (2) está incorreta, pois não se usa vírgula antes de “que”.",
+    "a frase (1) está incorreta, pois falta vírgula antes de “que”."
+   ],
+   "a": 0,
+   "e": "(1) tem oração adjetiva restritiva (só alguns); (2) tem explicativa (todos). As duas estão corretas, com sentidos diferentes."
+  },
+  {
+   "s": "A vírgula foi empregada para indicar a omissão de um verbo em:",
+   "o": [
+    "Louveira, 24 de janeiro de 2027.",
+    "Alunos, guardem o material.",
+    "Eu prefiro Português; ela, Matemática.",
+    "Estudou muito, mas não passou.",
+    "Trouxe lápis, borracha e régua."
+   ],
+   "a": 2,
+   "e": "Em “ela, Matemática”, a vírgula marca a omissão do verbo “prefere” (zeugma)."
+  },
+  {
+   "s": "No trecho “Mantoan, pesquisadora da Unicamp, defende a inclusão total”, as vírgulas isolam:",
+   "o": [
+    "um vocativo.",
+    "uma conjunção intercalada.",
+    "um adjunto adverbial deslocado.",
+    "uma oração adjetiva restritiva.",
+    "um aposto explicativo."
+   ],
+   "a": 4,
+   "e": "“Pesquisadora da Unicamp” explica quem é Mantoan: aposto explicativo, sempre entre vírgulas."
+  }
+ ],
+ "checks": {
+  "c20": {
+   "s": "Pare e responda: segundo a Resolução CNE/CEB 4/2009, o AEE é realizado prioritariamente",
+   "o": [
+    "na classe comum, no mesmo horário das aulas",
+    "na sala de recursos multifuncionais, no turno inverso da escolarização",
+    "em escolas especiais, em substituição ao ensino regular"
+   ],
+   "a": 1,
+   "e": "Art. 5º: sala de recursos multifuncionais, no turno inverso, sem substituir a classe comum."
+  },
+  "c21": {
+   "s": "Pare e responda: para Mantoan, na inclusão",
+   "o": [
+    "o aluno precisa se adaptar à escola para nela permanecer",
+    "a escola se transforma para atender a todos, sem condições",
+    "o aluno circula entre classe especial e comum conforme seu rendimento"
+   ],
+   "a": 1,
+   "e": "Inclusão é inserção total e incondicional: quem muda é a escola. A primeira e a terceira alternativas descrevem a integração (sistema em cascata)."
+  },
+  "c22": {
+   "s": "Pare e responda: qual frase está pontuada corretamente?",
+   "o": [
+    "Os alunos do 5º ano, apresentaram o projeto.",
+    "Os alunos do 5º ano apresentaram, o projeto aos pais.",
+    "Os alunos do 5º ano apresentaram o projeto aos pais."
+   ],
+   "a": 2,
+   "e": "Não se separa o sujeito do verbo nem o verbo do complemento."
+  }
+ }
+}

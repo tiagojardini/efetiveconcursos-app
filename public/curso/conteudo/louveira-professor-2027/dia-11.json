@@ -1,0 +1,205 @@
+{
+ "dia": 11,
+ "titulo": "Zabala e Arnau, Filatro e conjunções",
+ "passos": [
+  "Ler Zabala e Arnau até os dez métodos",
+  "Ler Filatro e assistir ao vídeo sobre as teorias",
+  "Estudar o Bloco B e assistir ao vídeo sobre conjunções",
+  "Revisar os flashcards",
+  "Fazer o quiz de 10 questões"
+ ],
+ "flash": [
+  [
+   "Competência (Zabala e Arnau).",
+   "Intervir de forma eficaz nos âmbitos da vida, mobilizando de forma inter-relacionada componentes atitudinais, procedimentais e conceituais."
+  ],
+  [
+   "Os passos da ação competente.",
+   "Analisar a situação, identificar os problemas, selecionar o esquema de atuação, aplicá-lo com flexibilidade."
+  ],
+  [
+   "Dimensões das competências.",
+   "Social, interpessoal, pessoal e profissional."
+  ],
+  [
+   "Os dez métodos (Zabala e Arnau).",
+   "Projetos, centros de interesse, pesquisa do meio, projetos de trabalho globais, estudo de caso, ABP, role-playing, simulação, aprendizagem-serviço, aprendizagem produtiva."
+  ],
+  [
+   "Centros de interesse: autor e fases.",
+   "Decroly: observação, associação e expressão."
+  ],
+  [
+   "Behaviorismo: conceito-chave e autor.",
+   "Reforço; Skinner. Reforço negativo retira algo desagradável e aumenta o comportamento."
+  ],
+  [
+   "Ausubel: subsunçores e organizadores prévios.",
+   "Subsunçores: conhecimentos prévios onde o novo se ancora. Organizadores prévios: preparam essa ancoragem."
+  ],
+  [
+   "Zona de desenvolvimento proximal.",
+   "Distância entre o que a criança faz sozinha e o que faz com ajuda (Vygotsky)."
+  ],
+  [
+   "Conectivismo.",
+   "Abordagem contemporânea (Siemens, Downes): o conhecimento está em redes; aprender é conectar."
+  ],
+  [
+   "Classes invariáveis.",
+   "Advérbio, preposição, conjunção e interjeição."
+  ],
+  [
+   "Adversativa × concessiva.",
+   "Ambas indicam oposição. Adversativa (mas, porém) coordena; concessiva (embora, ainda que) subordina e pede subjuntivo."
+  ],
+  [
+   "“Pois” explicativo × conclusivo.",
+   "Antes do verbo: explicativo. Depois do verbo, entre vírgulas: conclusivo."
+  ]
+ ],
+ "quiz": [
+  {
+   "s": "Para Zabala e Arnau, competência é:",
+   "o": [
+    "a capacidade de memorizar grande quantidade de informações.",
+    "um conjunto de habilidades motoras treinadas por repetição.",
+    "a capacidade ou habilidade de efetuar tarefas ou enfrentar situações diversas de forma eficaz, mobilizando ao mesmo tempo e de forma inter-relacionada componentes atitudinais, procedimentais e conceituais.",
+    "sinônimo de conteúdo conceitual.",
+    "o desempenho do aluno em avaliações externas."
+   ],
+   "a": 2,
+   "e": "A competência integra os três tipos de conteúdo e se manifesta na ação eficaz."
+  },
+  {
+   "s": "Segundo Zabala e Arnau, a ação competente envolve, nesta ordem:",
+   "o": [
+    "memorizar, repetir, aplicar e avaliar.",
+    "analisar a situação, identificar os problemas, selecionar o esquema de atuação e aplicá-lo de forma flexível.",
+    "planejar, executar, corrigir e premiar.",
+    "observar, associar e expressar.",
+    "ler, resumir, apresentar e debater."
+   ],
+   "a": 1,
+   "e": "Observar, associar e expressar são as fases dos centros de interesse de Decroly."
+  },
+  {
+   "s": "Entre os métodos para ensinar competências descritos por Zabala e Arnau, aquele em que um problema aberto é apresentado antes da teoria e os alunos, em grupo, pesquisam para resolvê-lo, com o professor como tutor, é:",
+   "o": [
+    "o role-playing.",
+    "a aprendizagem-serviço.",
+    "o centro de interesse.",
+    "a simulação.",
+    "a aprendizagem baseada em problemas."
+   ],
+   "a": 4,
+   "e": "Na ABP o problema é o ponto de partida."
+  },
+  {
+   "s": "Uma turma do 5º ano identifica que a praça do bairro está abandonada, planeja e realiza um mutirão de limpeza com a comunidade e, ao mesmo tempo, estuda conteúdos de Ciências e Língua Portuguesa. Esse trabalho se aproxima do método:",
+   "o": [
+    "aprendizagem-serviço.",
+    "exposição pelo professor.",
+    "instrução programada.",
+    "estudo dirigido individual.",
+    "centro de interesse."
+   ],
+   "a": 0,
+   "e": "Aprendizagem-serviço: aprender prestando um serviço real à comunidade."
+  },
+  {
+   "s": "São métodos para ensinar competências apresentados por Zabala e Arnau, exceto:",
+   "o": [
+    "método de projetos.",
+    "estudo de caso.",
+    "pesquisa do meio.",
+    "simulação.",
+    "instrução programada com reforço imediato."
+   ],
+   "a": 4,
+   "e": "A instrução programada é associada ao behaviorismo e à pedagogia tecnicista."
+  },
+  {
+   "s": "Na obra de Filatro, as correntes teóricas são associadas a seus autores. Assinale a associação correta:",
+   "o": [
+    "behaviorismo – Piaget.",
+    "cognitivismo (aprendizagem significativa) – Ausubel.",
+    "construtivismo – Skinner.",
+    "teorias críticas – Thorndike.",
+    "conectivismo – Paulo Freire."
+   ],
+   "a": 1,
+   "e": "Behaviorismo: Skinner, Thorndike. Construtivismo: Piaget, Vygotsky. Críticas: Freire. Conectivismo: Siemens e Downes."
+  },
+  {
+   "s": "Um professor deixa de pedir a lição extra aos alunos que entregam as tarefas no prazo, e a entrega no prazo aumenta. Na perspectiva behaviorista, isso é um exemplo de:",
+   "o": [
+    "punição positiva.",
+    "punição negativa.",
+    "extinção.",
+    "reforço negativo.",
+    "reforço positivo."
+   ],
+   "a": 3,
+   "e": "Retirou-se algo desagradável (a lição extra) e o comportamento aumentou: reforço negativo. Punição diminui o comportamento."
+  },
+  {
+   "s": "Em “Os alunos estudaram bastante, <b>porém</b> a prova foi difícil”, a conjunção destacada pode ser substituída, sem alteração de sentido, por:",
+   "o": [
+    "portanto.",
+    "porque.",
+    "contudo.",
+    "embora.",
+    "conforme."
+   ],
+   "a": 2,
+   "e": "Porém e contudo são adversativas coordenativas. Embora tem valor concessivo, mas exigiria reestruturar a frase e usar o subjuntivo."
+  },
+  {
+   "s": "Na frase “<b>Caso</b> a reunião seja cancelada, avisaremos as famílias”, a conjunção destacada expressa ideia de:",
+   "o": [
+    "causa.",
+    "concessão.",
+    "finalidade.",
+    "tempo.",
+    "condição."
+   ],
+   "a": 4,
+   "e": "Caso equivale a se: conjunção subordinativa condicional."
+  },
+  {
+   "s": "Assinale a alternativa em que a palavra destacada pertence à classe dos advérbios:",
+   "o": [
+    "Ela comprou um caderno <b>novo</b>.",
+    "O <b>jantar</b> foi servido às oito.",
+    "Os alunos falavam <b>alto</b> no corredor.",
+    "Trouxe <b>dois</b> livros para a aula.",
+    "<b>Aquele</b> menino é meu aluno."
+   ],
+   "a": 2,
+   "e": "Alto modifica o verbo falar: advérbio. Novo é adjetivo, jantar é substantivo, dois é numeral, aquele é pronome."
+  }
+ ],
+ "checks": {
+  "c26": {
+   "s": "Pare e responda: na aprendizagem baseada em problemas (ABP), o problema",
+   "o": [
+    "é o ponto de partida, antes da teoria",
+    "é um exercício de fixação ao final da aula",
+    "é resolvido individualmente pelo professor"
+   ],
+   "a": 0,
+   "e": "Na ABP o problema aberto inicia o processo; os alunos pesquisam para resolvê-lo, com o professor como tutor."
+  },
+  "c27": {
+   "s": "Pare e responda: em “Embora estivesse cansada, terminou a prova”, a conjunção pode ser trocada, sem mudar o sentido, por",
+   "o": [
+    "porque",
+    "ainda que",
+    "portanto"
+   ],
+   "a": 1,
+   "e": "Embora e ainda que são concessivas. Porque é causal; portanto é conclusiva."
+  }
+ }
+}

@@ -140,8 +140,13 @@ function telaHoje() {
     else if (data === hoje) quando = `Marcada para hoje, ${formatar(data)}.`;
     else if (hoje < p.inicio) quando = `Seu plano começa ${formatar(p.inicio)}. Esta aula está marcada para ${formatar(data)}.`;
     else quando = `Hoje é folga no seu plano. Esta aula está marcada para ${formatar(data)}.`;
+    // A4 (25/11): quem já abriu a aula e não tocou em "Concluir" voltava para a
+    // mesma aula sem entender por quê. Agora o botão diz "Continuar" e explica
+    // que a aula só sai do Hoje quando ela concluir.
+    const comecou = store.get("ultimaAula", 0) === n || Object.keys(store.get("quiz-" + n, {})).length > 0 || Object.values(store.get("passos-" + n, {})).some(Boolean);
+    const rotulo = comecou ? `Continuar a aula do Dia ${n}` : data > hoje ? `Adiantar a aula do Dia ${n}` : "Começar a aula de hoje";
     const botao = pronta(n)
-      ? `<a class="btn prim" href="#aula-${n}">${data > hoje ? "Adiantar a aula" : "Começar a aula de hoje"}</a>`
+      ? `<a class="btn prim" href="#aula-${n}">${rotulo}</a>${comecou ? `<p class="muted" style="margin:0">Quando terminar, toque em “Concluir a aula” no fim da página. Aí o Hoje passa para o Dia ${n + 1 <= total ? n + 1 : n}.</p>` : ""}`
       : `<p class="aviso">Esta aula está sendo preparada e chega antes da data marcada.</p><a class="btn sec" href="#cronograma">Ver o cronograma</a>`;
     cartao = `<span class="label">Hoje · Dia ${n} de ${total}</span>
       <div class="cartao"><span class="tag">${duracao(d)}</span>
@@ -185,7 +190,7 @@ function telaCronograma() {
           .map(
             (d) => `<div class="linha ${f[d.dia] ? "feito" : ""} ${d.dia === n ? "hoje" : ""}">
           <input type="checkbox" data-feito="${d.dia}" ${f[d.dia] ? "checked" : ""} aria-label="Dia ${d.dia} feito">
-          <div><div class="q1">Dia ${d.dia} · <b>${formatar(c.porAula[d.dia])}</b>${d.dia === n ? " · próxima" : ""}</div>
+          <div><div class="q1">${d.dia === n ? `<span class="agora">Sua próxima aula</span>` : ""}Dia ${d.dia} · <b>${formatar(c.porAula[d.dia])}</b></div>
           <div class="t">${area(d.area)}${escapar(d.tema)}${d.tema2 ? `<small>${area(d.area2)}${escapar(d.tema2)}</small>` : ""}</div>
           ${pronta(d.dia) ? `<a class="ir" href="#aula-${d.dia}">Abrir a aula →</a>` : `<span class="breve">Chega antes da data marcada</span>`}</div></div>`
           )
@@ -212,9 +217,13 @@ async function telaAula(n) {
   const d = dias[n];
   if (!d) return (location.hash = "#hoje");
   store.set("ultimaAula", n);
+  // A3 (25/11): no Dia 1, "← Dia 1" apagado e "Dia 2 →" forte pareciam dizer
+  // que a aluna estava no Dia 2. O dia aberto fica no meio, em verde; as setas
+  // só aparecem quando existe dia antes ou depois.
   const nav = `<div class="navaula">
-      <button data-ir="#aula-${n - 1}" ${n <= 1 ? "disabled" : ""}>← Dia ${Math.max(1, n - 1)}</button>
-      <button data-ir="#aula-${n + 1}" ${n >= total ? "disabled" : ""}>Dia ${Math.min(total, n + 1)} →</button></div>`;
+      ${n > 1 ? `<button data-ir="#aula-${n - 1}" aria-label="Ir para a aula do Dia ${n - 1}">← Dia ${n - 1}</button>` : `<span class="vazio"></span>`}
+      <span class="atual" aria-current="page">Dia ${n}</span>
+      ${n < total ? `<button data-ir="#aula-${n + 1}" aria-label="Ir para a aula do Dia ${n + 1}">Dia ${n + 1} →</button>` : `<span class="vazio"></span>`}</div>`;
   app.innerHTML = `${nav}<div id="aula"><p class="muted">Abrindo a aula…</p></div><div id="fim"></div>`;
   app.querySelectorAll("[data-ir]").forEach((b) => b.addEventListener("click", () => (location.hash = b.dataset.ir)));
   topo();

@@ -212,8 +212,167 @@ export function montarAula(el, { html, dados }, store, opts = {}) {
     });
   }
 
+  // Simulado (ex.: Dia 7): correção só na entrega, com cronômetro.
+  const simBox = $("[data-sim]");
+  if (simBox && dados.simulado?.questoes?.length) montarSimulado(simBox, n, dados, store, opts);
+
   // O caderno de erros por aula fica na tela "Meus erros" do app.
   $$("#errs").forEach((e) => e.closest(".part, article.card")?.remove());
+}
+
+const AREAS = {
+  CE: ["Conhecimentos Específicos", "var(--ce)"],
+  LP: ["Língua Portuguesa", "var(--lp)"],
+  MAT: ["Matemática e Raciocínio Lógico", "var(--mat)"],
+  INFO: ["Noções de Informática", "var(--info)"],
+};
+
+/**
+ * Simulado portado do caderno da Renata (initSim): a aluna responde sem ver
+ * o gabarito, entrega (ou o tempo acaba) e só então vê a correção, a nota por
+ * disciplina e os erros, que vão para "Meus erros". Meta: 70% (18 de 25).
+ */
+function montarSimulado(box, n, dados, store, opts) {
+  const QS = dados.simulado.questoes;
+  const TEXTO = dados.simulado.texto || "";
+  const iTexto = QS.findIndex((q) => q.t === "LP"); // o texto-base abre o bloco de Português
+  const chave = "sim-" + n;
+  const meta = Math.ceil(QS.length * 0.7);
+  const q$ = (s) => box.querySelector(s);
+  const timerEl = q$("[data-timer]");
+  const minutos = Number((timerEl?.textContent || "").split(":")[0]) || 50;
+  const LIMITE = minutos * 60 * 1000;
+  const rotuloEntregar = q$("[data-submit]")?.textContent || "Entregar";
+  let tick = null;
+  let confirmar = false;
+  const st = () => store.get(chave, { ans: {}, start: null, done: false });
+  const fmt = (ms) => {
+    ms = Math.max(0, ms);
+    return String(Math.floor(ms / 60000)).padStart(2, "0") + ":" + String(Math.floor((ms % 60000) / 1000)).padStart(2, "0");
+  };
+
+  function desenhar() {
+    const S = st();
+    const feito = S.done;
+    q$("[data-simq]").innerHTML = QS.map((q, i) => {
+      const a = S.ans[i];
+      const area = AREAS[q.t];
+      const opcoes = q.o
+        .map((o, j) => {
+          let c = "opt";
+          if (feito) {
+            if (j === q.a) c += " right";
+            else if (j === a) c += " wrong";
+          } else if (j === a) c += " sel";
+          return `<button class="${c}" data-i="${i}" data-o="${j}" ${feito ? "disabled" : ""}><b>(${L[j]})</b><span>${o}</span></button>`;
+        })
+        .join("");
+      const exp = feito
+        ? `<div class="exp"><b>${a === undefined ? "Em branco. Gabarito: " + L[q.a] + "." : a === q.a ? "Certo." : "Errado. Gabarito: " + L[q.a] + "."}</b> ${q.e}</div>`
+        : "";
+      const etiqueta = area ? `<span class="area" style="--c:${area[1]}" title="${area[0]}">${q.t}</span>` : "";
+      return (i === iTexto ? TEXTO : "") + `<div class="q"><div class="stem">${etiqueta}${i + 1}. ${q.s}</div><div class="opts">${opcoes}</div>${exp}</div>`;
+    }).join("");
+    q$("[data-answered]").textContent = `${Object.keys(S.ans).length} de ${QS.length} respondidas`;
+    q$("[data-submit]").hidden = feito;
+    q$("[data-start]").hidden = !!S.start || feito;
+    if (feito) {
+      const por = {};
+      QS.forEach((q, i) => {
+        por[q.t] = por[q.t] || [0, 0];
+        por[q.t][1]++;
+        if (S.ans[i] === q.a) por[q.t][0]++;
+      });
+      const tot = QS.filter((q, i) => S.ans[i] === q.a).length;
+      const ok = tot >= meta;
+      q$("[data-simresult]").innerHTML =
+        `<div class="result ${ok ? "good" : "low"}"><b>${tot} de ${QS.length} acertos (${Math.round((100 * tot) / QS.length)}%). ${ok ? `Meta de ${meta} batida.` : `Abaixo da meta de ${meta}.`}</b> ${ok ? "Siga em frente mantendo a revisão dos erros." : "Antes da próxima aula, releia as aulas das disciplinas com menor porcentagem e refaça os quizzes desses dias."}</div>` +
+        `<div class="tbl"><table><thead><tr><th>Disciplina</th><th>Acertos</th><th>%</th></tr></thead><tbody>` +
+        Object.keys(AREAS)
+          .filter((k) => por[k])
+          .map((k) => `<tr><td>${AREAS[k][0]}</td><td class="n">${por[k][0]} de ${por[k][1]}</td><td class="n">${Math.round((100 * por[k][0]) / por[k][1])}%</td></tr>`)
+          .join("") +
+        `</tbody></table></div>`;
+    } else q$("[data-simresult]").innerHTML = "";
+  }
+
+  function cronometro() {
+    clearInterval(tick);
+    const S = st();
+    if (!timerEl) return;
+    if (!S.start || S.done) {
+      timerEl.textContent = S.done ? "entregue" : fmt(LIMITE);
+      return;
+    }
+    const passo = () => {
+      const falta = LIMITE - (Date.now() - st().start);
+      timerEl.textContent = fmt(falta);
+      if (falta <= 0) entregar(true);
+    };
+    passo();
+    tick = setInterval(passo, 1000);
+  }
+
+  function entregar(auto) {
+    const S = st();
+    if (S.done) return;
+    S.done = true;
+    store.set(chave, S);
+    const w = store.get("erros", {});
+    QS.forEach((q, i) => {
+      if (S.ans[i] !== q.a) w[`s${n}-${i}`] = { n, i, o: S.ans[i] ?? null, q, titulo: dados.titulo + " · simulado" };
+    });
+    store.set("erros", w);
+    opts.aoMudar && opts.aoMudar();
+    desenhar();
+    cronometro();
+    if (auto) q$("[data-simresult]").insertAdjacentHTML("afterbegin", `<p class="empty">O tempo acabou e o simulado foi entregue automaticamente.</p>`);
+  }
+
+  const voltarBotao = () => {
+    confirmar = false;
+    q$("[data-submit]").textContent = rotuloEntregar;
+  };
+
+  box.addEventListener("click", (e) => {
+    if (e.target.closest("[data-start]")) {
+      const S = st();
+      S.start = Date.now();
+      store.set(chave, S);
+      desenhar();
+      cronometro();
+      return;
+    }
+    if (e.target.closest("[data-submit]")) {
+      const faltam = QS.length - Object.keys(st().ans).length;
+      if (faltam > 0 && !confirmar) {
+        confirmar = true;
+        q$("[data-submit]").textContent = `Faltam ${faltam}. Toque de novo para entregar assim mesmo`;
+        return;
+      }
+      voltarBotao();
+      entregar(false);
+      return;
+    }
+    if (e.target.closest("[data-simreset]")) {
+      store.set(chave, { ans: {}, start: null, done: false });
+      voltarBotao();
+      desenhar();
+      cronometro();
+      return;
+    }
+    const b = e.target.closest(".opt");
+    if (!b || b.disabled) return;
+    const S = st();
+    if (S.done) return;
+    if (!S.start) S.start = Date.now();
+    S.ans[b.dataset.i] = Number(b.dataset.o);
+    store.set(chave, S);
+    desenhar();
+    cronometro();
+  });
+  desenhar();
+  cronometro();
 }
 
 export function contarErros(store) {
@@ -231,7 +390,7 @@ export function montarErros(el, store, aoMudar) {
           .map(
             ({ k, n, i, o, q, titulo }) => `<div class="err"><div class="from">Dia ${n} · ${escapar(titulo || "")} · questão ${i + 1}</div>
       <div class="q" style="margin:6px 0"><div class="stem">${q.s}</div></div>
-      <p style="margin:4px 0">Você marcou <b>(${L[o]})</b>. Gabarito: <b>(${L[q.a]}) ${q.o[q.a]}</b></p><div class="exp">${q.e}</div>
+      <p style="margin:4px 0">${o === null || o === undefined ? "Você deixou <b>em branco</b>." : `Você marcou <b>(${L[o]})</b>.`} Gabarito: <b>(${L[q.a]}) ${q.o[q.a]}</b></p><div class="exp">${q.e}</div>
       <p style="margin:8px 0 0"><button class="small-btn" style="margin:0" data-done="${k}">Revisada, tirar da lista</button></p></div>`
           )
           .join("")

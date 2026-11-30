@@ -99,10 +99,15 @@ main{max-width:760px;margin:0 auto;padding:0 16px calc(96px + env(safe-area-inse
 .linha .ir{display:inline-block;margin-top:6px;font-weight:700;font-size:.92rem;text-decoration:none;background:none;border:0;padding:6px 0;color:var(--verde);cursor:pointer;min-height:36px}
 .linha .breve{display:inline-block;margin-top:6px;font-size:.85rem;color:var(--rotulo)}
 .linha.feito .t{color:var(--rotulo);text-decoration:line-through;text-decoration-color:var(--futuro)}
-.linha.hoje{outline:2px solid var(--coral);outline-offset:-2px}
+/* A3: a próxima aula é a linha mais forte (verde); as feitas ficam com ✓ e apagadas */
+.linha.hoje{background:var(--verde-claro);outline:2px solid var(--verde);outline-offset:-2px}
+.linha .agora{display:inline-block;background:var(--verde);color:var(--branco);font-size:.75rem;font-weight:700;border-radius:6px;padding:2px 8px;margin-right:8px;vertical-align:1px}
+.linha.feito{background:var(--papel);box-shadow:none}
 
 /* navegação entre aulas */
-.navaula{display:flex;justify-content:space-between;gap:8px;margin:16px 0 10px}
+.navaula{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;margin:16px 0 10px}
+.navaula .atual{background:var(--verde);color:var(--branco);font-weight:700;border-radius:10px;padding:10px 16px;min-height:46px;display:grid;place-items:center}
+.navaula button:last-child{justify-self:stretch}
 .navaula button{flex:1;border:1.5px solid var(--borda);background:#fff;border-radius:10px;padding:10px;min-height:46px;font-weight:600;color:var(--titulo);cursor:pointer}
 .navaula button[disabled]{opacity:.4;cursor:default}
 .fim-aula{margin:20px 0;display:grid;gap:8px}
@@ -173,6 +178,11 @@ ol.princ li::before{content:counter(p,upper-roman);font-weight:800;color:var(--v
 .opt.wrong{background:var(--erro-suave);border-color:var(--erro)}
 .opt.wrong b::after{content:" ✗";color:var(--erro)}
 .opt[disabled]{cursor:default}
+/* simulado (Dia 7 e seguintes): resposta marcada antes da entrega, barra com cronômetro */
+.opt.sel{background:var(--verde-claro);border-color:var(--verde)}
+.simbar{position:sticky;top:64px;z-index:4;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;background:var(--branco);border:1.5px solid var(--borda);border-radius:var(--r-btn);padding:10px 14px;margin:14px 0}
+.simbar .timer{font-weight:800;font-size:1.3rem;font-variant-numeric:tabular-nums;color:var(--titulo)}
+.simbar .answered{font-size:.9rem;color:var(--rotulo)}
 .exp{margin-top:8px;font-size:.93rem;padding:10px 12px;border-radius:8px;background:var(--papel);border:1px solid var(--borda)}
 .score{font-weight:700;font-size:1.1rem;color:var(--titulo)}
 .small-btn{font-size:.88rem;font-weight:600;background:#fff;border:1.5px solid var(--borda);color:var(--titulo);border-radius:8px;padding:8px 12px;min-height:40px;cursor:pointer;margin-left:8px}

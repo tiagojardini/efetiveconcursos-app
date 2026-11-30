@@ -1,0 +1,385 @@
+{
+ "dia": 7,
+ "titulo": "Mini-simulado 1",
+ "passos": [
+  "Revisar a aba Meus erros (20 min)",
+  "Ler o Mapa da semana e as 12 pegadinhas (30 min)",
+  "Responder os flashcards mistos (10 min)",
+  "Fazer o Mini-simulado 1 com cronômetro (50 min)",
+  "Ler a correção comentada de todas as questões (30 min)"
+ ],
+ "flash": [
+  [
+   "CF × LDB: de quem é o dever de educar?",
+   "CF: do Estado e da família. LDB: da família e do Estado."
+  ],
+  [
+   "Percentuais do Fundeb.",
+   "20% de impostos formam o fundo; União complementa com no mínimo 23%; no mínimo 70% para profissionais."
+  ],
+  [
+   "Art. 4º, X, da LDB.",
+   "Vaga na escola pública de EI ou EF mais próxima da residência, a partir dos 4 anos."
+  ],
+  [
+   "Composição do Conselho Escolar.",
+   "Diretor (membro nato) e representantes eleitos de professores e especialistas, servidores, estudantes, pais e comunidade."
+  ],
+  [
+   "Números da educação infantil.",
+   "800 h, 200 dias, 4 h (parcial) ou 7 h (integral), 60% de frequência, avaliação sem promoção."
+  ],
+  [
+   "Definição de competência na BNCC.",
+   "Conhecimentos (conceitos e procedimentos) + habilidades (práticas, cognitivas e socioemocionais) + atitudes e valores."
+  ],
+  [
+   "Campos de experiências da EI.",
+   "O eu, o outro e o nós; Corpo, gestos e movimentos; Traços, sons, cores e formas; Escuta, fala, pensamento e imaginação; Espaços, tempos, quantidades, relações e transformações."
+  ],
+  [
+   "Smole e Diniz: problemas não convencionais.",
+   "Sem solução; com mais de uma solução; com excesso de dados; de lógica."
+  ],
+  [
+   "MMC ou MDC: “dividir em partes iguais, o maior possível”.",
+   "MDC."
+  ],
+  [
+   "Windows: arrastar entre unidades diferentes.",
+   "Copia. Na mesma unidade, move."
+  ]
+ ],
+ "quiz": [],
+ "checks": {},
+ "simulado": {
+  "questoes": [
+   {
+    "t": "CE",
+    "s": "De acordo com o art. 208 da Constituição Federal, o dever do Estado com a educação será efetivado mediante a garantia de todas as alternativas abaixo, exceto:",
+    "o": [
+     "educação infantil, em creche e pré-escola, às crianças até 5 anos de idade.",
+     "oferta de ensino noturno regular, adequado às condições do educando.",
+     "atendimento educacional especializado às pessoas com deficiência, exclusivamente em escolas especiais.",
+     "progressiva universalização do ensino médio gratuito.",
+     "atendimento ao educando, em todas as etapas da educação básica, por meio de programas suplementares."
+    ],
+    "a": 2,
+    "e": "O atendimento especializado é preferencialmente na rede regular de ensino (art. 208, III)."
+   },
+   {
+    "t": "CE",
+    "s": "A complementação da União ao Fundeb na modalidade VAAR (valor anual total por aluno por resultado) está ligada, segundo a Constituição, a:",
+    "o": [
+     "melhoria de gestão, com evolução de indicadores de atendimento e de melhoria da aprendizagem com redução das desigualdades.",
+     "número de professores com pós-graduação na rede.",
+     "quantidade de escolas em tempo integral construídas no ano.",
+     "arrecadação de impostos municipais acima da média estadual.",
+     "número de matrículas em escolas privadas conveniadas."
+    ],
+    "a": 0,
+    "e": "O VAAR (2,5 pontos percentuais) premia redes que cumprem condicionalidades de gestão e melhoram indicadores de atendimento e aprendizagem, com redução das desigualdades."
+   },
+   {
+    "t": "CE",
+    "s": "É princípio do ensino previsto no art. 3º da LDB, mas não reproduzido no art. 206 da Constituição Federal:",
+    "o": [
+     "igualdade de condições para o acesso e permanência na escola.",
+     "pluralismo de ideias e de concepções pedagógicas.",
+     "gratuidade do ensino público em estabelecimentos oficiais.",
+     "valorização da experiência extraescolar.",
+     "garantia de padrão de qualidade."
+    ],
+    "a": 3,
+    "e": "Valorização da experiência extraescolar (art. 3º, X) só aparece na LDB. Os demais estão também no art. 206 da CF."
+   },
+   {
+    "t": "CE",
+    "s": "A coordenação de uma escola municipal constatou que um aluno do 3º ano acumulou faltas acima de 30% do percentual permitido em lei. Conforme a LDB, cabe:",
+    "o": [
+     "ao professor da turma reprovar o aluno imediatamente.",
+     "ao estabelecimento de ensino notificar o Conselho Tutelar do Município.",
+     "à família comunicar a Secretaria de Educação, sem participação da escola.",
+     "ao Conselho Escolar aplicar advertência à família.",
+     "ao Ministério Público convocar o aluno."
+    ],
+    "a": 1,
+    "e": "Art. 12, VIII: a notificação ao Conselho Tutelar é incumbência do estabelecimento de ensino."
+   },
+   {
+    "t": "CE",
+    "s": "Sobre o direito à educação básica obrigatória na LDB (art. 5º), assinale a alternativa correta:",
+    "o": [
+     "Só o Ministério Público pode acionar o poder público para exigi-lo.",
+     "O poder público deve priorizar o ensino superior antes do obrigatório.",
+     "A lista de espera por vagas em creches deve ser mantida em sigilo.",
+     "Comprovada a negligência, a autoridade responde apenas administrativamente.",
+     "A ação judicial para exigir o direito é gratuita e de rito sumário."
+    ],
+    "a": 4,
+    "e": "Art. 5º, §3º. Qualquer cidadão e diversas entidades podem acionar (caput); a lista de espera deve ser divulgada (§1º, IV); pode haver crime de responsabilidade (§4º); o ensino obrigatório vem primeiro (§2º)."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo o art. 24 da LDB, os estudos de recuperação, para os casos de baixo rendimento escolar, serão obrigatórios e oferecidos:",
+    "o": [
+     "apenas no fim do ano letivo.",
+     "de preferência paralelos ao período letivo.",
+     "somente aos alunos com frequência inferior a 75%.",
+     "exclusivamente no contraturno, mediante pagamento.",
+     "a critério da família."
+    ],
+    "a": 1,
+    "e": "Art. 24, V, e: recuperação obrigatória, de preferência paralela ao período letivo."
+   },
+   {
+    "t": "CE",
+    "s": "Conforme o art. 67 da LDB, os sistemas de ensino promoverão a valorização dos profissionais da educação assegurando-lhes, entre outros:",
+    "o": [
+     "ingresso por concurso público de provas ou títulos.",
+     "jornada de trabalho exclusivamente em sala de aula.",
+     "período reservado a estudos, planejamento e avaliação, incluído na carga de trabalho.",
+     "dispensa de experiência docente para as demais funções de magistério.",
+     "progressão funcional baseada apenas no tempo de serviço."
+    ],
+    "a": 2,
+    "e": "Art. 67, V. O concurso é de provas e títulos; a experiência docente é pré-requisito para outras funções; a progressão considera titulação e avaliação de desempenho."
+   },
+   {
+    "t": "CE",
+    "s": "São campos de experiências da educação infantil na BNCC, exceto:",
+    "o": [
+     "Linguagem oral e escrita.",
+     "Corpo, gestos e movimentos.",
+     "O eu, o outro e o nós.",
+     "Traços, sons, cores e formas.",
+     "Espaços, tempos, quantidades, relações e transformações."
+    ],
+    "a": 0,
+    "e": "“Linguagem oral e escrita” era um eixo do antigo RCNEI. Na BNCC, o campo correspondente é Escuta, fala, pensamento e imaginação."
+   },
+   {
+    "t": "CE",
+    "s": "Durante o recreio, dois grupos de alunos do 5º ano discutiram pelo uso da quadra. A professora organizou uma roda de conversa em que cada grupo ouviu o outro e, juntos, criaram uma escala de uso. A competência geral da BNCC mais diretamente trabalhada é:",
+    "o": [
+     "Repertório cultural.",
+     "Cultura digital.",
+     "Trabalho e projeto de vida.",
+     "Pensamento científico, crítico e criativo.",
+     "Empatia e cooperação."
+    ],
+    "a": 4,
+    "e": "Competência 9: exercitar a empatia, o diálogo, a resolução de conflitos e a cooperação."
+   },
+   {
+    "t": "CE",
+    "s": "Em uma turma do 3º ano, a professora organiza a leitura semanal de contos e poemas, seguida de conversa sobre as impressões das crianças. Na BNCC de Língua Portuguesa, essa prática pertence principalmente ao campo:",
+    "o": [
+     "da vida cotidiana.",
+     "das práticas de estudo e pesquisa.",
+     "da vida pública.",
+     "artístico-literário.",
+     "jornalístico-midiático."
+    ],
+    "a": 3,
+    "e": "Contos e poemas, com fruição e apreciação, são do campo artístico-literário."
+   },
+   {
+    "t": "CE",
+    "s": "Para Smole e Diniz, o problema “Ana quer comprar um lanche de R$ 6,00 usando apenas moedas de R$ 1,00 e de R$ 0,50. De que formas ela pode pagar?” é um exemplo de problema:",
+    "o": [
+     "convencional.",
+     "sem solução.",
+     "com mais de uma solução.",
+     "com excesso de dados.",
+     "de lógica."
+    ],
+    "a": 2,
+    "e": "Há várias combinações corretas de moedas: problema com mais de uma solução, um dos tipos não convencionais."
+   },
+   {
+    "t": "CE",
+    "s": "Na BNCC, a unidade temática de Ensino Religioso que reúne narrativas, mitos, textos sagrados e ideias sobre vida e morte, e que predomina no 5º ano, é:",
+    "o": [
+     "Identidades e alteridades.",
+     "Crenças religiosas e filosofias de vida.",
+     "Manifestações religiosas.",
+     "Imanência e transcendência.",
+     "Símbolos e ritos."
+    ],
+    "a": 1,
+    "e": "Crenças religiosas e filosofias de vida aparece a partir do 4º ano e é a unidade do 5º. Imanência e transcendência e símbolos são objetos de conhecimento, não unidades temáticas."
+   },
+   {
+    "t": "LP",
+    "s": "De acordo com o texto “Errar também ensina”, a ideia central é que:",
+    "o": [
+     "errar em uma prova significa que o tempo de estudo foi perdido.",
+     "pesquisadores recomendam evitar questões difíceis.",
+     "a leitura passiva é a forma mais eficiente de estudar.",
+     "o erro só contribui para a aprendizagem quando é analisado.",
+     "o caderno de erros substitui o estudo do conteúdo."
+    ],
+    "a": 3,
+    "e": "O 2º parágrafo explica: “o segredo está na palavra analisado”. A primeira alternativa é a visão que o texto critica; as demais extrapolam ou contradizem o texto."
+   },
+   {
+    "t": "LP",
+    "s": "Segundo o texto, um caderno de erros costuma valer mais que muitas horas de leitura passiva porque:",
+    "o": [
+     "mostra onde o estudo ainda é frágil.",
+     "é mais curto que os livros.",
+     "dispensa a revisão antes da prova.",
+     "impede que o candidato erre novamente.",
+     "é exigido pelas bancas."
+    ],
+    "a": 0,
+    "e": "É o que diz o 3º parágrafo. “Impede que erre novamente” é extrapolação; o texto não promete isso."
+   },
+   {
+    "t": "LP",
+    "s": "No trecho “transforma a falha em pista”, há:",
+    "o": [
+     "metonímia.",
+     "hipérbole.",
+     "prosopopeia.",
+     "eufemismo.",
+     "metáfora."
+    ],
+    "a": 4,
+    "e": "“Pista” é usada em sentido figurado (indício que orienta o estudo), sem conectivo de comparação: metáfora."
+   },
+   {
+    "t": "LP",
+    "s": "As palavras “análise”, “também” e “fácil”, do campo do estudo, são acentuadas, respectivamente, por serem:",
+    "o": [
+     "paroxítona terminada em e; oxítona terminada em em; paroxítona terminada em l.",
+     "proparoxítona; paroxítona terminada em em; oxítona terminada em l.",
+     "proparoxítona; oxítona terminada em em; paroxítona terminada em l.",
+     "paroxítona terminada em ditongo; oxítona; proparoxítona.",
+     "proparoxítona; oxítona terminada em m; monossílabo tônico."
+    ],
+    "a": 2,
+    "e": "a-ná-li-se (proparoxítona, todas acentuadas); tam-bém (oxítona em em); fá-cil (paroxítona terminada em l)."
+   },
+   {
+    "t": "LP",
+    "s": "Completa corretamente as lacunas, respectivamente:<br>“Estudo para concursos ______ dois anos, e a próxima prova será daqui ______ dois meses.”",
+    "o": [
+     "a – há",
+     "há – a",
+     "há – há",
+     "a – a",
+     "à – há"
+    ],
+    "a": 1,
+    "e": "Há indica tempo passado (= faz dois anos); a indica tempo futuro ou distância (daqui a dois meses)."
+   },
+   {
+    "t": "MAT",
+    "s": "Em Louveira, uma feira de artesanato acontece a cada 15 dias e uma feira de produtores, a cada 10 dias. Se as duas aconteceram juntas hoje, voltarão a coincidir daqui a:",
+    "o": [
+     "20 dias.",
+     "25 dias.",
+     "150 dias.",
+     "45 dias.",
+     "30 dias."
+    ],
+    "a": 4,
+    "e": "Voltar a coincidir pede MMC: MMC(15, 10) = 30."
+   },
+   {
+    "t": "MAT",
+    "s": "Uma professora tem duas fitas, de 120 cm e de 180 cm, e quer cortá-las em pedaços iguais, do maior tamanho possível, sem sobras. Quantos pedaços terá ao todo?",
+    "o": [
+     "5",
+     "4",
+     "3",
+     "6",
+     "10"
+    ],
+    "a": 0,
+    "e": "MDC(120, 180) = 60 cm. 120 ÷ 60 = 2 e 180 ÷ 60 = 3: 5 pedaços."
+   },
+   {
+    "t": "MAT",
+    "s": "Um ônibus escolar faz um trajeto em 2 horas a uma velocidade média de 60 km/h. A 80 km/h, o mesmo trajeto seria feito em:",
+    "o": [
+     "1 h",
+     "1 h 15 min",
+     "2 h 40 min",
+     "1 h 30 min",
+     "2 h 30 min"
+    ],
+    "a": 3,
+    "e": "Velocidade e tempo são inversamente proporcionais: 60 × 2 = 80 × t → t = 1,5 h = 1 h 30 min."
+   },
+   {
+    "t": "MAT",
+    "s": "Cinco professores corrigem 300 provas em 4 dias. Mantido o mesmo ritmo, oito professores corrigirão, em 6 dias:",
+    "o": [
+     "480 provas",
+     "720 provas",
+     "600 provas",
+     "540 provas",
+     "900 provas"
+    ],
+    "a": 1,
+    "e": "Professores e dias são diretamente proporcionais ao número de provas: 300 × (8/5) × (6/4) = 720."
+   },
+   {
+    "t": "MAT",
+    "s": "Uma turma tem 30 alunos, dos quais 18 são meninas. A razão entre o número de meninos e o de meninas é:",
+    "o": [
+     "3/5",
+     "3/2",
+     "2/3",
+     "2/5",
+     "12/30"
+    ],
+    "a": 2,
+    "e": "Meninos: 30 − 18 = 12. Razão meninos/meninas = 12/18 = 2/3."
+   },
+   {
+    "t": "INFO",
+    "s": "No Windows 11, um usuário selecionou um arquivo, pressionou Ctrl + X e, em outra pasta, Ctrl + V. O resultado é:",
+    "o": [
+     "o arquivo é copiado, permanecendo também na pasta original.",
+     "o arquivo é enviado para a Lixeira.",
+     "o arquivo é excluído permanentemente.",
+     "é criado um atalho para o arquivo.",
+     "o arquivo é movido para a nova pasta."
+    ],
+    "a": 4,
+    "e": "Recortar e colar move o arquivo."
+   },
+   {
+    "t": "INFO",
+    "s": "No Windows 11, o atalho de teclado que permite alternar entre as janelas abertas é:",
+    "o": [
+     "Alt + Tab",
+     "Windows + L",
+     "Alt + F4",
+     "Ctrl + Shift + Esc",
+     "Windows + D"
+    ],
+    "a": 0,
+    "e": "Alt + Tab alterna as janelas. Alt + F4 fecha, Windows + L bloqueia, Ctrl + Shift + Esc abre o Gerenciador de Tarefas e Windows + D mostra a área de trabalho."
+   },
+   {
+    "t": "INFO",
+    "s": "Uma professora excluiu, com a tecla Delete, um arquivo salvo em seu pendrive e depois tentou recuperá-lo na Lixeira do Windows, sem sucesso. Isso ocorreu porque:",
+    "o": [
+     "a Lixeira estava cheia.",
+     "o arquivo foi para a área de transferência.",
+     "a tecla Delete sempre exclui permanentemente.",
+     "arquivos excluídos de pendrive não são enviados para a Lixeira.",
+     "o pendrive estava protegido contra gravação."
+    ],
+    "a": 3,
+    "e": "Arquivos de unidades removíveis (pendrive) e de rede são excluídos direto, sem passar pela Lixeira."
+   }
+  ],
+  "texto": "<div class=\"texto\"><h4>Errar também ensina</h4><p>Quem se prepara para uma prova costuma ver o erro como um adversário. Cada questão errada parece um atestado de que o tempo de estudo foi perdido. Quem estuda como as pessoas aprendem, porém, aponta há bastante tempo que o erro analisado é um dos caminhos mais rápidos para fixar um conteúdo.</p><p>O segredo está na palavra analisado. Errar e seguir em frente não ensina quase nada; errar, voltar à questão e entender o que levou à escolha errada transforma a falha em pista. Foi distração? Faltou um conceito? A alternativa trocou uma palavra que passou despercebida?</p><p>Por isso, um caderno de erros costuma valer mais que muitas horas de leitura passiva. Ele mostra, com honestidade, onde o estudo ainda é frágil. E, de tanto ser relido, acaba virando o melhor resumo do candidato.</p><p class=\"src\">Texto escrito para este curso. Use-o nas questões 13 a 15.</p></div>"
+ }
+}

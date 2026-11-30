@@ -87,6 +87,20 @@ def js_para_json(txt):
     return json.loads("".join(out))
 
 
+# Links fora do ar (conferidos em 30/11): saem da aula até a Renata trocar no Drive.
+# A LDB segue no link do Planalto, que está na mesma aula.
+LINKS_QUEBRADOS = (
+    "https://www2.senado.leg.br/jspui/bitstream/id/864335/1/Lei_diretrizes_bases_9ed.pdf",
+    "https://andreafilatro.com.br/p/serie-universitaria/",
+)
+
+
+def sem_links_quebrados(corpo):
+    for url in LINKS_QUEBRADOS:
+        corpo = re.sub(r'<a class="link"[^>]*href="' + re.escape(url) + r'"[^>]*>.*?</a>\s*', "", corpo, flags=re.S)
+    return corpo
+
+
 def ler(html, nome, padrao=None):
     txt = literal(html, nome)
     return padrao if txt is None else js_para_json(txt)
@@ -111,6 +125,9 @@ def extrair(html, cfg, abertas, aberto, fechado):
     checks = ler(js, "CHECKS", {})
     flash = ler(js, "FLASH", {})
     quiz = ler(js, "QUIZ", {})
+    # Simulado (ex.: Dia 7): questões em SIM, texto-base em SIMTEXT, correção só na entrega.
+    sim = ler(js, "SIM", [])
+    simtexto = ler(js, "SIMTEXT", "")
     if n_unico is not None:
         # aula avulsa: as listas já são do próprio dia
         k = str(n_unico)
@@ -127,6 +144,7 @@ def extrair(html, cfg, abertas, aberto, fechado):
         n = int(n_txt)
         # Premium é Fase 2: não prometer na aula enquanto não estiver à venda.
         corpo = re.sub(r"\s*<div><b>Versão Premium</b>.*?</p></div>", "", corpo, flags=re.S)
+        corpo = sem_links_quebrados(corpo)
         destino = aberto if n in abertas else fechado
         nn = f"dia-{n:02d}"
         (destino / f"{nn}.html").write_text(corpo.strip() + "\n", encoding="utf-8")
@@ -138,10 +156,13 @@ def extrair(html, cfg, abertas, aberto, fechado):
             "quiz": quiz.get(str(n), []),
             "checks": {k: checks[k] for k in re.findall(r'data-check="(\w+)"', corpo) if k in checks},
         }
+        if sim and n_unico is not None and f'data-sim="{n}"' in corpo:
+            dados["simulado"] = {"questoes": sim, "texto": simtexto or ""}
         (destino / f"{nn}.json").write_text(json.dumps(dados, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         prontas.add(n)
         onde = "aberta" if n in abertas else "curso"
-        print(f"{nn}: {onde} · {len(dados['quiz'])} questões · {len(dados['flash'])} flashcards · {len(dados['checks'])} pausas")
+        extra = f" · simulado de {len(dados['simulado']['questoes'])}" if "simulado" in dados else ""
+        print(f"{nn}: {onde} · {len(dados['quiz'])} questões · {len(dados['flash'])} flashcards · {len(dados['checks'])} pausas{extra}")
 
     if plan is not None:
         cfg["plano"] = [

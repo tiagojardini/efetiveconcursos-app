@@ -1,0 +1,207 @@
+{
+ "dia": 6,
+ "titulo": "BNCC III e acentuação",
+ "passos": [
+  "Ler o Bloco A até o Resumo de 1 minuto",
+  "Assistir ao vídeo de Ciências, História e Geografia",
+  "Estudar o Bloco B e assistir ao vídeo de acentuação",
+  "Revisar os flashcards",
+  "Fazer o quiz de 10 questões"
+ ],
+ "flash": [
+  [
+   "Compromisso da área de Ciências da Natureza.",
+   "Letramento científico: compreender, interpretar e transformar o mundo natural, social e tecnológico."
+  ],
+  [
+   "As 3 unidades temáticas de Ciências.",
+   "Matéria e energia; Vida e evolução; Terra e Universo."
+  ],
+  [
+   "As 4 modalidades do processo investigativo.",
+   "Definição de problemas; levantamento, análise e representação; comunicação; intervenção."
+  ],
+  [
+   "Os 7 princípios do raciocínio geográfico.",
+   "Analogia, conexão, diferenciação, distribuição, extensão, localização e ordem."
+  ],
+  [
+   "As 5 unidades temáticas de Geografia.",
+   "O sujeito e seu lugar no mundo; Conexões e escalas; Mundo do trabalho; Formas de representação e pensamento espacial; Natureza, ambientes e qualidade de vida."
+  ],
+  [
+   "Procedimentos da atitude historiadora.",
+   "Identificação, comparação, contextualização, interpretação e análise."
+  ],
+  [
+   "Unidades temáticas do Ensino Religioso.",
+   "Identidades e alteridades; Manifestações religiosas; Crenças religiosas e filosofias de vida."
+  ],
+  [
+   "Modelo de Ensino Religioso da BNCC e de Silveira e Junqueira.",
+   "Não confessional, fundamentado nas Ciências da Religião (superando o confessional e o interconfessional)."
+  ],
+  [
+   "Paroxítonas: quando NÃO se acentuam?",
+   "Quando terminam em a(s), e(s), o(s), em, ens: casa, item, itens, jovem."
+  ],
+  [
+   "Acentos diferenciais que ficaram.",
+   "pôr (verbo), pôde (passado), têm e vêm (plural)."
+  ]
+ ],
+ "quiz": [
+  {
+   "s": "Na BNCC, as unidades temáticas de Ciências da Natureza para o ensino fundamental são:",
+   "o": [
+    "Matéria e energia; Vida e evolução; Terra e Universo.",
+    "Matéria e energia; Seres vivos; Ambiente e sociedade.",
+    "Vida e ambiente; Corpo humano e saúde; Universo e tecnologia.",
+    "Física; Química; Biologia.",
+    "Terra e Universo; Ser humano e saúde; Tecnologia e sociedade."
+   ],
+   "a": 0,
+   "e": "São três unidades: Matéria e energia, Vida e evolução e Terra e Universo. Temas como ambiente, saúde e tecnologia aparecem dentro delas."
+  },
+  {
+   "s": "Analise as asserções sobre as modalidades de ação do processo investigativo em Ciências, segundo a BNCC:<ol type=\"I\"><li>Definição de problemas.</li><li>Levantamento, análise e representação.</li><li>Comunicação.</li><li>Memorização prévia dos conceitos antes de qualquer observação.</li></ol>Está correto o que se afirma em:",
+   "o": [
+    "I e II, apenas.",
+    "I, II e III, apenas.",
+    "II, III e IV, apenas.",
+    "I, III e IV, apenas.",
+    "I, II, III e IV."
+   ],
+   "a": 1,
+   "e": "As modalidades são definição de problemas; levantamento, análise e representação; comunicação; e intervenção. A memorização prévia contraria a ideia de investigação."
+  },
+  {
+   "s": "Em uma aula de Geografia do 2º ano, a professora pede que as crianças descrevam onde fica a escola em relação à praça, à padaria e à igreja do bairro, usando expressões como “à direita de” e “em frente a”. O princípio do raciocínio geográfico mais mobilizado é:",
+   "o": [
+    "analogia.",
+    "extensão.",
+    "localização.",
+    "ordem.",
+    "diferenciação."
+   ],
+   "a": 2,
+   "e": "Localização: a posição de um objeto no espaço, absoluta (coordenadas) ou relativa (em relação a outros pontos), como neste caso."
+  },
+  {
+   "s": "São unidades temáticas de Geografia na BNCC, exceto:",
+   "o": [
+    "O sujeito e seu lugar no mundo.",
+    "Conexões e escalas.",
+    "Mundo do trabalho.",
+    "Economia global e mercados financeiros.",
+    "Natureza, ambientes e qualidade de vida."
+   ],
+   "a": 3,
+   "e": "As cinco unidades são as alternativas corretas mais Formas de representação e pensamento espacial."
+  },
+  {
+   "s": "De acordo com a BNCC, o Ensino Religioso no ensino fundamental:",
+   "o": [
+    "tem como objeto a doutrina da religião majoritária da comunidade escolar.",
+    "é de matrícula obrigatória e deve ser ministrado por representantes das instituições religiosas.",
+    "dispensa o trabalho com a diversidade cultural religiosa.",
+    "deve ser oferecido apenas nas escolas privadas confessionais.",
+    "tem como objeto o conhecimento religioso, produzido no âmbito das Ciências da Religião, e considera também as filosofias de vida."
+   ],
+   "a": 4,
+   "e": "A BNCC adota a perspectiva não confessional das Ciências da Religião, com respeito às diferentes crenças e às convicções não religiosas. A matrícula é facultativa (LDB, art. 33)."
+  },
+  {
+   "s": "Silveira e Junqueira, em O Ensino Religioso na BNCC, descrevem a trajetória do componente no Brasil. O modelo adotado pela BNCC é aquele que:",
+   "o": [
+    "transmite a fé de uma única tradição religiosa, como uma catequese escolar.",
+    "reúne valores comuns das principais igrejas cristãs, em abordagem interconfessional.",
+    "trata a religião como fenômeno humano e cultural, em perspectiva não confessional fundamentada nas Ciências da Religião.",
+    "substitui o Ensino Religioso por aulas de ética laica, sem referência às religiões.",
+    "é definido livremente por cada professor, conforme sua crença."
+   ],
+   "a": 2,
+   "e": "Os autores mostram a passagem dos modelos confessional e interconfessional para o não confessional, das Ciências da Religião, que é o da BNCC."
+  },
+  {
+   "s": "Assinale a alternativa em que todas as palavras estão grafadas de acordo com o Acordo Ortográfico vigente:",
+   "o": [
+    "idéia, vôo, heróico, lêem",
+    "ideia, voo, heróico, lêem",
+    "ideia, vôo, heroico, lêem",
+    "idéia, voo, heróico, leem",
+    "ideia, voo, heroico, leem"
+   ],
+   "a": 4,
+   "e": "Ditongo aberto oi e ei em paroxítona perdeu o acento (ideia, heroico), assim como os hiatos oo e ee (voo, leem)."
+  },
+  {
+   "s": "Completa corretamente as lacunas, respectivamente:<br>“Ontem o diretor não ______ comparecer à reunião, mas hoje ele ______ atender os pais.”",
+   "o": [
+    "pode – pôde",
+    "pôde – pode",
+    "pôde – pôde",
+    "pode – pode",
+    "pôde – podem"
+   ],
+   "a": 1,
+   "e": "Pôde (com acento) é passado; pode é presente. É um dos acentos diferenciais mantidos pelo Acordo."
+  },
+  {
+   "s": "Completa corretamente as lacunas, respectivamente:<br>“______ você não entregou o relatório? Não entreguei ______ o sistema estava fora do ar, e ninguém me explicou o ______ da falha.”",
+   "o": [
+    "Por que – porque – porquê",
+    "Porque – por que – por quê",
+    "Por quê – porque – porque",
+    "Por que – por quê – por que",
+    "Porquê – porque – por que"
+   ],
+   "a": 0,
+   "e": "Pergunta no início: por que. Explicação (= pois): porque. Substantivo com artigo (o motivo): o porquê."
+  },
+  {
+   "s": "A palavra “história” é acentuada por ser paroxítona terminada em ditongo. Pela mesma regra é acentuada a palavra:",
+   "o": [
+    "café.",
+    "lâmpada.",
+    "série.",
+    "baú.",
+    "também."
+   ],
+   "a": 2,
+   "e": "Série é paroxítona terminada em ditongo (sé-rie). Café e também são oxítonas; lâmpada é proparoxítona; baú leva acento pela regra do hiato."
+  }
+ ],
+ "checks": {
+  "c15": {
+   "s": "Pare e responda: qual destas NÃO é unidade temática de Ciências na BNCC?",
+   "o": [
+    "Matéria e energia",
+    "Vida e evolução",
+    "Seres vivos e tecnologia"
+   ],
+   "a": 2,
+   "e": "As três unidades são Matéria e energia, Vida e evolução e Terra e Universo."
+  },
+  "c16": {
+   "s": "Pare e responda: segundo a BNCC, o Ensino Religioso deve",
+   "o": [
+    "ensinar os valores da religião da maioria dos alunos",
+    "estudar o conhecimento religioso pela perspectiva das Ciências da Religião, sem proselitismo",
+    "ser substituído pelo ensino de História das religiões"
+   ],
+   "a": 1,
+   "e": "O componente é não confessional: trata o conhecimento religioso e as filosofias de vida a partir das Ciências da Religião, respeitando a diversidade."
+  },
+  "c17": {
+   "s": "Pare e responda: qual destas palavras perdeu o acento com o Acordo Ortográfico?",
+   "o": [
+    "herói",
+    "ideia",
+    "papéis"
+   ],
+   "a": 1,
+   "e": "Ditongo aberto ei em paroxítona perdeu o acento (ideia). Em oxítonas, o acento continua: herói, papéis."
+  }
+ }
+}

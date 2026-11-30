@@ -56,12 +56,17 @@ ok(await ev(`!!document.querySelector('.day-art h2')`), "Aula 1 carregou: " + (a
 ok(await ev(`document.querySelectorAll('.fc').length`) === 10, "10 flashcards");
 ok(await ev(`document.querySelectorAll('[data-check] .opt').length`) > 0, "pausas 'pare e responda' renderizadas");
 await foto("03-aula-topo");
+ok(await ev(`document.querySelector('.navaula .atual')?.textContent`) === "Dia 1" && !/← Dia/.test(await ev(`document.querySelector('.navaula').innerText`)), "A3: aula do Dia 1 mostra 'Dia 1' em destaque e nenhuma seta para trás");
 // responde o quiz todo errando a 1ª
 await ev(`(async()=>{for(let i=0;i<10;i++){const q=document.querySelectorAll('[data-quiz] .q')[i];const bs=q.querySelectorAll('.opt');(i===0?bs[bs.length-1]:bs[0]).click();await new Promise(r=>setTimeout(r,30));}})()`);
 const placar = await ev(`document.querySelector('[data-score]').innerText`);
 ok(/de 10 certas/.test(placar), "quiz respondido: " + placar.split("\n")[0]);
 ok(await ev(`Object.keys(JSON.parse(localStorage.getItem('efetive:louveira-professor-2027:erros')||'{}')).length`) >= 1, "erro guardado em Meus erros");
 await ev(`document.querySelector('[data-quiz]').scrollIntoView()`); await foto("04-quiz");
+// A4: voltar ao Hoje sem concluir mostra "Continuar" e explica o "Concluir"
+await ir(BASE + "/curso/#hoje"); await espera(300);
+ok(/Continuar a aula do Dia 1/.test(await ev(`document.querySelector('#app').innerText`)) && /Concluir a aula/.test(await ev(`document.querySelector('#app').innerText`)), "A4: Hoje mostra 'Continuar a aula do Dia 1' e explica o Concluir");
+await ev(`document.querySelector('a.btn.prim').click()`); await espera(1500);
 await ev(`document.querySelector('#concluir').click()`); await espera(500);
 const hoje2 = await ev(`document.querySelector('#app').innerText`);
 ok(/Dia 2 de 30/i.test(hoje2) && hoje2.includes("Seu plano começa ter, 01/12") && /1 de 30/.test(hoje2), "depois de concluir: Dia 2, 1 de 30 feitas, aviso de início do plano");
@@ -70,11 +75,26 @@ await foto("05-hoje-dia2");
 await ev(`document.querySelector('.tab[data-aba=cronograma]').click()`); await espera(500);
 const crono = await ev(`document.querySelector('#app').innerText`);
 ok(/Dia 30 · seg, 11\/01/.test(crono), "Dia 30 cai em seg, 11/01");
-ok((crono.match(/Abrir a aula/g) || []).length === 3, "3 aulas prontas no cronograma");
+ok((crono.match(/Abrir a aula/g) || []).length === 13, "13 aulas prontas no cronograma");
+ok(await ev(`document.querySelector('.linha.hoje')?.innerText.includes('Sua próxima aula') && getComputedStyle(document.querySelector('.linha.hoje')).backgroundColor !== 'rgb(255, 255, 255)'`), "A3: próxima aula destacada em verde no cronograma");
 await foto("06-cronograma");
 // 5. Aula ainda não pronta
-await ir(BASE + "/curso/#aula-4"); await espera(300);
-ok(/sendo preparada/.test(await ev(`document.querySelector('#app').innerText`)), "Dia 4 mostra 'sendo preparada'");
+await ir(BASE + "/curso/#aula-14"); await espera(300);
+ok(/sendo preparada/.test(await ev(`document.querySelector('#app').innerText`)), "Dia 14 mostra 'sendo preparada'");
+// 5b. Simulado do Dia 7: correção só na entrega
+await ir(BASE + "/curso/#aula-7"); await espera(1500);
+ok(await ev(`document.querySelectorAll('[data-simq] .q').length`) === 25, "Dia 7: simulado com 25 questões");
+ok(await ev(`document.querySelector('[data-simq]').innerText.includes('Errar também ensina')`), "Dia 7: texto-base de Português aparece");
+await ev(`document.querySelector('[data-sim] [data-start]').click()`); await espera(1200);
+ok(/^4\d:\d\d$|^50:00$/.test(await ev(`document.querySelector('[data-timer]').textContent`)), "Dia 7: cronômetro de 50 min rodando");
+await ev(`document.querySelectorAll('[data-simq] .q')[0].querySelector('.opt').click()`);
+ok(await ev(`!document.querySelector('[data-simq] .exp') && !!document.querySelector('[data-simq] .opt.sel')`), "Dia 7: resposta marcada sem mostrar o gabarito");
+await ev(`document.querySelector('[data-sim] [data-submit]').click()`);
+ok(/Faltam 24/.test(await ev(`document.querySelector('[data-sim] [data-submit]').textContent`)), "Dia 7: pede confirmação com questões em branco");
+await ev(`document.querySelector('[data-sim] [data-submit]').click()`); await espera(200);
+ok(/de 25 acertos/.test(await ev(`document.querySelector('[data-simresult]').innerText`)) && (await ev(`document.querySelectorAll('[data-simq] .exp').length`)) === 25, "Dia 7: entrega mostra nota, tabela por disciplina e as 25 correções");
+await ev(`document.querySelector('[data-simresult]').scrollIntoView()`); await foto("06b-simulado");
+ok(await ev(`Object.keys(JSON.parse(localStorage.getItem('efetive:louveira-professor-2027:erros')||'{}')).filter(k=>k.startsWith('s7-')).length`) >= 24, "Dia 7: erros e brancos do simulado vão para Meus erros");
 // 6. Meus erros
 await ir(BASE + "/curso/#erros");
 ok(/questão 1/.test(await ev(`document.querySelector('#app').innerText`)), "Meus erros lista a questão errada");

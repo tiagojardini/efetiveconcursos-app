@@ -1,0 +1,206 @@
+{
+ "dia": 13,
+ "titulo": "Planejamento, PPP, Arroyo e concordância",
+ "passos": [
+  "Ler Vasconcellos (planejamento e PPP)",
+  "Assistir ao vídeo sobre o sentido de planejar",
+  "Ler M. L. Vasconcelos e Arroyo e assistir ao vídeo",
+  "Estudar o Bloco B e assistir ao vídeo sobre concordância",
+  "Revisar os flashcards",
+  "Fazer o quiz de 10 questões"
+ ],
+ "flash": [
+  [
+   "Planejar para Vasconcellos.",
+   "Antecipar mentalmente uma ação e agir conforme o previsto, para transformar a realidade."
+  ],
+  [
+   "Tripé do planejamento.",
+   "Conhecer a realidade, projetar finalidades e elaborar formas de mediação."
+  ],
+  [
+   "Níveis de planejamento.",
+   "Sistema (planos, BNCC), escola (PPP) e sala de aula (projeto de ensino-aprendizagem, plano de aula)."
+  ],
+  [
+   "Partes do PPP (Vasconcellos).",
+   "Marco referencial, diagnóstico e programação."
+  ],
+  [
+   "Subpartes do marco referencial.",
+   "Situacional, doutrinal (filosófico) e operativo."
+  ],
+  [
+   "Por que “político-pedagógico” e não “proposta pedagógica”?",
+   "Porque abrange também as dimensões comunitária, administrativa, política e cultural."
+  ],
+  [
+   "Temas do livro de M. L. Vasconcelos.",
+   "Formação do professor, relação professor-aluno, planejamento, diálogo, mídia e educação."
+  ],
+  [
+   "Arroyo: o currículo é…",
+   "Território em disputa: não neutro; professores, alunos e coletivos populares disputam reconhecimento de seus saberes."
+  ],
+  [
+   "Haver = existir.",
+   "Impessoal, sempre no singular (havia, deve haver)."
+  ],
+  [
+   "Vende-se casas?",
+   "Errado: vendem-se casas (voz passiva; casas é o sujeito)."
+  ],
+  [
+   "É proibido entrada × é proibida a entrada.",
+   "Sem artigo, invariável; com artigo, concorda."
+  ],
+  [
+   "Meio e bastante.",
+   "Variam quando numeral/adjetivo (meia hora, bastantes alunos); não variam como advérbio (meio cansada, estudou bastante)."
+  ]
+ ],
+ "quiz": [
+  {
+   "s": "Para Celso Vasconcellos, planejar é:",
+   "o": [
+    "preencher os formulários exigidos pela secretaria de educação no início do ano.",
+    "copiar o plano do ano anterior, ajustando as datas.",
+    "antecipar mentalmente uma ação a ser realizada e agir de acordo com o previsto, buscando transformar a realidade.",
+    "seguir rigorosamente o livro didático adotado.",
+    "uma tarefa exclusiva da equipe gestora."
+   ],
+   "a": 2,
+   "e": "O autor critica o planejamento como ritual burocrático."
+  },
+  {
+   "s": "Segundo Vasconcellos, o Projeto Político-Pedagógico estrutura-se em três partes articuladas:",
+   "o": [
+    "objetivos, conteúdos e avaliação.",
+    "marco referencial, diagnóstico e programação.",
+    "planejamento, execução e controle.",
+    "introdução, desenvolvimento e conclusão.",
+    "missão, visão e valores."
+   ],
+   "a": 1,
+   "e": "Marco referencial (o que queremos), diagnóstico (o que falta), programação (o que faremos)."
+  },
+  {
+   "s": "No marco referencial do PPP, a parte que expressa o ideal de sociedade, de pessoa e de educação que a comunidade escolar deseja é o marco:",
+   "o": [
+    "situacional.",
+    "operativo.",
+    "diagnóstico.",
+    "doutrinal ou filosófico.",
+    "programático."
+   ],
+   "a": 3,
+   "e": "Situacional: leitura da realidade. Doutrinal: o ideal. Operativo: critérios de ação."
+  },
+  {
+   "s": "Uma diretora elaborou sozinha o PPP da escola, durante as férias, e o apresentou pronto aos professores no primeiro dia letivo, afirmando que ele valeria pelos próximos dez anos. À luz de Vasconcellos, essa conduta:",
+   "o": [
+    "contraria a concepção de PPP, que é fruto de planejamento participativo e sistematização nunca definitiva.",
+    "está correta, pois o PPP é atribuição exclusiva da direção.",
+    "está correta, desde que o documento siga a BNCC.",
+    "é adequada, pois evita conflitos na equipe.",
+    "só seria inadequada em escolas particulares."
+   ],
+   "a": 0,
+   "e": "O PPP é elaborado pela comunidade educativa e revisto periodicamente."
+  },
+  {
+   "s": "Para Miguel Arroyo, em Currículo, território em disputa:",
+   "o": [
+    "o currículo é um documento técnico e neutro, definido por especialistas.",
+    "o currículo deve se limitar aos conteúdos cobrados nas avaliações externas.",
+    "os saberes dos coletivos populares não devem integrar o currículo escolar.",
+    "o currículo é território de disputa, no qual docentes, educandos e coletivos sociais reivindicam o reconhecimento de seus saberes e experiências.",
+    "a autoria docente deve ser substituída por materiais estruturados."
+   ],
+   "a": 3,
+   "e": "Arroyo defende a autoria docente e o reconhecimento das experiências sociais no currículo."
+  },
+  {
+   "s": "Em Educação básica, Maria Lucia Vasconcelos aborda como temas centrais para quem vive a sala de aula:",
+   "o": [
+    "gestão financeira e prestação de contas da escola.",
+    "formação do professor, relação professor-aluno, planejamento, diálogo e mídia e educação.",
+    "psicologia do desenvolvimento e testes de inteligência.",
+    "legislação trabalhista do magistério.",
+    "avaliação em larga escala e ranqueamento de escolas."
+   ],
+   "a": 1,
+   "e": "São os temas indicados no próprio título e na apresentação da obra."
+  },
+  {
+   "s": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão:",
+   "o": [
+    "Haviam vários pais na reunião.",
+    "Fazem dois anos que a escola foi reformada.",
+    "Vende-se materiais escolares.",
+    "Precisam-se de professores substitutos.",
+    "Deve haver soluções para o problema."
+   ],
+   "a": 4,
+   "e": "Haver = existir é impessoal, e o auxiliar também fica no singular: deve haver."
+  },
+  {
+   "s": "Assinale a frase correta quanto à concordância:",
+   "o": [
+    "Seguem anexo os documentos.",
+    "Ela ficou meia preocupada.",
+    "Havia menas cadeiras do que alunos.",
+    "É proibida entrada de pessoas estranhas.",
+    "Os alunos estudaram bastante para a prova."
+   ],
+   "a": 4,
+   "e": "Bastante como advérbio (= muito) não varia. Anexos, meio, menos, é proibido entrada (ou é proibida a entrada)."
+  },
+  {
+   "s": "Na frase “______ muitos problemas na aplicação da prova, mas ______ soluções rápidas”, as lacunas são corretamente preenchidas por:",
+   "o": [
+    "Houveram – existiu",
+    "Houve – existiram",
+    "Houve – existiu",
+    "Houveram – existiram",
+    "Houvesse – existisse"
+   ],
+   "a": 1,
+   "e": "Houve (haver impessoal); existiram (existir concorda com “soluções”)."
+  },
+  {
+   "s": "Em “Na reunião, ______ os pais e a coordenadora; a turma toda ______ satisfeita”, preenchem corretamente as lacunas:",
+   "o": [
+    "compareceu – ficaram",
+    "compareceram – ficaram",
+    "compareceram – ficou",
+    "compareceu – ficavam",
+    "comparecem – ficaram"
+   ],
+   "a": 2,
+   "e": "Sujeito composto (os pais e a coordenadora) → plural. Coletivo (a turma) → singular."
+  }
+ ],
+ "checks": {
+  "c30": {
+   "s": "Pare e responda: no PPP de Vasconcellos, a parte que compara o ideal com a realidade e levanta as necessidades é",
+   "o": [
+    "o diagnóstico",
+    "a programação",
+    "o marco doutrinal"
+   ],
+   "a": 0,
+   "e": "Marco referencial (o que queremos) → diagnóstico (o que falta) → programação (o que faremos)."
+  },
+  "c31": {
+   "s": "Pare e responda: qual frase está correta?",
+   "o": [
+    "Haviam muitas dúvidas na turma.",
+    "Vende-se apostilas usadas.",
+    "Existiam muitas dúvidas na turma."
+   ],
+   "a": 2,
+   "e": "Haver (existir) é impessoal: havia. Na passiva com se, o verbo concorda com o sujeito: vendem-se apostilas. Existir é pessoal: existiam."
+  }
+ }
+}

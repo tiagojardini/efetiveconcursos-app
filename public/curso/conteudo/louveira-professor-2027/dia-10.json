@@ -1,0 +1,216 @@
+{
+ "dia": 10,
+ "titulo": "Libâneo, Zabala e Word",
+ "passos": [
+  "Ler Libâneo até os momentos da aula",
+  "Assistir ao vídeo sobre a aula em Libâneo",
+  "Ler Zabala e assistir ao vídeo sobre sequência didática",
+  "Estudar o Bloco B (Word) e testar os atalhos",
+  "Revisar os flashcards",
+  "Fazer o quiz de 10 questões"
+ ],
+ "flash": [
+  [
+   "Didática para Libâneo.",
+   "Teoria do ensino, principal ramo de estudos da Pedagogia; objeto: o processo de ensino."
+  ],
+  [
+   "Educação não formal × formal.",
+   "Não formal: intencional, pouco sistematizada (ONGs, movimentos). Formal: escolar, estruturada."
+  ],
+  [
+   "Tendências liberais (Libâneo).",
+   "Tradicional, renovada progressivista, renovada não diretiva e tecnicista."
+  ],
+  [
+   "Tendências progressistas (Libâneo).",
+   "Libertadora, libertária e crítico-social dos conteúdos (a defendida pelo autor)."
+  ],
+  [
+   "Momentos da aula (Libâneo).",
+   "Preparação e introdução; tratamento da matéria nova; consolidação; aplicação; controle e avaliação."
+  ],
+  [
+   "Funções da avaliação (Libâneo).",
+   "Pedagógico-didática, diagnóstica e de controle."
+  ],
+  [
+   "Tipologia dos conteúdos (Zabala).",
+   "Factuais, conceituais, procedimentais e atitudinais."
+  ],
+  [
+   "Conteúdos atitudinais se dividem em…",
+   "Valores, atitudes e normas."
+  ],
+  [
+   "Sequência didática (Zabala).",
+   "Atividades ordenadas, estruturadas e articuladas, com princípio e fim conhecidos por professor e alunos."
+  ],
+  [
+   "Word: onde ficam sumário e legendas?",
+   "Guia Referências."
+  ],
+  [
+   "Word: colunas e quebras de seção?",
+   "Guia Layout."
+  ],
+  [
+   "Word: Ctrl + N, Ctrl + B, Ctrl + Enter (português).",
+   "Negrito; salvar; quebra de página."
+  ]
+ ],
+ "quiz": [
+  {
+   "s": "Para Libâneo, a Didática:",
+   "o": [
+    "é uma disciplina técnica, voltada apenas a métodos e recursos de ensino.",
+    "é o principal ramo de estudos da Pedagogia e investiga o processo de ensino, mediando objetivos, conteúdos e métodos para a aprendizagem dos alunos.",
+    "substitui a Pedagogia na formação de professores.",
+    "estuda exclusivamente a psicologia do desenvolvimento infantil.",
+    "dispensa os conteúdos, privilegiando apenas o processo."
+   ],
+   "a": 1,
+   "e": "Didática é teoria do ensino e ramo da Pedagogia; seu objeto é o processo de ensino."
+  },
+  {
+   "s": "Na classificação de Libâneo, a pedagogia que tem por finalidade difundir conteúdos vivos, concretos e indissociáveis das realidades sociais, com o professor como mediador, é a tendência:",
+   "o": [
+    "tradicional.",
+    "tecnicista.",
+    "renovada não diretiva.",
+    "crítico-social dos conteúdos.",
+    "libertária."
+   ],
+   "a": 3,
+   "e": "É a tendência progressista defendida pelo autor, também chamada histórico-crítica."
+  },
+  {
+   "s": "Uma professora organiza sua aula assim: retoma o que os alunos já sabem e motiva a turma; apresenta o conteúdo novo; propõe exercícios de fixação; pede que apliquem o aprendido em uma situação nova; e verifica os resultados. Essa organização corresponde, em Libâneo, aos:",
+   "o": [
+    "momentos ou passos didáticos da aula.",
+    "níveis de planejamento escolar.",
+    "tipos de conteúdos de aprendizagem.",
+    "métodos de trabalho independente.",
+    "componentes da avaliação diagnóstica."
+   ],
+   "a": 0,
+   "e": "Preparação e introdução, tratamento da matéria nova, consolidação, aplicação, controle e avaliação."
+  },
+  {
+   "s": "Analise as afirmativas sobre a tipologia de conteúdos de Zabala:<ol type=\"I\"><li>Os conteúdos factuais referem-se ao conhecimento de fatos, acontecimentos e dados.</li><li>Os conteúdos procedimentais referem-se ao saber fazer e incluem procedimentos cognitivos.</li><li>Os conteúdos atitudinais englobam valores, atitudes e normas.</li><li>Os conteúdos conceituais são aprendidos por simples repetição verbal.</li></ol>Está correto o que se afirma em:",
+   "o": [
+    "I e IV, apenas.",
+    "II e III, apenas.",
+    "I, II e IV, apenas.",
+    "II, III e IV, apenas.",
+    "I, II e III, apenas."
+   ],
+   "a": 4,
+   "e": "IV está errada: os conceituais exigem compreensão e relação com conhecimentos prévios; repetição é própria dos factuais."
+  },
+  {
+   "s": "Para Zabala, a sequência didática é:",
+   "o": [
+    "um conjunto de atividades ordenadas, estruturadas e articuladas para a realização de objetivos educacionais, com princípio e fim conhecidos por professores e alunos.",
+    "a lista de conteúdos do livro didático em ordem de capítulos.",
+    "o cronograma anual de avaliações da escola.",
+    "uma técnica de memorização para conteúdos factuais.",
+    "o plano de aula elaborado pela coordenação para todas as turmas."
+   ],
+   "a": 0,
+   "e": "Definição do livro A prática educativa; a sequência é a unidade preferencial de análise da prática."
+  },
+  {
+   "s": "Ao analisar se os alunos trabalham em grande grupo, em equipes fixas, em equipes móveis ou individualmente, o professor examina, segundo Zabala, a variável metodológica:",
+   "o": [
+    "materiais curriculares.",
+    "organização dos conteúdos.",
+    "organização social da aula.",
+    "avaliação integradora.",
+    "relações interativas."
+   ],
+   "a": 2,
+   "e": "A organização social da aula trata dos agrupamentos; as relações interativas tratam dos papéis e da comunicação entre professor e alunos."
+  },
+  {
+   "s": "No Microsoft Word, o recurso que permite inserir automaticamente um sumário a partir dos estilos de título está na guia:",
+   "o": [
+    "Inserir.",
+    "Layout.",
+    "Revisão.",
+    "Referências.",
+    "Exibir."
+   ],
+   "a": 3,
+   "e": "Sumário, notas de rodapé, legendas e índice ficam na guia Referências."
+  },
+  {
+   "s": "Um professor quer que a primeira parte do documento fique em uma coluna e a segunda parte, na mesma página, em duas colunas. Para isso, deve inserir:",
+   "o": [
+    "uma quebra de seção contínua.",
+    "uma quebra de página.",
+    "uma caixa de texto.",
+    "um cabeçalho diferente.",
+    "uma tabela de duas colunas."
+   ],
+   "a": 0,
+   "e": "A quebra de seção contínua permite formatações diferentes (colunas, orientação) na mesma página."
+  },
+  {
+   "s": "No Word em português, os atalhos Ctrl + N, Ctrl + S e Ctrl + B correspondem, respectivamente, a:",
+   "o": [
+    "novo documento, salvar e negrito.",
+    "negrito, salvar e sublinhado.",
+    "novo documento, sublinhado e salvar.",
+    "negrito, sublinhado e salvar.",
+    "negrito, selecionar tudo e salvar."
+   ],
+   "a": 3,
+   "e": "Em português: Ctrl + N negrito, Ctrl + S sublinhado, Ctrl + B salvar."
+  },
+  {
+   "s": "Para numerar automaticamente figuras e tabelas, permitindo depois gerar um índice de ilustrações, o usuário do Word deve utilizar:",
+   "o": [
+    "Marcadores, na guia Página Inicial.",
+    "Número de Página, na guia Inserir.",
+    "Inserir Legenda, na guia Referências.",
+    "Controlar Alterações, na guia Revisão.",
+    "Caixa de Texto, na guia Inserir."
+   ],
+   "a": 2,
+   "e": "Inserir Legenda (Referências) numera figuras e tabelas e alimenta o índice de ilustrações."
+  }
+ ],
+ "checks": {
+  "c23": {
+   "s": "Pare e responda: para Libâneo, a tendência que valoriza conteúdos ligados à realidade social, com o professor como mediador, é a",
+   "o": [
+    "tecnicista",
+    "crítico-social dos conteúdos",
+    "renovada não diretiva"
+   ],
+   "a": 1,
+   "e": "É a tendência defendida pelo próprio Libâneo, no grupo das progressistas."
+  },
+  "c24": {
+   "s": "Pare e responda: “saber ler um mapa” é, na tipologia de Zabala, um conteúdo",
+   "o": [
+    "factual",
+    "atitudinal",
+    "procedimental"
+   ],
+   "a": 2,
+   "e": "Procedimental: o que se deve saber fazer. Inclui procedimentos cognitivos."
+  },
+  "c25": {
+   "s": "Pare e responda: no Word em português, Ctrl + B",
+   "o": [
+    "aplica negrito",
+    "salva o documento",
+    "abre um documento"
+   ],
+   "a": 1,
+   "e": "Em português, Ctrl + B salva e Ctrl + N aplica negrito. Em inglês é o contrário (Ctrl + B, bold)."
+  }
+ }
+}

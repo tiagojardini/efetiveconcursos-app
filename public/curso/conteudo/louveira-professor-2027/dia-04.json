@@ -1,0 +1,207 @@
+{
+ "dia": 4,
+ "titulo": "BNCC I e Windows",
+ "passos": [
+  "Ler o Bloco A até o Resumo de 1 minuto",
+  "Assistir ao vídeo das 10 competências gerais",
+  "Estudar o Bloco B e testar os atalhos no computador",
+  "Revisar os flashcards",
+  "Fazer o quiz de 10 questões"
+ ],
+ "flash": [
+  [
+   "A BNCC é o currículo?",
+   "Não. É referência normativa para os currículos; BNCC e currículos se complementam. O como ensinar é decisão das redes e escolas."
+  ],
+  [
+   "Resoluções que instituem a BNCC.",
+   "EI e EF: Res. CNE/CP 2/2017. Ensino médio: Res. CNE/CP 4/2018. Computação: Res. CNE/CEB 1/2022."
+  ],
+  [
+   "Definição de competência na BNCC.",
+   "Mobilização de conhecimentos (conceitos e procedimentos), habilidades (práticas, cognitivas e socioemocionais), atitudes e valores para resolver demandas complexas da vida cotidiana, da cidadania e do trabalho."
+  ],
+  [
+   "As 10 competências gerais, por palavra-chave.",
+   "Conhecimento; pensamento científico, crítico e criativo; repertório cultural; comunicação; cultura digital; trabalho e projeto de vida; argumentação; autoconhecimento e autocuidado; empatia e cooperação; responsabilidade e cidadania."
+  ],
+  [
+   "Os 6 direitos de aprendizagem da educação infantil.",
+   "Conviver, brincar, participar, explorar, expressar e conhecer-se."
+  ],
+  [
+   "Eixos estruturantes da educação infantil.",
+   "Interações e brincadeira."
+  ],
+  [
+   "O que significa EF02MA05?",
+   "Ensino fundamental, 2º ano, Matemática, habilidade nº 05."
+  ],
+  [
+   "Foco da alfabetização na BNCC.",
+   "Os dois primeiros anos do ensino fundamental. Do 3º ao 5º, ortografização e ampliação das práticas de linguagem."
+  ],
+  [
+   "Delete × Shift + Delete.",
+   "Delete envia para a Lixeira; Shift + Delete exclui permanentemente."
+  ],
+  [
+   "Arrastar um arquivo de C: para um pendrive.",
+   "Copia (unidades diferentes). Na mesma unidade, arrastar move."
+  ]
+ ],
+ "quiz": [
+  {
+   "s": "Analise as asserções abaixo sobre a Base Nacional Comum Curricular:<ol type=\"I\"><li>É um documento de caráter normativo que define o conjunto orgânico e progressivo de aprendizagens essenciais.</li><li>Substitui os currículos das redes de ensino, que deixam de ser necessários.</li><li>É referência nacional para a formulação dos currículos dos sistemas e das propostas pedagógicas das escolas.</li><li>Foi instituída para a educação infantil e o ensino fundamental pela Resolução CNE/CP nº 2/2017.</li></ol>Está correto o que se afirma em:",
+   "o": [
+    "I e II, apenas.",
+    "I, III e IV, apenas.",
+    "II e III, apenas.",
+    "II, III e IV, apenas.",
+    "I, II, III e IV."
+   ],
+   "a": 1,
+   "e": "II está errada: a BNCC e os currículos se complementam. A BNCC define as aprendizagens essenciais; os currículos as contextualizam e definem como trabalhá-las."
+  },
+  {
+   "s": "Completa corretamente as lacunas, respectivamente:<br>“Na BNCC, competência é definida como a mobilização de conhecimentos (______), habilidades (______), atitudes e valores para resolver demandas complexas da vida cotidiana, do pleno exercício da cidadania e do mundo do trabalho.”",
+   "o": [
+    "práticas, cognitivas e socioemocionais – conceitos e procedimentos",
+    "conceitos e procedimentos – práticas, cognitivas e socioemocionais",
+    "conteúdos e métodos – motoras e intelectuais",
+    "teóricos e práticos – cognitivas e afetivas",
+    "conceitos e valores – procedimentos e atitudes"
+   ],
+   "a": 1,
+   "e": "Conhecimentos = conceitos e procedimentos; habilidades = práticas, cognitivas e socioemocionais. A primeira alternativa inverte os parênteses, que é a troca mais comum."
+  },
+  {
+   "s": "Uma professora do 4º ano propõe que os alunos produzam um podcast sobre a história do bairro, discutindo antes como verificar a origem das informações e como usar a internet de forma ética. A competência geral da BNCC mais diretamente mobilizada é:",
+   "o": [
+    "Conhecimento.",
+    "Repertório cultural.",
+    "Cultura digital.",
+    "Autoconhecimento e autocuidado.",
+    "Trabalho e projeto de vida."
+   ],
+   "a": 2,
+   "e": "Competência geral 5: compreender, utilizar e criar tecnologias digitais de forma crítica, significativa, reflexiva e ética."
+  },
+  {
+   "s": "Considere a habilidade identificada pelo código EF02MA05. É correto afirmar que o código indica:",
+   "o": [
+    "educação fundamental, 2º bimestre, módulo avançado, 5ª aula.",
+    "ensino fundamental, 2ª unidade temática, Matemática, 5º objeto de conhecimento.",
+    "ensino fundamental, bloco do 2º ao 5º ano, Matemática.",
+    "a quinta habilidade mais importante de Matemática no 2º ano.",
+    "ensino fundamental, 2º ano, Matemática, habilidade de número 05 naquele ano."
+   ],
+   "a": 4,
+   "e": "EF = etapa; 02 = ano; MA = componente; 05 = posição na numeração. A numeração não indica hierarquia nem ordem obrigatória."
+  },
+  {
+   "s": "Sobre os anos iniciais do ensino fundamental na BNCC, todas as alternativas estão corretas, exceto:",
+   "o": [
+    "deve haver articulação com as experiências vividas na educação infantil.",
+    "nos dois primeiros anos, a ação pedagógica deve ter como foco a alfabetização.",
+    "as situações lúdicas de aprendizagem devem ser valorizadas.",
+    "a alfabetização deve ser concluída apenas ao final do 5º ano, quando se inicia a ortografização.",
+    "a transição entre as etapas deve garantir continuidade dos processos de aprendizagem."
+   ],
+   "a": 3,
+   "e": "O foco da alfabetização são os dois primeiros anos; do 3º ao 5º ano o trabalho avança para a ortografização e a ampliação das práticas de linguagem."
+  },
+  {
+   "s": "São direitos de aprendizagem e desenvolvimento na educação infantil, segundo a BNCC, exceto:",
+   "o": [
+    "conviver.",
+    "brincar.",
+    "competir.",
+    "explorar.",
+    "conhecer-se."
+   ],
+   "a": 2,
+   "e": "Os seis direitos são conviver, brincar, participar, explorar, expressar e conhecer-se. “Competir” não está entre eles."
+  },
+  {
+   "s": "No Windows 11, para excluir um arquivo permanentemente, sem enviá-lo para a Lixeira, o usuário deve selecioná-lo e pressionar:",
+   "o": [
+    "Delete.",
+    "Ctrl + Delete.",
+    "Alt + Delete.",
+    "Shift + Delete.",
+    "Ctrl + Z."
+   ],
+   "a": 3,
+   "e": "Shift + Delete exclui sem passar pela Lixeira. Delete sozinho envia para a Lixeira; Ctrl + Z desfaz a última ação."
+  },
+  {
+   "s": "Um professor arrasta, com o mouse, um arquivo da pasta Documentos (unidade C:) para um pendrive (unidade E:), sem pressionar nenhuma tecla. Por padrão, o Windows irá:",
+   "o": [
+    "copiar o arquivo para o pendrive.",
+    "mover o arquivo para o pendrive.",
+    "criar um atalho no pendrive.",
+    "excluir o arquivo da unidade C:.",
+    "compactar o arquivo antes de transferi-lo."
+   ],
+   "a": 0,
+   "e": "Arrastar entre unidades diferentes copia; arrastar dentro da mesma unidade move."
+  },
+  {
+   "s": "No Windows 11, o atalho que exibe o histórico da área de transferência, permitindo colar itens copiados anteriormente, é:",
+   "o": [
+    "Windows + D.",
+    "Windows + L.",
+    "Windows + E.",
+    "Windows + I.",
+    "Windows + V."
+   ],
+   "a": 4,
+   "e": "Windows + V abre o histórico da área de transferência. D mostra a área de trabalho, L bloqueia, E abre o Explorador de Arquivos e I abre as Configurações."
+  },
+  {
+   "s": "Assinale a alternativa que apresenta um nome de arquivo inválido no Windows:",
+   "o": [
+    "Plano de aula (versão 2).docx",
+    "Relatório_bimestral-2027.xlsx",
+    "Avaliação diagnóstica?.pdf",
+    "Projeto Água 5º ano.pptx",
+    "notas.turma.B.csv"
+   ],
+   "a": 2,
+   "e": "O caractere ? não é permitido. Também são proibidos \\ / : * \" < > |. Acentos, espaços, parênteses, hífen, sublinhado e pontos são aceitos."
+  }
+ ],
+ "checks": {
+  "c10": {
+   "s": "Pare e responda: uma turma do 5º ano analisa dados de uma pesquisa sobre o lixo da escola e escreve uma carta à direção defendendo a coleta seletiva com base nesses dados. A competência geral mais mobilizada é a",
+   "o": [
+    "Argumentação (7)",
+    "Repertório cultural (3)",
+    "Autoconhecimento e autocuidado (8)"
+   ],
+   "a": 0,
+   "e": "Argumentar com base em fatos, dados e informações confiáveis, defendendo ideias e decisões comuns, é a competência geral 7."
+  },
+  "c11": {
+   "s": "Pare e responda: no código EF15AR01, o número 15 indica",
+   "o": [
+    "que é a 15ª habilidade de Arte",
+    "que a habilidade vale para o bloco do 1º ao 5º ano",
+    "que a habilidade é do 15º objeto de conhecimento"
+   ],
+   "a": 1,
+   "e": "O par de algarismos depois da etapa indica o ano ou o bloco de anos: 15 = do 1º ao 5º ano. AR = Arte; 01 = número da habilidade."
+  },
+  "c12": {
+   "s": "Pare e responda: você seleciona um arquivo, pressiona Ctrl + X e, em outra pasta, Ctrl + V. O que acontece?",
+   "o": [
+    "O arquivo é copiado e o original continua no lugar.",
+    "O arquivo é movido para a nova pasta.",
+    "Um atalho para o arquivo é criado na nova pasta."
+   ],
+   "a": 1,
+   "e": "Recortar (Ctrl + X) e colar (Ctrl + V) move o arquivo. Para copiar, use Ctrl + C."
+  }
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "dia": 5,
+ "titulo": "BNCC II, Smole e Diniz e regra de três",
+ "passos": [
+  "Ler o Bloco A até o Resumo de 1 minuto",
+  "Assistir ao vídeo da BNCC esquematizada",
+  "Estudar o Bloco B e refazer os três exemplos no papel",
+  "Revisar os flashcards",
+  "Fazer o quiz de 10 questões"
+ ],
+ "flash": [
+  [
+   "Os 4 eixos de Língua Portuguesa na BNCC.",
+   "Oralidade; leitura/escuta; produção de textos; análise linguística/semiótica."
+  ],
+  [
+   "Campos de atuação de LP nos anos iniciais.",
+   "Vida cotidiana (só 1º e 2º anos), artístico-literário, práticas de estudo e pesquisa, vida pública."
+  ],
+  [
+   "As linguagens da Arte e a unidade que as reúne.",
+   "Artes visuais, dança, música e teatro; artes integradas."
+  ],
+  [
+   "As 6 dimensões do conhecimento em Arte.",
+   "Criação, crítica, estesia, expressão, fruição e reflexão."
+  ],
+  [
+   "Objeto da Educação Física na BNCC.",
+   "A cultura corporal de movimento."
+  ],
+  [
+   "Quando aparecem lutas e práticas de aventura?",
+   "Lutas: 3º ao 5º ano. Práticas corporais de aventura: só nos anos finais."
+  ],
+  [
+   "Inglês na BNCC: quando e com que concepção?",
+   "A partir do 6º ano, como língua franca, com 5 eixos (inclui a dimensão intercultural)."
+  ],
+  [
+   "As 5 unidades temáticas de Matemática.",
+   "Números, álgebra, geometria, grandezas e medidas, probabilidade e estatística."
+  ],
+  [
+   "Smole e Diniz: tipos de problema não convencional.",
+   "Sem solução, com mais de uma solução, com excesso de dados e de lógica."
+  ],
+  [
+   "Regra de três inversa: o que fazer?",
+   "Inverter a razão da grandeza inversa antes de multiplicar (ou multiplicar em linha)."
+  ]
+ ],
+ "quiz": [
+  {
+   "s": "Segundo a BNCC, as práticas de linguagem do componente Língua Portuguesa se organizam nos seguintes eixos, exceto:",
+   "o": [
+    "oralidade.",
+    "leitura/escuta.",
+    "produção de textos.",
+    "análise linguística/semiótica.",
+    "gramática normativa, como eixo autônomo e anterior ao texto."
+   ],
+   "a": 4,
+   "e": "Os eixos são oralidade, leitura/escuta, produção (escrita e multissemiótica) e análise linguística/semiótica. A reflexão gramatical está dentro da análise linguística, a serviço da leitura e da produção."
+  },
+  {
+   "s": "Completa corretamente a lacuna: “Nos anos iniciais do ensino fundamental, o campo da ______ aparece somente no 1º e no 2º ano, reunindo gêneros como listas, bilhetes, receitas e cantigas.”",
+   "o": [
+    "vida pública",
+    "vida cotidiana",
+    "prática jornalístico-midiática",
+    "prática de estudo e pesquisa",
+    "atuação artístico-literária"
+   ],
+   "a": 1,
+   "e": "O campo da vida cotidiana está apenas nos dois primeiros anos, próximo das práticas familiares da criança em alfabetização."
+  },
+  {
+   "s": "Analise as asserções sobre o componente Arte na BNCC:<ol type=\"I\"><li>Nos anos iniciais, as unidades temáticas são artes visuais, dança, música, teatro e artes integradas.</li><li>As dimensões do conhecimento são criação, crítica, estesia, expressão, fruição e reflexão.</li><li>As dimensões devem ser trabalhadas em ordem fixa, começando sempre pela criação.</li></ol>Está correto o que se afirma em:",
+   "o": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e II, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "a": 2,
+   "e": "III está errada: a BNCC diz que as dimensões não seguem hierarquia nem ordem; elas se articulam de modo indissociável e simultâneo."
+  },
+  {
+   "s": "Um professor do 4º ano planeja uma sequência com capoeira e jogos de oposição de matriz indígena, discutindo regras, respeito ao colega e origem dessas práticas. Na BNCC de Educação Física, essa sequência se insere principalmente na unidade temática:",
+   "o": [
+    "esportes.",
+    "ginásticas.",
+    "danças.",
+    "práticas corporais de aventura.",
+    "lutas."
+   ],
+   "a": 4,
+   "e": "Lutas do contexto comunitário e regional e de matriz indígena e africana aparecem do 3º ao 5º ano. Práticas corporais de aventura são só dos anos finais."
+  },
+  {
+   "s": "São unidades temáticas de Matemática na BNCC para o ensino fundamental, exceto:",
+   "o": [
+    "trigonometria.",
+    "álgebra.",
+    "números.",
+    "grandezas e medidas.",
+    "probabilidade e estatística."
+   ],
+   "a": 0,
+   "e": "As cinco unidades são números, álgebra, geometria, grandezas e medidas, probabilidade e estatística."
+  },
+  {
+   "s": "Segundo Smole e Diniz, em Ler, escrever e resolver problemas, o enunciado “Em uma sala há 25 carteiras e 3 janelas. Chegaram 18 alunos. Quantas carteiras ficaram vazias?” é um exemplo de problema:",
+   "o": [
+    "sem solução.",
+    "com mais de uma solução.",
+    "com excesso de dados.",
+    "de lógica.",
+    "convencional sem dados suficientes."
+   ],
+   "a": 2,
+   "e": "O número de janelas não é usado: excesso de dados. Esse tipo de problema rompe a ideia de que todos os números do texto devem entrar na conta."
+  },
+  {
+   "s": "Em uma feira de Louveira, 3 kg de uva custam R$ 21,00. Mantida a mesma proporção, 5 kg custarão:",
+   "o": [
+    "R$ 30,00",
+    "R$ 35,00",
+    "R$ 33,00",
+    "R$ 37,50",
+    "R$ 42,00"
+   ],
+   "a": 1,
+   "e": "Grandezas diretamente proporcionais: 3/5 = 21/x → 3x = 105 → x = 35."
+  },
+  {
+   "s": "Seis pedreiros constroem um muro em 10 dias. Mantido o mesmo ritmo de trabalho, quatro pedreiros construiriam o mesmo muro em:",
+   "o": [
+    "6,7 dias",
+    "12 dias",
+    "14 dias",
+    "15 dias",
+    "16 dias"
+   ],
+   "a": 3,
+   "e": "Menos pedreiros, mais dias: inversamente proporcionais. 6 × 10 = 4 × x → x = 15."
+  },
+  {
+   "s": "Quatro máquinas, trabalhando 6 horas por dia, embalam 240 caixas. Seis máquinas iguais, trabalhando 8 horas por dia, embalarão:",
+   "o": [
+    "320 caixas",
+    "360 caixas",
+    "400 caixas",
+    "480 caixas",
+    "540 caixas"
+   ],
+   "a": 3,
+   "e": "Máquinas e horas são diretamente proporcionais às caixas: 240 × (6/4) × (8/6) = 480."
+  },
+  {
+   "s": "Em um mapa na escala 1 : 50.000, a distância entre a escola e a prefeitura é de 4 cm. A distância real é de:",
+   "o": [
+    "2 km",
+    "200 m",
+    "20 km",
+    "500 m",
+    "4 km"
+   ],
+   "a": 0,
+   "e": "4 × 50.000 = 200.000 cm = 2.000 m = 2 km."
+  }
+ ],
+ "checks": {
+  "c13": {
+   "s": "Pare e responda: quais componentes da área de Linguagens estão nos anos iniciais?",
+   "o": [
+    "Língua Portuguesa, Arte, Educação Física e Língua Inglesa",
+    "Língua Portuguesa, Arte e Educação Física",
+    "Língua Portuguesa e Língua Inglesa"
+   ],
+   "a": 1,
+   "e": "A Língua Inglesa é obrigatória a partir do 6º ano. Nos anos iniciais, a área de Linguagens tem Língua Portuguesa, Arte e Educação Física."
+  },
+  "c14": {
+   "s": "Pare e responda: “Uma torneira enche 2 baldes em 6 minutos. Em quanto tempo enche 5 baldes?” A relação entre baldes e minutos é",
+   "o": [
+    "direta, e a resposta é 15 minutos",
+    "inversa, e a resposta é 2,4 minutos",
+    "direta, e a resposta é 12 minutos"
+   ],
+   "a": 0,
+   "e": "Mais baldes, mais tempo: direta. 2/5 = 6/x → 2x = 30 → x = 15 minutos."
+  }
+ }
+}

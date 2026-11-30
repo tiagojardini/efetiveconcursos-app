@@ -1,0 +1,202 @@
+{
+ "dia": 12,
+ "titulo": "Luckesi, Saeb/Ideb e médias",
+ "passos": [
+  "Ler Luckesi até as três tendências",
+  "Assistir ao vídeo sobre o livro de Luckesi",
+  "Ler Saeb e Ideb e assistir ao vídeo",
+  "Estudar o Bloco B e refazer os exemplos no papel",
+  "Revisar os flashcards",
+  "Fazer o quiz de 10 questões"
+ ],
+ "flash": [
+  [
+   "Pedagogia do exame (Luckesi).",
+   "Prática escolar centrada na nota e na aprovação ou reprovação, não na aprendizagem."
+  ],
+  [
+   "Exame × avaliação.",
+   "Exame: classificatório, pontual, seletivo, excludente. Avaliação: diagnóstica, processual, inclusiva, dialógica."
+  ],
+  [
+   "Conceito de avaliação em Luckesi.",
+   "Juízo de qualidade sobre dados relevantes, tendo em vista uma tomada de decisão."
+  ],
+  [
+   "Etapas do ato de avaliar.",
+   "Acolher o educando, diagnosticar (coletar dados e qualificar) e decidir (reorientar o ensino)."
+  ],
+  [
+   "Três tendências da Filosofia da Educação (Luckesi).",
+   "Redentora, reprodutora e transformadora."
+  ],
+  [
+   "O que é o Saeb?",
+   "Conjunto de avaliações externas do Inep, bienal, com testes de LP e MAT e questionários; avalia sistemas, não alunos."
+  ],
+  [
+   "Como se calcula o Ideb?",
+   "Desempenho no Saeb (padronizado de 0 a 10) × indicador de rendimento (aprovação, do Censo Escolar)."
+  ],
+  [
+   "Ideb 2025 da rede pública.",
+   "Anos iniciais 6,1; anos finais 5,0; ensino médio 4,3. Só os anos iniciais superaram a meta nacional."
+  ],
+  [
+   "Mediana.",
+   "Valor central dos dados em ordem; com quantidade par, média dos dois centrais."
+  ],
+  [
+   "Média ponderada.",
+   "Soma de (valor × peso) dividida pela soma dos pesos."
+  ],
+  [
+   "Setor de 25% num gráfico de pizza.",
+   "90° (25% de 360°)."
+  ]
+ ],
+ "quiz": [
+  {
+   "s": "Segundo Luckesi, a prática escolar predominante no Brasil caracteriza-se como “pedagogia do exame” porque:",
+   "o": [
+    "utiliza instrumentos variados de coleta de dados.",
+    "centra-se na nota, na aprovação e na reprovação, e não na aprendizagem.",
+    "prioriza o diagnóstico para reorientar o ensino.",
+    "dispensa o uso de provas escritas.",
+    "acolhe o educando em sua situação."
+   ],
+   "a": 1,
+   "e": "Os exames são classificatórios e excludentes; a avaliação é diagnóstica e inclusiva."
+  },
+  {
+   "s": "Para Luckesi, a avaliação da aprendizagem é:",
+   "o": [
+    "a atribuição de notas ao final de cada bimestre.",
+    "a verificação do número de acertos em uma prova.",
+    "um juízo de qualidade sobre dados relevantes, tendo em vista uma tomada de decisão.",
+    "um instrumento de seleção dos melhores alunos.",
+    "a comparação do desempenho de cada aluno com o da turma."
+   ],
+   "a": 2,
+   "e": "A tomada de decisão é o que diferencia avaliar de verificar."
+  },
+  {
+   "s": "Analise as características:<ol type=\"I\"><li>é pontual e classificatória;</li><li>é diagnóstica e processual;</li><li>tem caráter inclusivo e dialógico;</li><li>é seletiva e excludente.</li></ol>Na perspectiva de Luckesi, correspondem à avaliação da aprendizagem apenas:",
+   "o": [
+    "I e IV.",
+    "I e II.",
+    "II e IV.",
+    "III e IV.",
+    "II e III."
+   ],
+   "a": 4,
+   "e": "I e IV descrevem o exame."
+  },
+  {
+   "s": "Na obra Filosofia da Educação, de Luckesi, a tendência que entende a educação como instância que salva a sociedade, corrigindo seus desvios, é a:",
+   "o": [
+    "redentora.",
+    "reprodutora.",
+    "transformadora.",
+    "libertária.",
+    "tecnicista."
+   ],
+   "a": 0,
+   "e": "Redentora: educação como salvação. Reprodutora: reproduz a sociedade. Transformadora: mediação para transformar."
+  },
+  {
+   "s": "Uma professora aplicou uma atividade diagnóstica, percebeu que metade da turma não compreendia frações e reorganizou o planejamento, retomando o conteúdo com materiais concretos. Para Luckesi, ela:",
+   "o": [
+    "praticou um exame, pois aplicou uma atividade escrita.",
+    "apenas verificou a aprendizagem.",
+    "avaliou, pois usou os dados para decidir sobre o ensino.",
+    "agiu de forma classificatória.",
+    "descumpriu o planejamento anual, o que é vedado."
+   ],
+   "a": 2,
+   "e": "Coleta de dados + qualificação + decisão de reorientar o ensino = avaliação."
+  },
+  {
+   "s": "Sobre o Índice de Desenvolvimento da Educação Básica (Ideb), é correto afirmar que:",
+   "o": [
+    "é calculado apenas com as notas dos alunos no Saeb.",
+    "combina o desempenho dos estudantes no Saeb com o indicador de rendimento escolar (aprovação), obtido no Censo Escolar.",
+    "é aplicado individualmente para definir a aprovação de cada aluno.",
+    "é calculado pelas secretarias municipais com base em provas próprias.",
+    "varia de 0 a 100 pontos."
+   ],
+   "a": 1,
+   "e": "Ideb = desempenho (Saeb) × rendimento (Censo Escolar), em escala de 0 a 10."
+  },
+  {
+   "s": "Uma escola teve nota padronizada no Saeb igual a 6,0 e indicador de rendimento igual a 0,9. Seu Ideb é:",
+   "o": [
+    "6,9",
+    "5,1",
+    "6,0",
+    "5,4",
+    "6,6"
+   ],
+   "a": 3,
+   "e": "6,0 × 0,9 = 5,4."
+  },
+  {
+   "s": "As notas de um aluno em quatro provas foram 5, 7, 8 e 8. A média, a moda e a mediana são, respectivamente:",
+   "o": [
+    "7; 8; 7,5",
+    "7; 7; 8",
+    "7,5; 8; 7",
+    "7; 8; 8",
+    "6,5; 8; 7,5"
+   ],
+   "a": 0,
+   "e": "Média: 28 ÷ 4 = 7. Moda: 8. Mediana: média de 7 e 8 = 7,5."
+  },
+  {
+   "s": "Em uma escola, a nota final é a média ponderada da prova (peso 3), do trabalho (peso 2) e da participação (peso 1). Um aluno tirou 6 na prova, 9 no trabalho e 9 na participação. Sua nota final é:",
+   "o": [
+    "8,0",
+    "7,0",
+    "8,3",
+    "7,5",
+    "8,1"
+   ],
+   "a": 3,
+   "e": "(6 × 3 + 9 × 2 + 9 × 1) ÷ (3 + 2 + 1) = 45 ÷ 6 = 7,5. A média simples (8,0) ignora os pesos."
+  },
+  {
+   "s": "Em uma pesquisa com 200 alunos sobre o componente favorito, 30% escolheram Educação Física. Em um gráfico de setores, o ângulo correspondente a Educação Física e o número de alunos que a escolheram são:",
+   "o": [
+    "30° e 30 alunos",
+    "60° e 60 alunos",
+    "108° e 30 alunos",
+    "120° e 60 alunos",
+    "108° e 60 alunos"
+   ],
+   "a": 4,
+   "e": "30% de 360° = 108°; 30% de 200 = 60 alunos."
+  }
+ ],
+ "checks": {
+  "c28": {
+   "s": "Pare e responda: para Luckesi, o que diferencia avaliar de verificar?",
+   "o": [
+    "avaliar usa provas; verificar usa trabalhos",
+    "avaliar exige juízo de qualidade e tomada de decisão; verificar encerra-se na obtenção do dado",
+    "não há diferença entre os termos"
+   ],
+   "a": 1,
+   "e": "Verificar é obter o dado e parar. Avaliar é qualificar os dados e decidir o que fazer para que o aluno aprenda."
+  },
+  "c29": {
+   "s": "Pare e responda: prova peso 2 com nota 9 e trabalho peso 1 com nota 6. A média ponderada é",
+   "o": [
+    "7,5",
+    "8",
+    "7"
+   ],
+   "a": 1,
+   "e": "(9 × 2 + 6 × 1) ÷ 3 = 24 ÷ 3 = 8. A média simples daria 7,5."
+  }
+ }
+}

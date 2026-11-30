@@ -1,0 +1,197 @@
+{
+ "dia": 8,
+ "titulo": "Decreto 12.686, LBI e porcentagem",
+ "passos": [
+  "Ler o Bloco A até o Resumo de 1 minuto",
+  "Assistir ao vídeo de Mantoan sobre inclusão",
+  "Estudar o Bloco B e refazer os exemplos no papel",
+  "Revisar os flashcards",
+  "Fazer o quiz de 10 questões"
+ ],
+ "flash": [
+  [
+   "Decretos da Política Nacional de Educação Especial Inclusiva.",
+   "Decreto 12.686/2025, alterado pelo Decreto 12.773/2025; revogou o Decreto 7.611/2011."
+  ],
+  [
+   "Público da educação especial no decreto.",
+   "Estudantes com deficiência, com TEA (considerado deficiência) e com altas habilidades ou superdotação."
+  ],
+  [
+   "AEE complementar × suplementar.",
+   "Complementar: deficiência e TEA. Suplementar: altas habilidades ou superdotação."
+  ],
+  [
+   "A matrícula no AEE substitui a classe comum?",
+   "Não. A matrícula no AEE não substitui a matrícula e a frequência na classe comum."
+  ],
+  [
+   "É preciso laudo para o AEE?",
+   "Não. A oferta não pode ser condicionada a diagnóstico, laudo ou relatório; a identificação é pelo estudo de caso."
+  ],
+  [
+   "Formação: professor de AEE × profissional de apoio.",
+   "Professor de AEE: docência + 360 h de formação continuada. Profissional de apoio: nível médio + 180 h."
+  ],
+  [
+   "Conceito de pessoa com deficiência na LBI.",
+   "Impedimento de longo prazo (físico, mental, intelectual ou sensorial) que, em interação com barreiras, pode obstruir a participação plena."
+  ],
+  [
+   "Adaptação razoável e recusa.",
+   "Ajuste necessário, sem ônus desproporcional. Recusá-la é discriminação."
+  ],
+  [
+   "Escola privada pode cobrar a mais pelo aluno com deficiência?",
+   "Não. É vedada a cobrança de valores adicionais (LBI, art. 28, §1º)."
+  ],
+  [
+   "Juros simples: fórmulas.",
+   "J = C × i × t; M = C + J; taxa e tempo na mesma unidade."
+  ]
+ ],
+ "quiz": [
+  {
+   "s": "Analise as asserções sobre a Política Nacional de Educação Especial Inclusiva (Decreto 12.686/2025, com redação do Decreto 12.773/2025):<ol type=\"I\"><li>O estudante com transtorno do espectro autista é considerado pessoa com deficiência para fins da Política.</li><li>A educação especial é oferecida de forma transversal a todos os níveis, etapas e modalidades.</li><li>A oferta de educação especial ocorre preferencialmente na rede regular de ensino.</li><li>O atendimento educacional especializado substitui a matrícula na classe comum quando houver laudo médico.</li></ol>Está correto o que se afirma em:",
+   "o": [
+    "I e II, apenas.",
+    "I, II e III, apenas.",
+    "II e IV, apenas.",
+    "I, III e IV, apenas.",
+    "I, II, III e IV."
+   ],
+   "a": 1,
+   "e": "IV está errada: a matrícula no AEE não substitui a classe comum, e o laudo não é condição para o atendimento."
+  },
+  {
+   "s": "Uma família procura a escola municipal relatando dificuldades do filho, de 7 anos, na comunicação e na interação, mas ainda não tem diagnóstico. Segundo o Decreto 12.686/2025, a escola deve:",
+   "o": [
+    "aguardar o laudo médico para iniciar qualquer atendimento.",
+    "encaminhar o aluno a uma escola especial até que haja diagnóstico.",
+    "realizar o estudo de caso, com a família e o estudante, para identificar barreiras e definir o apoio, sem condicionar o AEE a laudo.",
+    "oferecer o AEE apenas se a família pagar a avaliação de um profissional de saúde.",
+    "transferir a responsabilidade do atendimento ao serviço de saúde."
+   ],
+   "a": 2,
+   "e": "O estudo de caso é a etapa inicial de identificação, e a oferta do AEE não pode ser condicionada a diagnóstico, laudo ou relatório (art. 11, §7º)."
+  },
+  {
+   "s": "Completa corretamente as lacunas, respectivamente:<br>“O atendimento educacional especializado é atividade pedagógica de caráter ______ para estudantes com deficiência e TEA, e ______ para estudantes com altas habilidades ou superdotação.”",
+   "o": [
+    "complementar – suplementar",
+    "suplementar – complementar",
+    "substitutivo – complementar",
+    "terapêutico – suplementar",
+    "clínico – pedagógico"
+   ],
+   "a": 0,
+   "e": "Complementar para deficiência e TEA; suplementar para altas habilidades ou superdotação."
+  },
+  {
+   "s": "De acordo com o Decreto 12.686/2025, com as alterações de 2025, a formação exigida do profissional de apoio escolar é:",
+   "o": [
+    "licenciatura em Pedagogia e especialização de 360 horas.",
+    "não há exigência de formação.",
+    "nível superior em qualquer área.",
+    "curso técnico em enfermagem.",
+    "formação inicial de, no mínimo, nível médio e formação continuada de, no mínimo, 180 horas."
+   ],
+   "a": 4,
+   "e": "Art. 15. O professor de AEE é que precisa de formação para a docência e 360 horas de formação continuada (art. 13)."
+  },
+  {
+   "s": "Segundo a Lei 13.146/2015, a recusa de adaptações razoáveis à pessoa com deficiência:",
+   "o": [
+    "é permitida às escolas privadas.",
+    "só é proibida no ensino superior.",
+    "é admitida quando a família não apresenta laudo.",
+    "constitui forma de discriminação.",
+    "depende de autorização do Conselho Escolar."
+   ],
+   "a": 3,
+   "e": "Art. 4º, §1º: considera-se discriminação a recusa de adaptações razoáveis e de tecnologias assistivas."
+  },
+  {
+   "s": "Uma escola particular informou aos pais de uma aluna com deficiência que a matrícula teria uma taxa adicional para custear o profissional de apoio. Conforme a Lei Brasileira de Inclusão, essa cobrança é:",
+   "o": [
+    "legal, pois o serviço é individual.",
+    "legal, desde que prevista no contrato.",
+    "vedada, pois é proibida a cobrança de valores adicionais de qualquer natureza em mensalidades, anuidades e matrículas.",
+    "legal apenas na educação infantil.",
+    "vedada apenas nas escolas confessionais."
+   ],
+   "a": 2,
+   "e": "Art. 28, §1º. Recusar ou cobrar valor adicional pela matrícula em razão da deficiência pode configurar crime (Lei 7.853/1989, art. 8º)."
+  },
+  {
+   "s": "Em uma escola de 400 alunos, 15% participam do projeto de leitura. Quantos alunos participam?",
+   "o": [
+    "15",
+    "40",
+    "45",
+    "75",
+    "60"
+   ],
+   "a": 4,
+   "e": "400 × 0,15 = 60."
+  },
+  {
+   "s": "Um kit de material escolar custava R$ 80,00 e teve aumento de 15%. Depois, em uma promoção, recebeu desconto de 20% sobre o novo preço. O preço final é:",
+   "o": [
+    "R$ 76,00",
+    "R$ 73,60",
+    "R$ 75,00",
+    "R$ 72,00",
+    "R$ 92,00"
+   ],
+   "a": 1,
+   "e": "80 × 1,15 = 92; 92 × 0,80 = 73,60."
+  },
+  {
+   "s": "Um capital de R$ 2.000,00 foi aplicado a juros simples de 2% ao mês durante 6 meses. O montante ao final é:",
+   "o": [
+    "R$ 2.024,00",
+    "R$ 2.120,00",
+    "R$ 2.240,00",
+    "R$ 2.400,00",
+    "R$ 2.252,32"
+   ],
+   "a": 2,
+   "e": "J = 2.000 × 0,02 × 6 = 240. M = 2.000 + 240 = 2.240. O valor 2.252,32 seria de juros compostos."
+  },
+  {
+   "s": "O número de alunos de uma escola passou de 500 para 600. O aumento percentual foi de:",
+   "o": [
+    "20%",
+    "16,7%",
+    "10%",
+    "25%",
+    "100%"
+   ],
+   "a": 0,
+   "e": "(600 − 500) ÷ 500 = 0,20 = 20%. Divide-se pelo valor inicial; dividir por 600 daria 16,7%."
+  }
+ ],
+ "checks": {
+  "c18": {
+   "s": "Pare e responda: pelo Decreto 12.686/2025, para que um aluno receba AEE, a escola",
+   "o": [
+    "deve exigir laudo médico com o diagnóstico",
+    "identifica a necessidade por meio do estudo de caso, sem exigir laudo",
+    "precisa de autorização do Conselho Tutelar"
+   ],
+   "a": 1,
+   "e": "A oferta do AEE não pode ser condicionada a diagnóstico, laudo ou relatório de profissional de saúde. A identificação é feita pelo estudo de caso."
+  },
+  "c19": {
+   "s": "Pare e responda: um produto de R$ 200,00 subiu 10% e depois teve desconto de 10%. O preço final é",
+   "o": [
+    "R$ 200,00",
+    "R$ 198,00",
+    "R$ 202,00"
+   ],
+   "a": 1,
+   "e": "200 × 1,10 × 0,90 = 200 × 0,99 = 198. Aumento e desconto de mesma taxa não se anulam."
+  }
+ }
+}
