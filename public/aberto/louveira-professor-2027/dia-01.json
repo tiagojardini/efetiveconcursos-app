@@ -47,7 +47,7 @@
   ],
   [
    "Fundeb: 70% e 50% de quê?",
-   "70% de cada fundo para profissionais em efetivo exercício; 50% da complementação VAAT para a educação infantil."
+   "70% dos recursos anuais do fundo, excluída a complementação-VAAR, para profissionais em efetivo exercício; 50% do valor global da complementação-VAAT para a educação infantil (conta nacional)."
   ]
  ],
  "quiz": [
@@ -112,7 +112,7 @@
    "e": "12% em 2021, 15% em 2022, 17% em 2023, 19% em 2024, 21% em 2025 e 23% em 2026."
   },
   {
-   "s": "Completa corretamente as lacunas, respectivamente:<br>“Proporção não inferior a ______ de cada fundo será destinada ao pagamento dos profissionais da educação básica em efetivo exercício, e ______ dos recursos da complementação VAAT serão destinados à educação infantil.”",
+   "s": "Completa corretamente as lacunas, respectivamente:<br>“Excluída a complementação-VAAR, pelo menos ______ dos recursos anuais do Fundeb em cada rede de ensino devem remunerar os profissionais da educação básica em efetivo exercício. À educação infantil destinam-se ______ do valor global da complementação-VAAT.”",
    "o": [
     "60% – 30%",
     "80% – 50%",
@@ -121,7 +121,7 @@
     "50% – 70%"
    ],
    "a": 3,
-   "e": "Art. 212-A, XI (70%) e §3º (50% da complementação VAAT para a educação infantil)."
+   "e": "Art. 212-A, XI, e Lei do Fundeb, art. 26: o mínimo de 70% para remuneração é calculado depois de excluir o VAAR. Art. 212-A, §3º, e Lei do Fundeb, art. 28: os 50% para a educação infantil incidem sobre a complementação-VAAT no país; cada município beneficiado tem seu percentual mínimo definido pelo indicador de educação infantil."
   },
   {
    "s": "De acordo com o texto “Vaga não é favor”, é correto afirmar:",
@@ -181,7 +181,7 @@
     "provas, títulos ou entrevista"
    ],
    "a": 1,
-   "e": "Art. 206, V: provas e títulos. É por isso que o edital de Louveira tem Prova de Títulos."
+   "e": "Art. 206, V: o ingresso na carreira das redes públicas exige provas e títulos. Por isso o edital de Louveira prevê prova objetiva e prova de títulos."
   },
   "c2": {
    "s": "Pare e responda: segundo o art. 208, I, a educação básica é obrigatória e gratuita",
@@ -191,17 +191,17 @@
     "dos 4 aos 17 anos"
    ],
    "a": 2,
-   "e": "Dos 4 aos 17 anos, desde a EC 59/2009. “Dos 6 aos 14” era a redação antiga."
+   "e": "Dos 4 aos 17 anos, desde a EC 59/2009. Antes dela, o art. 208, I, previa a obrigatoriedade do ensino fundamental, sem faixa de idade. Os 6 anos vêm da lei do ensino fundamental de nove anos (Lei 11.274/2006), não da Constituição."
   },
   "c3": {
-   "s": "Pare e responda: qual parcela mínima de cada fundo do Fundeb vai para os profissionais da educação básica em efetivo exercício?",
+   "s": "Pare e responda: excluída a complementação-VAAR, qual parcela mínima dos recursos anuais do Fundeb vai para os profissionais da educação básica em efetivo exercício?",
    "o": [
     "60%",
     "70%",
     "80%"
    ],
    "a": 1,
-   "e": "Art. 212-A, XI: proporção não inferior a 70%."
+   "e": "Art. 212-A, XI: proporção não inferior a 70%, calculada sem a complementação-VAAR (Lei do Fundeb, art. 26)."
   },
   "c4": {
    "s": "Pare e responda: qual é a ideia central do texto “Vaga não é favor”?",
