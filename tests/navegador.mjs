@@ -79,6 +79,9 @@ ok(/Dia 30 · seg, 11\/01/.test(crono), "Dia 30 cai em seg, 11/01");
 ok((crono.match(/Abrir a aula/g) || []).length === 13, "13 aulas prontas no cronograma");
 ok(await ev(`document.querySelector('.linha.hoje')?.innerText.includes('Sua próxima aula') && getComputedStyle(document.querySelector('.linha.hoje')).backgroundColor !== 'rgb(255, 255, 255)'`), "A3: próxima aula destacada em verde no cronograma");
 await foto("06-cronograma");
+// 4b. Aba "Aula" a partir do Cronograma (bug de 30/11: ficava em "Abrindo a aula…")
+await ev(`document.querySelector('.tab[data-aba=aula]').click()`); await espera(1500);
+ok((await ev(`location.hash`)) === "#aula-2" && (await ev(`!!document.querySelector('.day-art h2')`)), "aba Aula abre a próxima aula (Dia 2) e o conteúdo carrega");
 // 5. Aula ainda não pronta
 await ir(BASE + "/curso/#aula-14"); await espera(300);
 ok(/sendo preparada/.test(await ev(`document.querySelector('#app').innerText`)), "Dia 14 mostra 'sendo preparada'");

@@ -343,7 +343,14 @@ function rota() {
   if (h === "#erros") return telaErros();
   const m = /^#aula-(\d+)$/.exec(h);
   if (m) return telaAula(+m[1]);
-  if (h === "#aula") return telaAula(proxima() || store.get("ultimaAula", 1));
+  if (h === "#aula") {
+    // A aba "Aula" leva a #aula; troca pelo #aula-N antes de abrir, senão a
+    // conferência de "a aluna ainda está nesta aula?" em telaAula descarta a
+    // aula carregada e a tela fica parada em "Abrindo a aula…" (bug de 30/11).
+    const n = proxima() || store.get("ultimaAula", 1);
+    history.replaceState(null, "", `#aula-${n}`);
+    return telaAula(n);
+  }
   return telaHoje();
 }
 
