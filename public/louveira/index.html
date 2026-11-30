@@ -42,7 +42,7 @@
     <button class="btn sec" data-duvida type="button">Tenho uma dúvida</button>
   </section>
 
-  <footer class="legal">Material de uso individual. É proibido reproduzir, revender ou compartilhar este conteúdo, no todo ou em parte (Lei 9.610/1998). Vídeos de terceiros são exibidos a partir dos canais oficiais de seus autores.<br><a href="/privacidade/">Privacidade</a> · <a href="/termos/">Termos de uso</a></footer>
+  <footer class="legal">Material de uso individual. É proibido reproduzir, revender ou compartilhar este conteúdo, no todo ou em parte (Lei 9.610/1998). Vídeos de terceiros são exibidos a partir dos canais oficiais de seus autores.<br><a href="/privacidade/">Privacidade</a> · <a href="/termos/">Termos de uso</a><br><span data-empresa="rodape" hidden></span></footer>
 </main>
 
 <div class="venda"><div class="in">
@@ -68,6 +68,8 @@
 
 <script type="module">
 import { criarStore, carregarAula, montarAula } from "/assets/aula.js";
+import { preencherEmpresa } from "/assets/empresa.js";
+preencherEmpresa();
 
 const ID = document.body.dataset.concurso;
 const store = criarStore(`efetive:${ID}:amostra:`);

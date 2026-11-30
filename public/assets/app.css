@@ -231,6 +231,9 @@ footer.legal{margin-top:28px;font-size:.8rem;color:var(--rotulo)}
 .rodape{margin-top:32px;padding-top:16px;border-top:1px solid var(--borda);display:grid;gap:4px;font-size:.85rem;color:var(--rotulo)}
 .rodape p{margin:0}
 .rodape nav{display:flex;flex-wrap:wrap;gap:6px 16px}
+/* rodapé do app do curso: nome fantasia + CNPJ, acima da barra de abas */
+body.curso main{padding-bottom:24px}
+.rodape-app{max-width:760px;margin:0 auto;padding:16px 16px calc(96px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--borda);display:grid;gap:2px;font-size:.8rem;color:var(--rotulo);text-align:center}
 .doc h1{font-size:clamp(1.5rem,5vw,1.9rem);font-weight:800;margin:24px 0 6px}
 .doc h2{font-size:1.15rem;font-weight:700;margin:24px 0 6px}
 .doc p,.doc ul{margin:0 0 10px}

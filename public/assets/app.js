@@ -3,6 +3,7 @@
 
 import { montarCronograma, hojeISO, formatar, diasEntre, somarDias } from "./cronograma.js";
 import { criarStore, carregarAula, montarAula, montarErros, contarErros, escapar } from "./aula.js";
+import { preencherEmpresa } from "./empresa.js";
 
 const ID = document.body.dataset.concurso;
 const app = document.getElementById("app");
@@ -347,6 +348,7 @@ function rota() {
 }
 
 async function iniciar() {
+  preencherEmpresa();
   try {
     const r = await fetch(`/aberto/${ID}/concurso.json`);
     cfg = await r.json();

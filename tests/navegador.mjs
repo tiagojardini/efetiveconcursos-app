@@ -49,6 +49,7 @@ await ev(`document.querySelector('#form-plano button[type=submit]').click()`); a
 const hoje = await ev(`document.querySelector('#app').innerText`);
 ok(/Olá, Ana!/.test(hoje) && /Faltam \d+ dias/.test(hoje), "Hoje: saudação e prazo");
 ok(/Hoje · Dia 1 de 30/i.test(hoje), "Hoje: Dia 1 de 30");
+ok(await ev(`document.querySelector('.rodape-app').innerText.includes('Efetive Concursos · CNPJ 51.248.829/0001-49')`), "rodapé do app: nome fantasia + CNPJ");
 await foto("02-hoje");
 // 3. Aula 1
 await ev(`document.querySelector('a.btn.prim').click()`); await espera(1500);
@@ -116,6 +117,7 @@ await ir(BASE + "/curso/#hoje"); await foto("08-hoje-desktop");
 await tela(390, 844, true);
 await ir(BASE + "/louveira/?utm_source=meta&utm_campaign=teste&fbclid=abc"); await espera(800);
 ok(await ev(`!!document.querySelector('.day-art h2')`), "aula grátis carrega a Aula 1");
+ok(await ev(`document.querySelector('footer.legal').innerText.includes('Efetive Concursos · CNPJ 51.248.829/0001-49') && !/TIXOOM/.test(document.querySelector('footer.legal').innerText)`), "rodapé da aula grátis: nome fantasia + CNPJ, sem razão social");
 ok(await ev(`(()=>{const u=new URL(document.querySelector('[data-checkout]').href);return u.host==='pay.hub.la'&&u.searchParams.get('utm_source')==='meta'&&u.searchParams.get('utm_campaign')==='teste'&&u.searchParams.get('fbclid')==='abc'})()`), "UTMs do anúncio chegam ao link do checkout");
 await foto("09-aula-gratis");
 await ev(`(async()=>{for(let i=0;i<10;i++){const q=document.querySelectorAll('[data-quiz] .q')[i];q.querySelectorAll('.opt')[0].click();await new Promise(r=>setTimeout(r,30));}})()`);
