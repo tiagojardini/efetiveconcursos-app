@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { tratarFalta, LIMITE } from "../workers/hubla/falta.js";
+import { tratarFalta, tratarDuvida, LIMITE } from "../workers/hubla/falta.js";
 
 const ENV = { AVISO_PARA: "tiago@exemplo.com, renata@exemplo.com", AVISO_DE: "avisos@efetiveconcursos.com.br" };
 const SITE = "https://efetiveconcursos.com.br";
@@ -64,4 +64,42 @@ test("campo-isca preenchido finge sucesso e não envia", async () => {
 test("falha no envio devolve 500", async () => {
   const r = await tratarFalta(pedido({ texto: "tempo" }), ENV, async () => { throw new Error("x"); });
   assert.equal(r.status, 500);
+});
+
+// ---------- dúvida (caixa "Dúvida?", 30/11) ----------
+
+const lerCabecalho = (bruto, nome) => bruto.match(new RegExp(`^${nome}: (.+)$`, "m"))?.[1];
+const lerAssunto = (bruto) => Buffer.from(lerCabecalho(bruto, "Subject").match(/B\?(.+)\?=/)[1], "base64").toString("utf8");
+
+test("dúvida com e-mail sai com Reply-To na aluna", async () => {
+  const { enviados, enviar } = capturar();
+  const r = await tratarDuvida(pedido({ concurso: "Preparatório Professor Louveira-SP 2027", texto: "O curso tem certificado?", email: "maria@exemplo.com" }), ENV, enviar);
+  assert.equal(r.status, 200);
+  assert.equal(enviados.length, 2);
+  assert.equal(lerCabecalho(enviados[0].bruto, "Reply-To"), "<maria@exemplo.com>");
+  assert.equal(lerAssunto(enviados[0].bruto), "Dúvida: O curso tem certificado?");
+  const corpo = lerCorpo(enviados[0].bruto);
+  assert.match(corpo, /De: maria@exemplo.com/);
+  assert.match(corpo, /Responda este e-mail/);
+});
+
+test("dúvida sem e-mail, ou com e-mail inválido, é recusada", async () => {
+  const { enviados, enviar } = capturar();
+  for (const email of [undefined, "", "maria", "maria@exemplo", "a b@exemplo.com", "x@y.com>\r\nBcc: z@w.com", "a".repeat(115) + "@x.com"]) {
+    assert.equal((await tratarDuvida(pedido({ texto: "oi", email }), ENV, enviar)).status, 400, String(email));
+  }
+  assert.equal(enviados.length, 0);
+});
+
+test("dúvida com campo-isca finge sucesso e não envia", async () => {
+  const { enviados, enviar } = capturar();
+  const r = await tratarDuvida(pedido({ texto: "oi", email: "bot@exemplo.com", site: "x" }), ENV, enviar);
+  assert.equal(r.status, 200);
+  assert.equal(enviados.length, 0);
+});
+
+test("o 'O que falta' continua anônimo, sem Reply-To", async () => {
+  const { enviados, enviar } = capturar();
+  await tratarFalta(pedido({ texto: "tempo", email: "maria@exemplo.com" }), ENV, enviar);
+  assert.equal(lerCabecalho(enviados[0].bruto, "Reply-To"), undefined);
 });

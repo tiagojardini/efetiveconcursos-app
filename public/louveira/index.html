@@ -17,6 +17,15 @@
   .venda .in{max-width:760px;margin:0 auto;display:flex;gap:10px;align-items:center}
   .venda .btn{flex:1}
   .venda .zap{flex:0 0 auto;width:auto;padding-inline:18px}
+  /* Caixa "Dúvida?" (30/11): a aluna escreve aqui, sem abrir o app de e-mail. */
+  #duvida{width:min(520px,calc(100vw - 24px));max-height:calc(100dvh - 24px);border:0;border-radius:var(--r-card);padding:0;background:var(--papel);color:var(--texto);box-shadow:var(--sombra)}
+  #duvida::backdrop{background:rgba(31,42,46,.55)}
+  #duvida form{display:grid;gap:14px;padding:22px 20px 20px}
+  #duvida h2{font-size:1.3rem}
+  #duvida p{margin:0}
+  #duvida input[type=email]{font:inherit;font-size:1rem;padding:12px 14px;border:1.5px solid var(--borda);border-radius:var(--r-btn);background:#fff;color:var(--titulo);min-height:50px;width:100%}
+  #duvida .acoes{display:grid;gap:8px}
+  .isca{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 </style>
 </head>
 <body data-concurso="louveira-professor-2027">
@@ -39,7 +48,7 @@
     <h2>Gostou? O curso completo segue esse formato até a prova.</h2>
     <p>São 30 aulas no seu ritmo: você escolhe quando começa e em que dias estuda, e o plano mostra o que estudar hoje. Tem quiz no formato da banca em toda aula, revisão pelos seus erros e 3 simulados completos na reta final.</p>
     <a class="btn prim" data-checkout href="#">Quero o curso completo</a>
-    <a class="btn sec" data-duvida href="mailto:contato@efetiveconcursos.com.br">Tenho uma dúvida</a>
+    <button class="btn sec" data-duvida type="button">Tenho uma dúvida</button>
   </section>
 
   <footer class="legal">Material de uso individual. É proibido reproduzir, revender ou compartilhar este conteúdo, no todo ou em parte (Lei 9.610/1998). Vídeos de terceiros são exibidos a partir dos canais oficiais de seus autores.<br><a href="/privacidade/">Privacidade</a> · <a href="/termos/">Termos de uso</a></footer>
@@ -47,8 +56,24 @@
 
 <div class="venda"><div class="in">
   <a class="btn prim" data-checkout href="#">Quero o curso completo</a>
-  <a class="btn sec zap" data-duvida href="mailto:contato@efetiveconcursos.com.br" aria-label="Tirar dúvida por e-mail">Dúvida?</a>
+  <button class="btn sec zap" data-duvida type="button" aria-label="Mandar uma dúvida">Dúvida?</button>
 </div></div>
+
+<dialog id="duvida" aria-labelledby="duvida-titulo">
+  <form method="dialog" novalidate>
+    <h2 id="duvida-titulo">Qual é a sua dúvida?</h2>
+    <label class="campo"><span>Sua dúvida</span>
+      <textarea id="duvida-texto" rows="4" maxlength="500" placeholder="Ex.: como funciona o acesso, até quando posso estudar…"></textarea></label>
+    <label class="campo"><span>Seu e-mail, para a gente responder</span>
+      <input type="email" id="duvida-email" autocomplete="email" inputmode="email" maxlength="120" placeholder="voce@exemplo.com"></label>
+    <input type="text" id="duvida-site" class="isca" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="muted" id="duvida-status" role="status"></p>
+    <div class="acoes">
+      <button class="btn prim" id="duvida-enviar" type="button">Enviar</button>
+      <button class="btn link" value="fechar">Fechar</button>
+    </div>
+  </form>
+</dialog>
 
 <script type="module">
 import { criarStore, carregarAula, montarAula } from "/assets/aula.js";
@@ -56,17 +81,50 @@ import { criarStore, carregarAula, montarAula } from "/assets/aula.js";
 const ID = document.body.dataset.concurso;
 const store = criarStore(`efetive:${ID}:amostra:`);
 const cfg = await (await fetch(`/aberto/${ID}/concurso.json`)).json();
-// Sem WhatsApp no teste (29/11): dúvida por e-mail ao contato@ e a resposta
-// do "O que falta" vai para o Worker, que a manda por e-mail (venda.resposta).
+// Sem WhatsApp no teste (29/11). A dúvida (venda.duvida) e a resposta do
+// "O que falta" (venda.resposta) vão para o Worker, que as manda por e-mail.
+// Nada de mailto: no PC ele abria o assistente do Outlook (30/11).
 const CONTATO = "contato@efetiveconcursos.com.br";
+const enviarMensagem = async (url, dados) => {
+  const r = await fetch(url, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ concurso: cfg.nomeVenda, ...dados }) });
+  if (!r.ok) throw new Error(String(r.status));
+};
+const erroEnvio = `Não conseguimos enviar agora. Tente de novo em instantes ou escreva para ${CONTATO}.`;
 
 // Links de compra e de dúvida (preencher "venda" no concurso.json).
 document.querySelectorAll("[data-checkout]").forEach((a) => {
   if (cfg.venda.checkout) a.href = cfg.venda.checkout;
   else { a.setAttribute("aria-disabled", "true"); a.textContent = "Link de compra em breve"; a.addEventListener("click", (e) => e.preventDefault()); }
 });
-document.querySelectorAll("[data-duvida]").forEach((a) => {
-  a.href = `mailto:${CONTATO}?subject=${encodeURIComponent(`Dúvida sobre o ${cfg.nomeVenda}`)}&body=${encodeURIComponent("Oi! Fiz a Aula 1 e tenho uma dúvida:\n\n")}`;
+// Caixa "Dúvida?": texto + e-mail para resposta, enviados sem sair da página.
+const dlg = document.getElementById("duvida");
+const dTexto = document.getElementById("duvida-texto");
+const dEmail = document.getElementById("duvida-email");
+const dStatus = document.getElementById("duvida-status");
+const dEnviar = document.getElementById("duvida-enviar");
+document.querySelectorAll("[data-duvida]").forEach((b) => b.addEventListener("click", () => {
+  if (dEnviar.hidden) { dTexto.value = ""; dTexto.disabled = dEmail.disabled = false; dEnviar.hidden = false; dStatus.textContent = ""; }
+  dlg.showModal();
+  dTexto.focus();
+}));
+dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
+dEnviar.addEventListener("click", async () => {
+  const texto = dTexto.value.trim();
+  const email = dEmail.value.trim();
+  if (!texto) { dStatus.textContent = "Escreva sua dúvida antes de enviar."; dTexto.focus(); return; }
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { dStatus.textContent = "Confira seu e-mail: é por ele que a gente responde."; dEmail.focus(); return; }
+  dEnviar.disabled = true;
+  dStatus.textContent = "Enviando…";
+  try {
+    await enviarMensagem(cfg.venda.duvida, { texto, email, site: document.getElementById("duvida-site").value });
+    dTexto.disabled = dEmail.disabled = true;
+    dEnviar.hidden = true;
+    dStatus.textContent = "Recebemos! Respondemos no seu e-mail em até 1 dia útil.";
+  } catch {
+    dStatus.textContent = erroEnvio;
+  } finally {
+    dEnviar.disabled = false;
+  }
 });
 
 const caixa = document.getElementById("aula");
@@ -95,18 +153,13 @@ document.addEventListener("click", async (e) => {
   botao.disabled = true;
   status.textContent = "Enviando…";
   try {
-    const r = await fetch(cfg.venda.resposta, {
-      method: "POST",
-      headers: { "content-type": "application/json" },
-      body: JSON.stringify({ concurso: cfg.nomeVenda, texto, site: document.getElementById("falta-site").value }),
-    });
-    if (!r.ok) throw new Error(String(r.status));
+    await enviarMensagem(cfg.venda.resposta, { texto, site: document.getElementById("falta-site").value });
     document.getElementById("falta").disabled = true;
     botao.hidden = true;
     status.textContent = "Obrigada! Recebemos sua resposta.";
   } catch {
     botao.disabled = false;
-    status.innerHTML = `Não conseguimos enviar agora. Tente de novo em instantes ou escreva para <a href="mailto:${CONTATO}">${CONTATO}</a>.`;
+    status.textContent = erroEnvio;
   }
 });
 </script>

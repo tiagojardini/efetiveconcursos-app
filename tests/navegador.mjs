@@ -94,6 +94,13 @@ await foto("09-aula-gratis");
 await ev(`(async()=>{for(let i=0;i<10;i++){const q=document.querySelectorAll('[data-quiz] .q')[i];q.querySelectorAll('.opt')[0].click();await new Promise(r=>setTimeout(r,30));}})()`);
 ok(await ev(`!!document.querySelector('#falta')`), "pergunta 'O que falta' aparece no fim do quiz");
 await ev(`document.querySelector('#falta').scrollIntoView({block:'center'})`); await foto("10-pergunta");
+await ev(`document.querySelector('.venda [data-duvida]').click()`); await espera(200);
+ok(await ev(`document.querySelector('#duvida').open && document.activeElement.id === 'duvida-texto'`), "Dúvida? abre a caixa de texto, com o cursor na dúvida");
+await ev(`document.querySelector('#duvida-texto').value='teste'; document.querySelector('#duvida-email').value='sem-arroba'; document.querySelector('#duvida-enviar').click()`);
+ok(/Confira seu e-mail/.test(await ev(`document.querySelector('#duvida-status').textContent`)), "caixa de dúvida pede um e-mail válido antes de enviar");
+await foto("11-duvida");
+await ev(`document.querySelector('#duvida button[value=fechar]').click()`);
+ok(await ev(`!document.querySelector('#duvida').open`), "Fechar fecha a caixa de dúvida");
 // 10. Curso não deve carregar conteúdo fechado por /aberto
 const st = await ev(`fetch('/aberto/louveira-professor-2027/dia-02.html').then(r=>r.status)`);
 ok(st === 404, "Dia 2 não está na pasta aberta (status " + st + ")");
