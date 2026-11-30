@@ -110,9 +110,29 @@ main{max-width:760px;margin:0 auto;padding:0 16px calc(96px + env(safe-area-inse
 .navaula button:last-child{justify-self:stretch}
 .navaula button{flex:1;border:1.5px solid var(--borda);background:#fff;border-radius:10px;padding:10px;min-height:46px;font-weight:600;color:var(--titulo);cursor:pointer}
 .navaula button[disabled]{opacity:.4;cursor:default}
+.navaula button.atual{border:0;cursor:pointer}
+
+/* ---------- folha (dialog): "Ir para o dia" no curso e "Dúvida?" na aula grátis ---------- */
+.folha{width:min(520px,calc(100vw - 24px));max-height:calc(100dvh - 24px);border:0;border-radius:var(--r-card);padding:0;background:var(--papel);color:var(--texto);box-shadow:var(--sombra)}
+.folha::backdrop{background:rgba(31,42,46,.55)}
+.folha form,.folha .folha-in{display:grid;gap:14px;padding:22px 20px 20px}
+.folha h2{font-size:1.3rem}
+.folha h3{font-size:.9rem;font-weight:600;color:var(--rotulo);margin:4px 0 -6px}
+.folha p{margin:0}
+.folha input[type=email]{font:inherit;font-size:1rem;padding:12px 14px;border:1.5px solid var(--borda);border-radius:var(--r-btn);background:#fff;color:var(--titulo);min-height:50px;width:100%}
+.grade-dias{display:grid;grid-template-columns:repeat(auto-fill,minmax(58px,1fr));gap:8px}
+.grade-dias .dia{display:grid;place-items:center;gap:0;min-height:56px;border:1.5px solid var(--borda);border-radius:10px;background:var(--branco);color:var(--titulo);font:700 1.1rem/1.1 var(--font);cursor:pointer;padding:6px 2px}
+.grade-dias .dia small{font-size:.66rem;font-weight:600;color:var(--rotulo)}
+.grade-dias .dia:hover{border-color:var(--verde)}
+.grade-dias .dia.feito{background:var(--papel);color:var(--rotulo)}
+.grade-dias .dia.prox{border:2px solid var(--verde)}
+.grade-dias .dia.breve{background:transparent;color:var(--futuro);border-style:dashed}
+.grade-dias .dia.aberto{background:var(--verde);border-color:var(--verde);color:var(--branco)}
+.grade-dias .dia.aberto small{color:var(--branco)}
+.isca{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .fim-aula{margin:20px 0;display:grid;gap:8px}
 
-/* ---------- conteúdo das aulas (HTML da Renata, classes do caderno) ---------- */
+/* ---------- conteúdo das aulas (HTML das aulas, classes do caderno) ---------- */
 .day-art{background:var(--branco);border-radius:var(--r-card);box-shadow:var(--sombra);padding:clamp(18px,4vw,36px);margin:0}
 .day-art h2{font-size:clamp(1.4rem,4.6vw,1.75rem);font-weight:800}
 .day-art h3{font-size:1.2rem;font-weight:700;margin-top:28px}

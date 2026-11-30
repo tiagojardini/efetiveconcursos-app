@@ -17,15 +17,7 @@
   .venda .in{max-width:760px;margin:0 auto;display:flex;gap:10px;align-items:center}
   .venda .btn{flex:1}
   .venda .zap{flex:0 0 auto;width:auto;padding-inline:18px}
-  /* Caixa "Dúvida?" (30/11): a aluna escreve aqui, sem abrir o app de e-mail. */
-  #duvida{width:min(520px,calc(100vw - 24px));max-height:calc(100dvh - 24px);border:0;border-radius:var(--r-card);padding:0;background:var(--papel);color:var(--texto);box-shadow:var(--sombra)}
-  #duvida::backdrop{background:rgba(31,42,46,.55)}
-  #duvida form{display:grid;gap:14px;padding:22px 20px 20px}
-  #duvida h2{font-size:1.3rem}
-  #duvida p{margin:0}
-  #duvida input[type=email]{font:inherit;font-size:1rem;padding:12px 14px;border:1.5px solid var(--borda);border-radius:var(--r-btn);background:#fff;color:var(--titulo);min-height:50px;width:100%}
   #duvida .acoes{display:grid;gap:8px}
-  .isca{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 </style>
 </head>
 <body data-concurso="louveira-professor-2027">
@@ -35,7 +27,6 @@
 </div></header>
 
 <main>
-  <!-- RASCUNHO de texto: revisar na quinta (26/11), depois da resposta da Renata sobre aparecer na oferta (P15). -->
   <section class="hero">
     <span class="tag coral">Aula 1 grátis</span>
     <h1>Preparatório Professor Louveira-SP 2027</h1>
@@ -59,7 +50,7 @@
   <button class="btn sec zap" data-duvida type="button" aria-label="Mandar uma dúvida">Dúvida?</button>
 </div></div>
 
-<dialog id="duvida" aria-labelledby="duvida-titulo">
+<dialog id="duvida" class="folha" aria-labelledby="duvida-titulo">
   <form method="dialog" novalidate>
     <h2 id="duvida-titulo">Qual é a sua dúvida?</h2>
     <label class="campo"><span>Sua dúvida</span>
@@ -91,9 +82,27 @@ const enviarMensagem = async (url, dados) => {
 };
 const erroEnvio = `Não conseguimos enviar agora. Tente de novo em instantes ou escreva para ${CONTATO}.`;
 
+// UTMs do anúncio seguem até o checkout: sem eles, o menu Marketing da Hubla
+// não liga a venda ao anúncio (30/11). Guardados na sessão para sobreviver a um recarregar.
+const RASTREIO = /^(utm_\w+|fbclid|src|sck)$/;
+const rastreio = (() => {
+  const daUrl = [...new URLSearchParams(location.search)].filter(([k]) => RASTREIO.test(k));
+  try {
+    if (daUrl.length) sessionStorage.setItem("efetive:rastreio", JSON.stringify(daUrl));
+    return daUrl.length ? daUrl : JSON.parse(sessionStorage.getItem("efetive:rastreio") || "[]");
+  } catch {
+    return daUrl;
+  }
+})();
+const comRastreio = (url) => {
+  const u = new URL(url);
+  rastreio.forEach(([k, v]) => u.searchParams.set(k, v));
+  return u.toString();
+};
+
 // Links de compra e de dúvida (preencher "venda" no concurso.json).
 document.querySelectorAll("[data-checkout]").forEach((a) => {
-  if (cfg.venda.checkout) a.href = cfg.venda.checkout;
+  if (cfg.venda.checkout) a.href = comRastreio(cfg.venda.checkout);
   else { a.setAttribute("aria-disabled", "true"); a.textContent = "Link de compra em breve"; a.addEventListener("click", (e) => e.preventDefault()); }
 });
 // Caixa "Dúvida?": texto + e-mail para resposta, enviados sem sair da página.

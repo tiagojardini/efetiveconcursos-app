@@ -220,12 +220,14 @@ async function telaAula(n) {
   // A3 (25/11): no Dia 1, "← Dia 1" apagado e "Dia 2 →" forte pareciam dizer
   // que a aluna estava no Dia 2. O dia aberto fica no meio, em verde; as setas
   // só aparecem quando existe dia antes ou depois.
+  // "Dia N ▾" abre a grade com os 30 dias: qualquer aula em 2 toques (30/11).
   const nav = `<div class="navaula">
       ${n > 1 ? `<button data-ir="#aula-${n - 1}" aria-label="Ir para a aula do Dia ${n - 1}">← Dia ${n - 1}</button>` : `<span class="vazio"></span>`}
-      <span class="atual" aria-current="page">Dia ${n}</span>
+      <button class="atual" id="escolher-dia" aria-haspopup="dialog" aria-label="Dia ${n}. Escolher outro dia">Dia ${n} ▾</button>
       ${n < total ? `<button data-ir="#aula-${n + 1}" aria-label="Ir para a aula do Dia ${n + 1}">Dia ${n + 1} →</button>` : `<span class="vazio"></span>`}</div>`;
   app.innerHTML = `${nav}<div id="aula"><p class="muted">Abrindo a aula…</p></div><div id="fim"></div>`;
   app.querySelectorAll("[data-ir]").forEach((b) => b.addEventListener("click", () => (location.hash = b.dataset.ir)));
+  app.querySelector("#escolher-dia").addEventListener("click", () => abrirDias(n));
   topo();
   const caixa = app.querySelector("#aula");
   if (!pronta(n)) {
@@ -247,6 +249,53 @@ async function telaAula(n) {
     return;
   }
   desenharFim(n);
+}
+
+// Folha "Ir para o dia": os 30 dias por semana, com o aberto, os feitos,
+// a próxima aula e os que ainda não chegaram. Um toque abre a aula.
+function abrirDias(atual) {
+  let dlg = document.getElementById("dias");
+  if (!dlg) {
+    dlg = document.createElement("dialog");
+    dlg.id = "dias";
+    dlg.className = "folha";
+    dlg.setAttribute("aria-labelledby", "dias-titulo");
+    document.body.append(dlg);
+    dlg.addEventListener("click", (e) => {
+      if (e.target === dlg || e.target.closest("[data-fechar]")) return dlg.close();
+      const b = e.target.closest("[data-dia]");
+      if (!b) return;
+      dlg.close();
+      location.hash = `#aula-${b.dataset.dia}`;
+    });
+  }
+  const f = feitos();
+  const prox = proxima();
+  dlg.innerHTML = `<div class="folha-in">
+    <h2 id="dias-titulo">Ir para o dia</h2>
+    ${cfg.plano
+      .map(
+        (s) => `<h3>${escapar(s.semana)}</h3><div class="grade-dias">${s.dias
+          .map((d) => {
+            const c = ["dia"];
+            let extra = "";
+            if (d.dia === atual) c.push("aberto");
+            else if (f[d.dia]) c.push("feito");
+            if (d.dia === prox && d.dia !== atual) c.push("prox");
+            if (!pronta(d.dia)) {
+              c.push("breve");
+              extra = "<small>em breve</small>";
+            } else if (f[d.dia]) extra = "<small>✓ feita</small>";
+            else if (d.dia === prox) extra = "<small>próxima</small>";
+            const rotulo = `Dia ${d.dia}${f[d.dia] ? ", feita" : ""}${!pronta(d.dia) ? ", em breve" : ""}${d.dia === atual ? ", aberta agora" : ""}`;
+            return `<button class="${c.join(" ")}" data-dia="${d.dia}" aria-label="${rotulo}" ${d.dia === atual ? 'aria-current="page"' : ""}>${d.dia}${extra}</button>`;
+          })
+          .join("")}</div>`
+      )
+      .join("")}
+    <button class="btn link" data-fechar>Fechar</button></div>`;
+  dlg.showModal();
+  dlg.querySelector(`[data-dia="${atual}"]`)?.focus();
 }
 
 function desenharFim(n) {

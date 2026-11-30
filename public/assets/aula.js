@@ -1,4 +1,4 @@
-// Monta uma aula da Renata (dia-NN.html + dia-NN.json) e liga as partes interativas:
+// Monta uma aula (dia-NN.html + dia-NN.json) e liga as partes interativas:
 // roteiro do dia, "pare e responda", flashcards, vídeos, quiz e caderno de erros.
 // Portado do caderno de Louveira, com o progresso guardado por concurso.
 
@@ -228,7 +228,7 @@ const AREAS = {
 };
 
 /**
- * Simulado portado do caderno da Renata (initSim): a aluna responde sem ver
+ * Simulado portado do caderno original (initSim): a aluna responde sem ver
  * o gabarito, entrega (ou o tempo acaba) e só então vê a correção, a nota por
  * disciplina e os erros, que vão para "Meus erros". Meta: 70% (18 de 25).
  */

@@ -56,7 +56,7 @@ ok(await ev(`!!document.querySelector('.day-art h2')`), "Aula 1 carregou: " + (a
 ok(await ev(`document.querySelectorAll('.fc').length`) === 10, "10 flashcards");
 ok(await ev(`document.querySelectorAll('[data-check] .opt').length`) > 0, "pausas 'pare e responda' renderizadas");
 await foto("03-aula-topo");
-ok(await ev(`document.querySelector('.navaula .atual')?.textContent`) === "Dia 1" && !/← Dia/.test(await ev(`document.querySelector('.navaula').innerText`)), "A3: aula do Dia 1 mostra 'Dia 1' em destaque e nenhuma seta para trás");
+ok(await ev(`document.querySelector('.navaula .atual')?.textContent`) === "Dia 1 ▾" && !/← Dia/.test(await ev(`document.querySelector('.navaula').innerText`)), "A3: aula do Dia 1 mostra 'Dia 1' em destaque e nenhuma seta para trás");
 // responde o quiz todo errando a 1ª
 await ev(`(async()=>{for(let i=0;i<10;i++){const q=document.querySelectorAll('[data-quiz] .q')[i];const bs=q.querySelectorAll('.opt');(i===0?bs[bs.length-1]:bs[0]).click();await new Promise(r=>setTimeout(r,30));}})()`);
 const placar = await ev(`document.querySelector('[data-score]').innerText`);
@@ -95,6 +95,12 @@ await ev(`document.querySelector('[data-sim] [data-submit]').click()`); await es
 ok(/de 25 acertos/.test(await ev(`document.querySelector('[data-simresult]').innerText`)) && (await ev(`document.querySelectorAll('[data-simq] .exp').length`)) === 25, "Dia 7: entrega mostra nota, tabela por disciplina e as 25 correções");
 await ev(`document.querySelector('[data-simresult]').scrollIntoView()`); await foto("06b-simulado");
 ok(await ev(`Object.keys(JSON.parse(localStorage.getItem('efetive:louveira-professor-2027:erros')||'{}')).filter(k=>k.startsWith('s7-')).length`) >= 24, "Dia 7: erros e brancos do simulado vão para Meus erros");
+// 5c. "Dia N ▾": qualquer aula em 2 toques
+await ev(`window.scrollTo(0,0); document.querySelector('#escolher-dia').click()`); await espera(200);
+ok(await ev(`document.querySelector('#dias').open && document.querySelectorAll('#dias .dia').length === 30 && document.querySelector('#dias .dia.aberto').dataset.dia === '7'`), "Dia 7 ▾ abre a grade com os 30 dias e o 7 em destaque");
+await foto("06c-ir-para-o-dia");
+await ev(`document.querySelector('#dias [data-dia="2"]').click()`); await espera(1500);
+ok((await ev(`location.hash`)) === "#aula-2" && !(await ev(`document.querySelector('#dias').open`)) && /Dia 2 ▾/.test(await ev(`document.querySelector('#escolher-dia').textContent`)), "um toque no Dia 2 fecha a grade e abre a aula 2");
 // 6. Meus erros
 await ir(BASE + "/curso/#erros");
 ok(/questão 1/.test(await ev(`document.querySelector('#app').innerText`)), "Meus erros lista a questão errada");
@@ -108,8 +114,9 @@ await tela(1280, 900, false);
 await ir(BASE + "/curso/#hoje"); await foto("08-hoje-desktop");
 // 9. Aula grátis
 await tela(390, 844, true);
-await ir(BASE + "/louveira/"); await espera(800);
+await ir(BASE + "/louveira/?utm_source=meta&utm_campaign=teste&fbclid=abc"); await espera(800);
 ok(await ev(`!!document.querySelector('.day-art h2')`), "aula grátis carrega a Aula 1");
+ok(await ev(`(()=>{const u=new URL(document.querySelector('[data-checkout]').href);return u.host==='pay.hub.la'&&u.searchParams.get('utm_source')==='meta'&&u.searchParams.get('utm_campaign')==='teste'&&u.searchParams.get('fbclid')==='abc'})()`), "UTMs do anúncio chegam ao link do checkout");
 await foto("09-aula-gratis");
 await ev(`(async()=>{for(let i=0;i<10;i++){const q=document.querySelectorAll('[data-quiz] .q')[i];q.querySelectorAll('.opt')[0].click();await new Promise(r=>setTimeout(r,30));}})()`);
 ok(await ev(`!!document.querySelector('#falta')`), "pergunta 'O que falta' aparece no fim do quiz");
