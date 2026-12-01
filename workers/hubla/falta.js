@@ -5,7 +5,7 @@
 //   completo?", do fim do quiz. É a única fonte do "porquê" das recusas
 //   antes da Fase 2.
 // - "duvida": caixa "Dúvida?" da página (30/11; o mailto abria o Outlook no
-//   PC). Pede o e-mail da aluna e sai com Reply-To nele, para responder
+//   PC). Pede o e-mail do aluno e sai com Reply-To nele, para responder
 //   direto do Gmail.
 //
 // Como o aviso.js, não importa nada do Cloudflare, para rodar nos testes do Node.
@@ -38,7 +38,7 @@ export function montarEmailMensagem({ tipo = "falta", de, para, concurso, texto,
   const quando = agora.toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo" });
   const duvida = tipo === "duvida";
   const linhas = duvida
-    ? [`Dúvida · ${concurso}`, `De: ${email}`, "Responda este e-mail para falar com ela.", "", texto, "", `Recebida em ${quando}, pela aula grátis.`]
+    ? [`Dúvida · ${concurso}`, `De: ${email}`, "Responda este e-mail para falar com o aluno.", "", texto, "", `Recebida em ${quando}, pela aula grátis.`]
     : [
         `O que falta para fazer o curso completo · ${concurso}`,
         "",

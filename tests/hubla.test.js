@@ -34,7 +34,7 @@ const lerAssunto = (bruto) => {
 };
 const lerCorpo = (bruto) => Buffer.from(bruto.split("\r\n\r\n")[1].replace(/\r\n/g, ""), "base64").toString("utf8");
 
-test("venda paga pede para liberar o e-mail da aluna", async () => {
+test("venda paga pede para liberar o e-mail do aluno", async () => {
   const { enviados, enviar } = capturar();
   const r = await tratar(pedido(venda), ENV, enviar);
   assert.equal(r.status, 200);
@@ -42,7 +42,7 @@ test("venda paga pede para liberar o e-mail da aluna", async () => {
   assert.equal(enviados[0].para, "tiago@exemplo.com");
   assert.equal(lerAssunto(enviados[0].bruto), "Nova venda: liberar maria@exemplo.com no Access");
   const corpo = lerCorpo(enviados[0].bruto);
-  assert.match(corpo, /Aluna: Maria Souza/);
+  assert.match(corpo, /Aluno: Maria Souza/);
   assert.match(corpo, /Valor: R\$ 97,00/);
   assert.match(corpo, /entrega entrega-1/);
 });

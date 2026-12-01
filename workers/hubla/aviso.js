@@ -2,7 +2,7 @@
 // gtm/docs/2026-11-29-abertura-venda-louveira.md, pendência 1b).
 //
 // A Hubla só avisa a venda por push no app. Este Worker recebe o webhook
-// dela e manda um e-mail ao Tiago, que libera (ou remove) o e-mail da aluna
+// dela e manda um e-mail ao Tiago, que libera (ou remove) o e-mail do aluno
 // na lista do Cloudflare Access. Depois, a liberação automática entra aqui
 // mesmo: basta chamar a API do Access em `tratar`.
 //
@@ -60,7 +60,7 @@ export function montarEmail({ de, para, info, corpoBruto, entrega, accessUrl, ag
   const linhas = [
     `${info.titulo}${info.produto ? " · " + info.produto : ""}`,
     "",
-    `Aluna: ${info.nome || "(sem nome)"}`,
+    `Aluno: ${info.nome || "(sem nome)"}`,
     `E-mail: ${info.email ?? "(não veio no aviso; ver os dados abaixo)"}`,
   ];
   if (info.valor) linhas.push(`Valor: ${info.valor}`);

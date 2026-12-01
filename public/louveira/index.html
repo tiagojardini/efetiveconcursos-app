@@ -177,7 +177,7 @@ document.addEventListener("click", async (e) => {
     await enviarMensagem(cfg.venda.resposta, { texto, site: document.getElementById("falta-site").value });
     document.getElementById("falta").disabled = true;
     botao.hidden = true;
-    status.textContent = "Obrigada! Recebemos sua resposta.";
+    status.textContent = "Obrigado! Recebemos sua resposta.";
   } catch {
     botao.disabled = false;
     status.textContent = erroEnvio;

@@ -1,4 +1,4 @@
-# Efetive Concursos · app da aluna
+# Efetive Concursos · app do aluno
 
 Site da Efetive Concursos: o institucional, a aula grátis de cada concurso e o curso com 3 telas (Hoje, Cronograma e Aula).
 As decisões de produto estão no repo `concurso`, em `estrategia/docs/`. As principais são a decisão de plataforma de 24/11, o corte de 25/11 e a decisão de endereços de 25/11.
@@ -10,7 +10,7 @@ As decisões de produto estão no repo `concurso`, em `estrategia/docs/`. As pri
 | `efetiveconcursos.com.br` | Institucional: o que é a Efetive, concursos abertos, "Entrar no curso" | Qualquer pessoa |
 | `efetiveconcursos.com.br/louveira/` | Aula 1 completa, chamada "Quero o curso", botão de dúvida e a pergunta "O que falta para você fazer o curso completo?" no fim do quiz | Qualquer pessoa |
 | `efetiveconcursos.com.br/privacidade/` e `/termos/` | Rascunhos, revisar antes do anúncio | Qualquer pessoa |
-| `curso.efetiveconcursos.com.br` | Montar o plano (data de início + dias da semana), Hoje, Cronograma, Aula e Meus erros | Só alunas liberadas no Cloudflare Access |
+| `curso.efetiveconcursos.com.br` | Montar o plano (data de início + dias da semana), Hoje, Cronograma, Aula e Meus erros | Só alunos liberados no Cloudflare Access (a policy lá ainda se chama "Alunas") |
 | `www.` | Vai para a raiz | — |
 
 Quem decide o endereço é [functions/_middleware.js](functions/_middleware.js), testado em `tests/rotas.test.js`:
@@ -88,7 +88,7 @@ Cada concurso é uma pasta com o identificador do padrão de nome (`louveira-pro
    - `curso.efetiveconcursos.com.br`, com o caminho vazio (o host inteiro).
    - `efetiveconcursos.com.br/curso`, a reserva caso o redirecionamento falhe.
 
-   Configurar login por código de e-mail (One-time PIN), sessão de 30 dias e a política "Allow" com a lista de e-mails das alunas. **Não** proteger a raiz, `/louveira`, `/privacidade`, `/termos` nem `/aberto`.
+   Configurar login por código de e-mail (One-time PIN), sessão de 30 dias e a política "Allow" com a lista de e-mails dos alunos. **Não** proteger a raiz, `/louveira`, `/privacidade`, `/termos` nem `/aberto`.
    - Em *Settings* do Pages, ligar o Access também nas *preview deployments*.
 6. **Hubla:** o link de acesso do produto e a mensagem de boas-vindas apontam para `https://curso.efetiveconcursos.com.br`.
 7. **Aviso de venda por e-mail (29/11):** a Hubla só avisa a venda por push no app. O Worker [workers/hubla/](workers/hubla/) recebe o webhook, confere o `x-hubla-token` e manda um e-mail ("Nova venda: liberar fulana@... no Access"; no reembolso, "remover"). Com o aviso, o Tiago libera o e-mail à mão na lista do Access. Testado em `tests/hubla.test.js`.
