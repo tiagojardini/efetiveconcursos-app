@@ -1,4 +1,4 @@
-// App da aluna: 3 telas (Hoje, Cronograma, Aula) + "Montar meu plano" + "Meus erros".
+// App do aluno: 3 telas (Hoje, Cronograma, Aula) + "Montar meu plano" + "Meus erros".
 // Progresso salvo no navegador (decisão de 25/11: sincronizar PC e celular fica para depois).
 
 import { montarCronograma, hojeISO, formatar, diasEntre, somarDias } from "./cronograma.js";
@@ -61,7 +61,7 @@ function telaPlano({ primeira }) {
     <div class="saud"><h1>${primeira ? "Vamos montar seu plano" : "Mudar meu plano"}</h1>
       <p>${primeira ? "Leva um minuto. Você pode mudar depois." : "As aulas que você já fez continuam marcadas."}</p></div>
     <form id="form-plano" class="cartao" style="margin-top:18px" novalidate>
-      <label class="campo"><span>Como você quer ser chamada?</span>
+      <label class="campo"><span>Como você quer ser chamado?</span>
         <input type="text" name="nome" maxlength="40" autocomplete="given-name" placeholder="Seu primeiro nome" value="${escapar(p.nome || "")}"></label>
       <label class="campo"><span>Quando você começa?</span>
         <input type="date" name="inicio" required max="${maxInicio}" value="${p.inicio}"></label>
@@ -219,7 +219,7 @@ async function telaAula(n) {
   if (!d) return (location.hash = "#hoje");
   store.set("ultimaAula", n);
   // A3 (25/11): no Dia 1, "← Dia 1" apagado e "Dia 2 →" forte pareciam dizer
-  // que a aluna estava no Dia 2. O dia aberto fica no meio, em verde; as setas
+  // que o aluno estava no Dia 2. O dia aberto fica no meio, em verde; as setas
   // só aparecem quando existe dia antes ou depois.
   // "Dia N ▾" abre a grade com os 30 dias: qualquer aula em 2 toques (30/11).
   const nav = `<div class="navaula">
@@ -345,7 +345,7 @@ function rota() {
   if (m) return telaAula(+m[1]);
   if (h === "#aula") {
     // A aba "Aula" leva a #aula; troca pelo #aula-N antes de abrir, senão a
-    // conferência de "a aluna ainda está nesta aula?" em telaAula descarta a
+    // conferência de "o aluno ainda está nesta aula?" em telaAula descarta a
     // aula carregada e a tela fica parada em "Abrindo a aula…" (bug de 30/11).
     const n = proxima() || store.get("ultimaAula", 1);
     history.replaceState(null, "", `#aula-${n}`);

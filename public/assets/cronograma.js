@@ -1,4 +1,4 @@
-// Cálculo do cronograma da aluna: data de início + dias da semana -> data de cada aula.
+// Cálculo do cronograma do aluno: data de início + dias da semana -> data de cada aula.
 // Datas sempre como texto "AAAA-MM-DD" e contas em UTC, para não depender de fuso.
 
 const SEMANA = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];

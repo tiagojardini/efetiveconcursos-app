@@ -71,7 +71,7 @@ test("falha no envio devolve 500", async () => {
 const lerCabecalho = (bruto, nome) => bruto.match(new RegExp(`^${nome}: (.+)$`, "m"))?.[1];
 const lerAssunto = (bruto) => Buffer.from(lerCabecalho(bruto, "Subject").match(/B\?(.+)\?=/)[1], "base64").toString("utf8");
 
-test("dúvida com e-mail sai com Reply-To na aluna", async () => {
+test("dúvida com e-mail sai com Reply-To no aluno", async () => {
   const { enviados, enviar } = capturar();
   const r = await tratarDuvida(pedido({ concurso: "Preparatório Professor Louveira-SP 2027", texto: "O curso tem certificado?", email: "maria@exemplo.com" }), ENV, enviar);
   assert.equal(r.status, 200);
