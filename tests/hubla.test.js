@@ -1,5 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { interpretar, tratar, montarEmail } from "../workers/hubla/aviso.js";
 
 const ENV = { HUBLA_TOKEN: "segredo", AVISO_PARA: "tiago@exemplo.com", AVISO_DE: "contato@efetiveconcursos.com.br" };
@@ -101,4 +102,22 @@ test("a mensagem tem os cabeçalhos que o Email Routing exige", () => {
   assert.match(bruto, /^From: .+ <contato@efetiveconcursos\.com\.br>\r\n/);
   assert.match(bruto, /\r\nMessage-ID: <abc@efetiveconcursos\.com\.br>\r\n/);
   assert.match(bruto, /\r\nDate: Sun, 29 Nov 2026 12:00:00 GMT\r\n/);
+  assert.match(bruto, /\r\nContent-Language: pt-BR\r\n/);
+});
+
+test("lê o payload real da Hubla v2 (venda de 01/12, dados trocados)", () => {
+  const real = JSON.parse(readFileSync(new URL("./fixtures/hubla-venda-2026-12-01.json", import.meta.url), "utf8"));
+  const info = interpretar(real);
+  assert.equal(info.tipo, "invoice.payment_succeeded");
+  assert.equal(info.acao, "liberar");
+  assert.equal(info.email, "joao.exemplo@exemplo.com");
+  assert.equal(info.nome, "JOAO DA SILVA");
+  assert.equal(info.produto, "Preparatório Professor Louveira-SP 2027");
+  assert.equal(info.valor, "R$ 6,79");
+});
+
+test("sem automação configurada, o aviso pede para liberar à mão", async () => {
+  const { enviados, enviar } = capturar();
+  await tratar(pedido(venda), ENV, enviar, async () => { throw new Error("não deveria chamar API"); });
+  assert.match(lerCorpo(enviados[0].bruto), /O que fazer: pôr este e-mail na lista/);
 });

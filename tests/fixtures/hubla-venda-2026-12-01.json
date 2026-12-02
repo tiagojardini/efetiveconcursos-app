@@ -1,0 +1,108 @@
+{
+  "type": "invoice.payment_succeeded",
+  "event": {
+    "product": {
+      "id": "oferta-exemplo",
+      "name": "Preparatório Professor Louveira-SP 2027"
+    },
+    "products": [
+      {
+        "id": "produto-exemplo",
+        "name": "Preparatório Professor Louveira-SP 2027",
+        "offers": [
+          {
+            "id": "oferta-exemplo",
+            "name": "Preparatório Professor Louveira-SP 2027",
+            "cohorts": [{ "id": "turma-exemplo" }],
+            "amountCents": 9700,
+            "isOrderBump": false
+          }
+        ]
+      }
+    ],
+    "hasOrderBump": false,
+    "invoice": {
+      "id": "fatura-exemplo",
+      "orderId": "pedido-exemplo",
+      "childInvoiceIds": [],
+      "subscriptionId": "pedido-exemplo",
+      "payerId": "usuario-exemplo",
+      "payer": {
+        "id": "usuario-exemplo",
+        "firstName": "JOAO",
+        "lastName": "DA SILVA",
+        "document": "00000000000",
+        "email": "joao.exemplo@exemplo.com",
+        "phone": "+5500000000000"
+      },
+      "sellerId": "vendedor-exemplo",
+      "installments": 1,
+      "paymentMethod": "google_pay",
+      "currency": "BRL",
+      "coupon": { "code": "CUPOMEXEMPLO" },
+      "type": "sell",
+      "status": "paid",
+      "statusAt": [
+        { "status": "unpaid", "when": "2026-12-01T18:03:31.879Z" },
+        { "status": "paid", "when": "2026-12-01T18:03:33.925Z" }
+      ],
+      "paymentSession": {
+        "ip": "0.0.0.0",
+        "userAgent": "Mozilla/5.0 (exemplo)",
+        "url": "https://pay.hub.la/oferta-exemplo",
+        "cookies": { "hbId": "cookie-exemplo" }
+      },
+      "amount": {
+        "subtotalCents": 9700,
+        "subtotal": 97,
+        "discountCents": 9021,
+        "discount": 90.21,
+        "prorataCents": 0,
+        "prorata": 0,
+        "installmentFeeCents": 0,
+        "installmentFee": 0,
+        "totalCents": 679,
+        "total": 6.79
+      },
+      "receivers": [
+        {
+          "id": "platform",
+          "name": "Plataforma Exemplo",
+          "email": "plataforma@exemplo.com",
+          "phone": "+5500000000000",
+          "role": "platform",
+          "paysForFees": false,
+          "totalCents": 309,
+          "currency": "BRL"
+        },
+        {
+          "id": "vendedor-exemplo",
+          "name": "Vendedor Exemplo",
+          "email": "vendedor@exemplo.com",
+          "phone": "+5500000000000",
+          "role": "seller",
+          "paysForFees": true,
+          "totalCents": 370,
+          "currency": "BRL"
+        }
+      ],
+      "saleDate": "2026-12-01T18:03:31.879Z",
+      "dueDate": "2026-12-01T19:03:31.150Z",
+      "createdAt": "2026-12-01T18:03:31.879Z",
+      "modifiedAt": "2026-12-01T18:03:33.928Z",
+      "version": 4
+    },
+    "subscriptions": [
+      { "id": "pedido-exemplo", "type": "one_time", "billingCycleMonths": 1, "quantity": 1 }
+    ],
+    "user": {
+      "id": "usuario-exemplo",
+      "firstName": "JOAO",
+      "lastName": "DA SILVA",
+      "document": "00000000000",
+      "email": "joao.exemplo@exemplo.com",
+      "phone": "+5500000000000"
+    }
+  },
+  "version": "2.0.0"
+}

@@ -100,7 +100,25 @@ Cada concurso é uma pasta com o identificador do padrão de nome (`louveira-pro
    ```
    - Na Hubla: Integrações > Webhooks > Adicionar regra, com a URL do Worker, os eventos **Pagamento da fatura realizado** e **Fatura reembolsada** e o modo **Integração recomendada**.
    - O remetente é `contato@efetiveconcursos.com.br` (01/12; antes era `avisos@`). O destino precisa estar verificado em Email Routing > Destination addresses.
-   - **Próximo passo (liberação automática):** em `tratar`, chamar a API do Access para pôr o e-mail na política na venda e tirar no reembolso.
+   - **No Histórico da Hubla, olhe o corpo da resposta, não só o 200:** `ok` = aviso entregue à Cloudflare; `ignorado` = evento que não pede ação, nada enviado.
+   - **Logs:** painel > Workers > efetive-hubla > Logs (ou `npx wrangler tail efetive-hubla`). Uma linha por webhook, com o tipo do evento, a entrega e o resultado de cada passo, sem nome nem e-mail.
+7b. **Liberação automática + e-mail ao aluno (01/12, código pronto, liga com os secrets):** na venda, o Worker põe o e-mail num **Access Group**, manda ao aluno "Seu acesso ao … está liberado" pelo Resend e avisa o Tiago ("Nova venda: fulano@… liberado no Access"). No reembolso, tira do grupo. Cada parte só liga quando os secrets dela existem; sem eles, o aviso continua pedindo para fazer à mão. Testado em `tests/liberacao.test.js`.
+   1. **Grupo:** Zero Trust > Access > Access Groups > criar `alunos-louveira-2027`, regra *Include* > *Emails* com o seu e-mail e o de quem já comprou. **Deixe sempre o seu e-mail no grupo:** o Access não aceita grupo vazio. Copiar o ID do grupo (na URL ou na API).
+   2. **Política:** na aplicação do curso, a política "Allow" passa a ter *Include* > *Access groups* > `alunos-louveira-2027` (no lugar da lista de e-mails).
+   3. **Token:** My Profile > API Tokens > Create Token > Custom, permissão *Account > Access: Organizations, Identity Providers, and Groups > Edit*, só na conta da Efetive.
+   4. **Resend:** criar a conta, *Domains* > adicionar `efetiveconcursos.com.br` e aplicar os registros na Cloudflare (botão automático; ficam no subdomínio `send.` e não mexem no MX do Email Routing). Criar uma API key só de envio.
+   5. Secrets e deploy:
+      ```bash
+      cd workers/hubla
+      npx wrangler secret put CF_API_TOKEN
+      npx wrangler secret put CF_ACCOUNT_ID
+      npx wrangler secret put ACCESS_GROUP_ID
+      npx wrangler secret put RESEND_API_KEY
+      npx wrangler deploy
+      ```
+   6. **Teste:** compra com cupom num e-mail novo, com `npx wrangler tail efetive-hubla` aberto. Conferir o e-mail no grupo, o "acesso liberado" na caixa do comprador, o login com código e, no reembolso, a saída do grupo.
+   - **Reembolso:** o grupo é atualizado sozinho, mas a licença só volta com "Remover usuário" em Users (o aviso lembra disso).
+   - **Reenvio da Hubla** é seguro: liberar não duplica, e o Resend usa a entrega (`x-hubla-idempotency`) como chave para não mandar o e-mail duas vezes.
 8. **Pixel da Meta (30/11):** colar o ID do pixel em `venda.pixel` no `public/aberto/<concurso>/concurso.json` e publicar. Vazio, nada da Meta carrega. A `/louveira` marca `PageView`, `ViewContent` (oferta na tela), `AddToCart` ("Quero o curso") e `Lead` (dúvida enviada); `InitiateCheckout` e a compra (`Purchase`) vêm da Hubla, com o mesmo pixel e o token da API de Conversões. O código fica em [public/assets/pixel.js](public/assets/pixel.js).
    - **Token do aviso de venda:** o valor do `HUBLA_TOKEN` não pode ser lido de volta (secret da Cloudflare). Se houver dúvida sobre qual webhook da Hubla bate com ele, o certo é o que respondeu **200** no Histórico; para trocar, copiar o token do webhook que fica e rodar de novo `npx wrangler secret put HUBLA_TOKEN`.
 9. Rodar `npm run teste:navegador` e fazer o teste com 2 ou 3 professoras "não do computador".

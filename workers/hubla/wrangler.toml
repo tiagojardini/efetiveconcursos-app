@@ -3,10 +3,21 @@
 # Segredos (não ficam no git):
 #   npx wrangler secret put HUBLA_TOKEN   # token da aba Autenticação do webhook na Hubla
 #   npx wrangler secret put AVISO_PARA    # caixa verificada no Email Routing; várias separadas por vírgula
+# Liberação automática no Access (só liga com os três):
+#   npx wrangler secret put CF_API_TOKEN     # token com "Access: Organizations, Identity Providers, and Groups: Edit"
+#   npx wrangler secret put CF_ACCOUNT_ID    # ID da conta Cloudflare
+#   npx wrangler secret put ACCESS_GROUP_ID  # ID do grupo alunos-louveira-2027
+# E-mail "seu acesso está liberado" ao aluno (só liga com ele):
+#   npx wrangler secret put RESEND_API_KEY   # chave do Resend, com o domínio efetiveconcursos.com.br verificado
 name = "efetive-hubla"
 main = "index.js"
 compatibility_date = "2026-11-01"
 workers_dev = true
+
+# Logs guardados no painel (Workers > efetive-hubla > Logs). O Worker só
+# registra tipo do evento, entrega e resultado; nunca nome nem e-mail.
+[observability]
+enabled = true
 
 # Envio pelo Email Routing: só entrega para caixas verificadas em
 # Email Routing > Destination addresses.
@@ -16,3 +27,5 @@ name = "AVISO"
 [vars]
 AVISO_DE = "contato@efetiveconcursos.com.br"
 ACCESS_URL = "https://one.dash.cloudflare.com/"
+CURSO_URL = "https://curso.efetiveconcursos.com.br"
+BOASVINDAS_DE = "Efetive Concursos <contato@efetiveconcursos.com.br>"

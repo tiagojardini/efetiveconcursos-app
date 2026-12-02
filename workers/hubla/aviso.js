@@ -1,13 +1,19 @@
 // Aviso de venda da Hubla por e-mail (repo concurso:
-// gtm/docs/2026-11-29-abertura-venda-louveira.md, pendência 1b).
+// gtm/docs/2026-11-29-abertura-venda-louveira.md, pendências 1b e 11).
 //
-// A Hubla só avisa a venda por push no app. Este Worker recebe o webhook
-// dela e manda um e-mail ao Tiago, que libera (ou remove) o e-mail do aluno
-// na lista do Cloudflare Access. Depois, a liberação automática entra aqui
-// mesmo: basta chamar a API do Access em `tratar`.
+// A Hubla só avisa a venda por push no app. Este Worker recebe o webhook dela,
+// libera (ou remove) o e-mail do aluno no Cloudflare Access (access.js), manda
+// ao aluno o e-mail "seu acesso está liberado" (boasvindas.js) e avisa o Tiago
+// por e-mail com o resultado.
+//
+// Cada automação só liga quando os secrets dela existem. Sem eles, o aviso
+// pede para fazer à mão, como era até 01/12.
 //
 // Este arquivo não importa nada do Cloudflare, para rodar nos testes do Node.
-// O envio de verdade fica em index.js.
+// O envio do aviso fica em index.js.
+
+import { accessConfigurado, liberar, normalizar, remover } from "./access.js";
+import { boasVindasConfigurado, enviarBoasVindas } from "./boasvindas.js";
 
 /** Eventos assinados na regra do webhook (Integração recomendada). */
 export const EVENTOS = {
@@ -24,7 +30,7 @@ export function interpretar(corpo) {
   if (!regra) return null;
 
   const ev = corpo?.event ?? {};
-  const email = ev.user?.email ?? ev.invoice?.payer?.email ?? null;
+  const email = normalizar(ev.user?.email ?? ev.invoice?.payer?.email) || null;
   const nome =
     [ev.user?.firstName, ev.user?.lastName].filter(Boolean).join(" ") ||
     ev.user?.name ||
@@ -47,16 +53,48 @@ export function base64(texto) {
 const cabecalho = (texto) => `=?UTF-8?B?${base64(texto)}?=`;
 const quebrar = (b64) => b64.match(/.{1,76}/g)?.join("\r\n") ?? "";
 
-/** Assunto do e-mail: diz o que fazer, para dar para agir pela notificação. */
-export function assunto(info) {
+const OK_ACCESS = ["liberado", "já estava", "removido", "não estava"];
+
+/**
+ * Assunto do e-mail: diz o que aconteceu ou o que fazer, para dar para agir
+ * pela notificação. `resultado.access` é null quando a automação está desligada.
+ */
+export function assunto(info, resultado = {}) {
   const quem = info.email ?? "(e-mail não veio)";
-  return info.acao === "liberar"
-    ? `${info.titulo}: liberar ${quem} no Access`
-    : `${info.titulo}: remover ${quem} do Access`;
+  const access = resultado.access ?? null;
+  if (access === "falhou") {
+    return info.acao === "liberar" ? `FALHOU: liberar ${quem} no Access à mão` : `FALHOU: remover ${quem} do Access à mão`;
+  }
+  if (info.acao === "liberar") {
+    return OK_ACCESS.includes(access) ? `${info.titulo}: ${quem} liberado no Access` : `${info.titulo}: liberar ${quem} no Access`;
+  }
+  return OK_ACCESS.includes(access) ? `${info.titulo}: ${quem} removido do Access` : `${info.titulo}: remover ${quem} do Access`;
+}
+
+/** Linhas do "O que fazer", conforme o que a automação conseguiu. */
+function oQueFazer(info, resultado) {
+  const access = resultado.access ?? null;
+  const linhas = [];
+  if (info.acao === "liberar") {
+    if (access === "liberado") linhas.push("Liberado automaticamente: o e-mail entrou no grupo do Access. Não precisa fazer nada.");
+    else if (access === "já estava") linhas.push("O e-mail já estava no grupo do Access. Não precisa fazer nada.");
+    else if (access === "falhou") linhas.push("A liberação automática FALHOU. Pôr este e-mail à mão no grupo do Access (ou na política \"Allow\" do curso).");
+    else linhas.push("O que fazer: pôr este e-mail na lista da política \"Allow\" da aplicação do curso no Access.");
+
+    if (resultado.boasvindas === "enviado") linhas.push("E-mail \"seu acesso está liberado\" enviado ao aluno.");
+    else if (resultado.boasvindas === "falhou") linhas.push("O e-mail \"seu acesso está liberado\" FALHOU: avisar o aluno à mão.");
+  } else {
+    if (access === "removido") linhas.push("Removido automaticamente do grupo do Access.");
+    else if (access === "não estava") linhas.push("O e-mail não estava no grupo do Access.");
+    else if (access === "falhou") linhas.push("A remoção automática FALHOU. Tirar este e-mail à mão do grupo do Access.");
+    else linhas.push("O que fazer: tirar este e-mail da política \"Allow\" do curso.");
+    linhas.push("Para liberar a licença: em Users, usar \"Remover usuário\". \"Revogar\" não libera; só \"Remover\" libera.");
+  }
+  return linhas;
 }
 
 /** Monta a mensagem em MIME simples (texto puro, UTF-8), sem dependência. */
-export function montarEmail({ de, para, info, corpoBruto, entrega, accessUrl, agora = new Date(), id = crypto.randomUUID() }) {
+export function montarEmail({ de, para, info, corpoBruto, entrega, accessUrl, resultado = {}, agora = new Date(), id = crypto.randomUUID() }) {
   const linhas = [
     `${info.titulo}${info.produto ? " · " + info.produto : ""}`,
     "",
@@ -64,13 +102,7 @@ export function montarEmail({ de, para, info, corpoBruto, entrega, accessUrl, ag
     `E-mail: ${info.email ?? "(não veio no aviso; ver os dados abaixo)"}`,
   ];
   if (info.valor) linhas.push(`Valor: ${info.valor}`);
-  linhas.push("");
-  if (info.acao === "liberar") {
-    linhas.push("O que fazer: pôr este e-mail na lista da política \"Allow\" da aplicação do curso no Access.");
-  } else {
-    linhas.push("O que fazer: tirar este e-mail da política \"Allow\" e, em Users, usar \"Remover usuário\".");
-    linhas.push("\"Revogar\" não libera a licença; só \"Remover\" libera.");
-  }
+  linhas.push("", ...oQueFazer(info, resultado));
   linhas.push(`Access: ${accessUrl}`, "", `Evento: ${info.tipo}${entrega ? " · entrega " + entrega : ""}`, "");
   linhas.push("--- Dados recebidos da Hubla ---", String(corpoBruto).slice(0, 6000));
 
@@ -78,10 +110,11 @@ export function montarEmail({ de, para, info, corpoBruto, entrega, accessUrl, ag
   return [
     `From: ${cabecalho("Efetive · avisos")} <${de}>`,
     `To: <${para}>`,
-    `Subject: ${cabecalho(assunto(info))}`,
+    `Subject: ${cabecalho(assunto(info, resultado))}`,
     `Date: ${agora.toUTCString()}`,
     `Message-ID: <${id}@${dominio}>`,
     "MIME-Version: 1.0",
+    "Content-Language: pt-BR",
     "Content-Type: text/plain; charset=UTF-8",
     "Content-Transfer-Encoding: base64",
     "",
@@ -100,11 +133,19 @@ function iguais(a, b) {
 
 const resposta = (status, texto) => new Response(texto, { status, headers: { "content-type": "text/plain; charset=utf-8" } });
 
+/** Uma linha de log por pedido, sem nome nem e-mail (dado pessoal). */
+const registrar = (dados) => console.log(JSON.stringify({ rota: "hubla", ...dados }));
+
 /**
- * Trata um pedido do webhook. `enviar(de, para, mensagemBruta)` manda o e-mail.
- * A Hubla só repete o aviso em 5xx, por isso a falha de envio devolve 500.
+ * Trata um pedido do webhook. `enviar(de, para, mensagemBruta)` manda o aviso;
+ * `fetchFn` fala com as APIs do Access e do Resend (trocado nos testes).
+ *
+ * A Hubla só repete o aviso em 5xx. Por isso devolve 500 quando o Access ou o
+ * aviso falham (o reenvio é seguro: liberar é idempotente e o Resend usa a
+ * chave da entrega). Se só o e-mail ao aluno falhar, o acesso já está
+ * liberado: o aviso conta a falha e a resposta é 200.
  */
-export async function tratar(request, env, enviar) {
+export async function tratar(request, env, enviar, fetchFn = fetch) {
   if (request.method !== "POST") return resposta(405, "use POST");
   if (!env.HUBLA_TOKEN || !env.AVISO_PARA || !env.AVISO_DE) return resposta(500, "configuração incompleta");
   if (!iguais(request.headers.get("x-hubla-token"), env.HUBLA_TOKEN)) return resposta(401, "token inválido");
@@ -117,19 +158,49 @@ export async function tratar(request, env, enviar) {
     return resposta(400, "JSON inválido");
   }
 
+  const entrega = request.headers.get("x-hubla-idempotency") ?? "";
   const info = interpretar(corpo);
-  if (!info) return resposta(200, "ignorado");
+  if (!info) {
+    registrar({ evento: String(corpo?.type ?? corpo?.event?.type ?? ""), entrega, resultado: "ignorado" });
+    return resposta(200, "ignorado");
+  }
+
+  const resultado = { access: null, boasvindas: null };
+  if (info.email && accessConfigurado(env)) {
+    try {
+      resultado.access = info.acao === "liberar" ? await liberar(info.email, env, fetchFn) : await remover(info.email, env, fetchFn);
+    } catch (erro) {
+      console.error("falha no Access", String(erro));
+      resultado.access = "falhou";
+    }
+  }
+
+  const liberado = resultado.access === "liberado" || resultado.access === "já estava";
+  if (info.acao === "liberar" && liberado && boasVindasConfigurado(env)) {
+    try {
+      await enviarBoasVindas(info, env, entrega, fetchFn);
+      resultado.boasvindas = "enviado";
+    } catch (erro) {
+      console.error("falha no e-mail ao aluno", String(erro));
+      resultado.boasvindas = "falhou";
+    }
+  }
 
   const destinos = env.AVISO_PARA.split(",").map((s) => s.trim()).filter(Boolean);
-  const entrega = request.headers.get("x-hubla-idempotency") ?? "";
+  let aviso = "ok";
   try {
     for (const para of destinos) {
-      const bruto = montarEmail({ de: env.AVISO_DE, para, info, corpoBruto, entrega, accessUrl: env.ACCESS_URL || "https://one.dash.cloudflare.com/" });
+      const bruto = montarEmail({ de: env.AVISO_DE, para, info, corpoBruto, entrega, resultado, accessUrl: env.ACCESS_URL || "https://one.dash.cloudflare.com/" });
       await enviar(env.AVISO_DE, para, bruto);
     }
   } catch (erro) {
     console.error("falha ao enviar o aviso", erro);
-    return resposta(500, "falha ao enviar o aviso");
+    aviso = "falhou";
   }
+
+  registrar({ evento: info.tipo, entrega, acao: info.acao, access: resultado.access ?? "desligado", boasvindas: resultado.boasvindas ?? "desligado", aviso });
+
+  if (resultado.access === "falhou") return resposta(500, "falha no Access");
+  if (aviso === "falhou") return resposta(500, "falha ao enviar o aviso");
   return resposta(200, "ok");
 }
