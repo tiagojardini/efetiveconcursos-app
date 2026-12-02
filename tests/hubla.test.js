@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { interpretar, tratar, montarEmail } from "../workers/hubla/aviso.js";
 
-const ENV = { HUBLA_TOKEN: "segredo", AVISO_PARA: "tiago@exemplo.com", AVISO_DE: "avisos@efetiveconcursos.com.br" };
+const ENV = { HUBLA_TOKEN: "segredo", AVISO_PARA: "tiago@exemplo.com", AVISO_DE: "contato@efetiveconcursos.com.br" };
 
 // Formato do exemplo da documentação da Hubla (webhooks/eventos), reduzido.
 const venda = {
@@ -98,7 +98,7 @@ test("a mensagem tem os cabeçalhos que o Email Routing exige", () => {
     de: ENV.AVISO_DE, para: "t@exemplo.com", info: interpretar(venda), corpoBruto: "{}",
     accessUrl: "https://one.dash.cloudflare.com/", agora: new Date("2026-11-29T12:00:00Z"), id: "abc",
   });
-  assert.match(bruto, /^From: .+ <avisos@efetiveconcursos\.com\.br>\r\n/);
+  assert.match(bruto, /^From: .+ <contato@efetiveconcursos\.com\.br>\r\n/);
   assert.match(bruto, /\r\nMessage-ID: <abc@efetiveconcursos\.com\.br>\r\n/);
   assert.match(bruto, /\r\nDate: Sun, 29 Nov 2026 12:00:00 GMT\r\n/);
 });

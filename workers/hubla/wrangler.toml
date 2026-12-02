@@ -14,5 +14,5 @@ workers_dev = true
 name = "AVISO"
 
 [vars]
-AVISO_DE = "avisos@efetiveconcursos.com.br"
+AVISO_DE = "contato@efetiveconcursos.com.br"
 ACCESS_URL = "https://one.dash.cloudflare.com/"

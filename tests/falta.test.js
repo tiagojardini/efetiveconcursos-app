@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { tratarFalta, tratarDuvida, LIMITE } from "../workers/hubla/falta.js";
 
-const ENV = { AVISO_PARA: "tiago@exemplo.com, renata@exemplo.com", AVISO_DE: "avisos@efetiveconcursos.com.br" };
+const ENV = { AVISO_PARA: "tiago@exemplo.com, renata@exemplo.com", AVISO_DE: "contato@efetiveconcursos.com.br" };
 const SITE = "https://efetiveconcursos.com.br";
 
 function pedido(corpo, { origem = SITE, metodo = "POST" } = {}) {

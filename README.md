@@ -99,7 +99,7 @@ Cada concurso é uma pasta com o identificador do padrão de nome (`louveira-pro
    npx wrangler secret put AVISO_PARA     # caixa verificada no Email Routing (várias: separar por vírgula)
    ```
    - Na Hubla: Integrações > Webhooks > Adicionar regra, com a URL do Worker, os eventos **Pagamento da fatura realizado** e **Fatura reembolsada** e o modo **Integração recomendada**.
-   - O remetente `avisos@efetiveconcursos.com.br` não precisa existir como caixa. O destino precisa estar verificado em Email Routing > Destination addresses.
+   - O remetente é `contato@efetiveconcursos.com.br` (01/12; antes era `avisos@`). O destino precisa estar verificado em Email Routing > Destination addresses.
    - **Próximo passo (liberação automática):** em `tratar`, chamar a API do Access para pôr o e-mail na política na venda e tirar no reembolso.
 8. **Pixel da Meta (30/11):** colar o ID do pixel em `venda.pixel` no `public/aberto/<concurso>/concurso.json` e publicar. Vazio, nada da Meta carrega. A `/louveira` marca `PageView`, `ViewContent` (oferta na tela), `AddToCart` ("Quero o curso") e `Lead` (dúvida enviada); `InitiateCheckout` e a compra (`Purchase`) vêm da Hubla, com o mesmo pixel e o token da API de Conversões. O código fica em [public/assets/pixel.js](public/assets/pixel.js).
    - **Token do aviso de venda:** o valor do `HUBLA_TOKEN` não pode ser lido de volta (secret da Cloudflare). Se houver dúvida sobre qual webhook da Hubla bate com ele, o certo é o que respondeu **200** no Histórico; para trocar, copiar o token do webhook que fica e rodar de novo `npx wrangler secret put HUBLA_TOKEN`.
