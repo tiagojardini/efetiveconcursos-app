@@ -7,7 +7,7 @@
  "provaTexto": "24/01/2027, 9h, 3 horas",
  "venda": {
   "checkout": "https://pay.hub.la/KvMOkrf17d2vmzkPvMhR",
-  "pixel": "",
+  "pixel": "2357073005132780",
   "resposta": "https://efetive-hubla.tijardini.workers.dev/falta",
   "duvida": "https://efetive-hubla.tijardini.workers.dev/duvida"
  },
