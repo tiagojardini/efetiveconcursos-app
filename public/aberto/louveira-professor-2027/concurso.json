@@ -8,6 +8,7 @@
  "venda": {
   "checkout": "https://pay.hub.la/KvMOkrf17d2vmzkPvMhR",
   "pixel": "2357073005132780",
+  "clarity": "zpx6rx96yo",
   "resposta": "https://efetive-hubla.tijardini.workers.dev/falta",
   "duvida": "https://efetive-hubla.tijardini.workers.dev/duvida"
  },

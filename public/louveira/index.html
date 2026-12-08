@@ -70,6 +70,7 @@
 import { criarStore, carregarAula, montarAula } from "/assets/aula.js";
 import { preencherEmpresa } from "/assets/empresa.js";
 import { ligarPixel, marcar, marcarAoVer } from "/assets/pixel.js";
+import { ligarClarity } from "/assets/clarity.js";
 preencherEmpresa();
 
 const ID = document.body.dataset.concurso;
@@ -80,6 +81,8 @@ const cfg = await (await fetch(`/aberto/${ID}/concurso.json`)).json();
 // repetir aqui contaria em dobro), Lead na dúvida enviada.
 const produto = { content_name: cfg.nomeVenda, content_ids: [ID], content_type: "product", currency: "BRL" };
 ligarPixel(cfg.venda.pixel);
+// Clarity (venda.clarity): gravação anônima e mapa de calor da aula grátis.
+ligarClarity(cfg.venda.clarity);
 marcarAoVer(document.getElementById("oferta"), "ViewContent", produto);
 // Sem WhatsApp no teste (29/11). A dúvida (venda.duvida) e a resposta do
 // "O que falta" (venda.resposta) vão para o Worker, que as manda por e-mail.
