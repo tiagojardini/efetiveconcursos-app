@@ -53,7 +53,7 @@ O extrator lê os dois formatos que a Renata usa (uma aula por arquivo, ou o cad
 >
 > **Links fora do ar** saem da aula pela lista `LINKS_QUEBRADOS` do extrator (conferidos em 30/11).
 >
-> **Correções nossas** que ainda não estão no arquivo da Renata ficam na lista `CORRECOES` do extrator e valem a cada nova importação. Hoje: o "fora o VAAR" do Dia 7, **pendente da decisão da Renata** (08/12).
+> **Correções nossas** que ainda não estão no arquivo da Renata ficam na lista `CORRECOES` do extrator e valem a cada nova importação. Hoje a lista está vazia. Antes de pôr algo nela, confirme com a Renata: em 08/12 ela decidiu tirar o "fora o VAAR" da revisão do Dia 7 ("não precisava repetir"), porque a Aula 1 já explica, e manter o Dia 26 como está.
 
 ## Estrutura
 

@@ -98,13 +98,10 @@ LINKS_QUEBRADOS = (
 # Correções da conferência jurídica (30/11) que ainda não estão no arquivo da Renata.
 # Aplicadas no HTML inteiro antes de ler, para valerem no texto e nas constantes
 # (flashcards, quiz). Se a Renata já tiver corrigido, o "antes" não aparece e nada muda.
-CORRECOES = (
-    # Dia 7 (revisão da semana 1): CF art. 212-A, XI, os 70% excluem o VAAR.
-    # PENDENTE (08/12): o arquivo da Renata de 07/12 volta sem o "fora o VAAR". Mantido
-    # como está no ar até ela decidir; se ela preferir o texto dela, apague estas duas linhas.
-    ("≥ 70% para profissionais</td>", "≥ 70% para profissionais (fora o VAAR)</td>"),
-    ("no mínimo 70% para profissionais.\"", "no mínimo 70% para profissionais, excluído o VAAR.\""),
-)
+# Cada item: (texto da Renata, texto corrigido). Vazia em 08/12.
+# Antes de pôr uma correção aqui, confirme com a Renata: no Dia 7 ela tirou de propósito
+# o "fora o VAAR" da revisão ("não precisava repetir"), porque a Aula 1 já explica.
+CORRECOES = ()
 
 
 def com_correcoes(html):
