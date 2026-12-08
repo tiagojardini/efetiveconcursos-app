@@ -36,6 +36,17 @@ const checa = [];
 const ok = (cond, msg) => { checa.push(`${cond ? "OK  " : "FALHA"} ${msg}`); };
 
 await cdp("Runtime.enable"); await cdp("Page.enable"); await cdp("Log.enable");
+// Relógio do navegador em 30/11/2026, 10h (dia em que as datas abaixo foram escritas),
+// para o teste não depender do dia em que roda. O relógio anda a partir daí (os
+// cronômetros do simulado funcionam) e segue contínuo entre as páginas.
+const DESVIO = new Date("2026-11-30T10:00:00-03:00").getTime() - Date.now();
+await cdp("Page.addScriptToEvaluateOnNewDocument", { source: `(() => {
+  const D = Date, desvio = ${DESVIO};
+  globalThis.Date = class extends D {
+    constructor(...a) { a.length ? super(...a) : super(D.now() + desvio); }
+    static now() { return D.now() + desvio; }
+  };
+})();` });
 await tela(390, 844, true);
 
 // 1. Primeiro acesso: montar o plano
