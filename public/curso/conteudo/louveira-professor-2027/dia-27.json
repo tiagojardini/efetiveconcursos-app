@@ -1,0 +1,668 @@
+{
+ "dia": 27,
+ "titulo": "Simulado 2",
+ "passos": [
+  "Preparar o ambiente de prova (10 min)",
+  "Fazer o Simulado 2 com cronômetro (3 h)",
+  "Ler a correção comentada de todas as questões (30 min)",
+  "Comparar as notas com as do Simulado 1 (10 min)"
+ ],
+ "flash": [],
+ "quiz": [],
+ "checks": {},
+ "simulado": {
+  "questoes": [
+   {
+    "t": "LP",
+    "s": "De acordo com o texto, a lição de casa:",
+    "o": [
+     "deve ser abolida, pois rouba o tempo do brincar.",
+     "é sempre prova de que a escola é exigente.",
+     "deve repetir em casa o que a criança não conseguiu fazer na sala.",
+     "é responsabilidade exclusiva da família.",
+     "pode ter valor, desde que tenha um propósito claro e não dependa da ajuda de adultos para ser feita."
+    ],
+    "a": 4,
+    "e": "O texto reconhece razões dos dois lados e conclui que o problema está no propósito: tarefas curtas, possíveis sem ajuda e ligadas à vida."
+   },
+   {
+    "t": "LP",
+    "s": "Segundo o segundo parágrafo, a lição que apenas repete em casa o que a criança não conseguiu fazer na sala tende a ampliar desigualdades porque:",
+    "o": [
+     "todas as crianças recebem a mesma ajuda em casa.",
+     "o avanço passa a depender de haver um adulto disponível para ajudar.",
+     "a escola deixa de corrigir as tarefas.",
+     "as famílias se recusam a participar.",
+     "as crianças preferem brincar a estudar."
+    ],
+    "a": 1,
+    "e": "Quem tem um adulto disponível avança; quem não tem acumula frustração."
+   },
+   {
+    "t": "LP",
+    "s": "No último parágrafo, a palavra “portanto”, em “Cabe à escola, portanto, devolver à lição de casa o seu sentido”, introduz uma ideia de:",
+    "o": [
+     "conclusão.",
+     "oposição.",
+     "concessão.",
+     "causa.",
+     "condição."
+    ],
+    "a": 0,
+    "e": "“Portanto” é conjunção conclusiva: o parágrafo final tira uma conclusão do que foi argumentado."
+   },
+   {
+    "t": "LP",
+    "s": "No terceiro parágrafo, a expressão “Nesses casos” retoma:",
+    "o": [
+     "os pais que consideram a escola exigente.",
+     "as crianças que acumulam frustração.",
+     "as desigualdades mencionadas no segundo parágrafo.",
+     "os exemplos de tarefas citados antes (entrevistar um avô, medir os cômodos, ler para um irmão).",
+     "o tempo do brincar e da convivência."
+    ],
+    "a": 3,
+    "e": "É coesão referencial anafórica: a expressão retoma os exemplos de boas tarefas listados na frase anterior."
+   },
+   {
+    "t": "LP",
+    "s": "A frase “Menos quantidade, mais intenção”, no último parágrafo, sintetiza a ideia de que a lição de casa deve:",
+    "o": [
+     "ser mais longa e mais frequente.",
+     "ser substituída por provas.",
+     "priorizar o propósito das atividades em vez do volume de exercícios.",
+     "ser feita sempre com a ajuda da família.",
+     "ter a mesma quantidade das atividades de sala."
+    ],
+    "a": 2,
+    "e": "O contraste resume a proposta do texto: tarefas com sentido, não em grande número."
+   },
+   {
+    "t": "LP",
+    "s": "Assinale a alternativa em que a pontuação está de acordo com a norma-padrão:",
+    "o": [
+     "Os alunos do 5º ano, visitaram o museu da cidade.",
+     "A professora, entregou as notas aos responsáveis.",
+     "Ontem, a coordenadora disse, que haveria reunião.",
+     "Na reunião de pais, a diretora apresentou o calendário do semestre.",
+     "Os pais, e os alunos participaram da feira."
+    ],
+    "a": 3,
+    "e": "A vírgula depois do adjunto adverbial deslocado (“Na reunião de pais”) é adequada. Não se separa sujeito de verbo, verbo de complemento nem termos ligados por “e” com o mesmo papel."
+   },
+   {
+    "t": "LP",
+    "s": "Assinale a alternativa em que todas as palavras estão acentuadas de acordo com as regras vigentes:",
+    "o": [
+     "A idéia do projeto foi bem recebida.",
+     "Ele pára o carro em frente à escola.",
+     "Foi uma atitude heróica.",
+     "Os alunos têm aula de inglês e vêm de ônibus.",
+     "Os pais tem reunião hoje e vem à noite."
+    ],
+    "a": 3,
+    "e": "Têm e vêm (plural) mantêm o acento diferencial. Desde o Acordo Ortográfico, “ideia”, “heroica” e “para” (verbo) não levam acento."
+   },
+   {
+    "t": "LP",
+    "s": "Assinale a alternativa em que a colocação do pronome oblíquo átono está de acordo com a norma-padrão:",
+    "o": [
+     "Me disseram o horário da reunião.",
+     "Não disseram-me o horário da reunião.",
+     "Entregarei-lhe o relatório amanhã.",
+     "Não me disseram o horário da reunião.",
+     "Quem avisou-te da mudança?"
+    ],
+    "a": 3,
+    "e": "A negação atrai o pronome (próclise). Não se inicia frase com oblíquo átono; no futuro do presente usa-se mesóclise (entregar-lhe-ei); pronome interrogativo também atrai."
+   },
+   {
+    "t": "LP",
+    "s": "Assinale a alternativa em que a concordância nominal está de acordo com a norma-padrão:",
+    "o": [
+     "É proibido entrada de pessoas estranhas na escola.",
+     "A professora ficou meia cansada após a reunião.",
+     "Havia bastante alunos no pátio.",
+     "Seguem anexo os documentos solicitados.",
+     "É necessário a presença dos responsáveis."
+    ],
+    "a": 0,
+    "e": "Sem artigo, “proibido” fica invariável. “Meio” advérbio não varia (meio cansada); “bastantes” concorda com alunos; “anexos” concorda com documentos; com artigo, “é necessária a presença”."
+   },
+   {
+    "t": "LP",
+    "s": "Em “O aluno estudou todos os dias; está, pois, preparado para a prova”, a conjunção “pois” estabelece relação de:",
+    "o": [
+     "explicação.",
+     "oposição.",
+     "concessão.",
+     "conclusão.",
+     "adição."
+    ],
+    "a": 3,
+    "e": "Posposta ao verbo e entre vírgulas, “pois” é conclusiva (= portanto). Antes do verbo, seria explicativa."
+   },
+   {
+    "t": "MAT",
+    "s": "Na escola, um sinal toca a cada 12 minutos e outro a cada 18 minutos. Se tocaram juntos às 8h, voltarão a tocar juntos pela primeira vez às:",
+    "o": [
+     "8h36",
+     "8h30",
+     "8h06",
+     "8h54",
+     "9h12"
+    ],
+    "a": 0,
+    "e": "Voltar a coincidir é MMC. MMC(12, 18) = 36 minutos."
+   },
+   {
+    "t": "MAT",
+    "s": "Duas fitas, de 48 cm e 60 cm, serão cortadas em pedaços de mesmo tamanho, o maior possível, sem sobras. Cada pedaço terá:",
+    "o": [
+     "6 cm",
+     "24 cm",
+     "4 cm",
+     "240 cm",
+     "12 cm"
+    ],
+    "a": 4,
+    "e": "Dividir em partes iguais, o maior possível: MDC(48, 60) = 12. São 4 + 5 = 9 pedaços. O 240 é o MMC."
+   },
+   {
+    "t": "MAT",
+    "s": "Um capital de R$ 2.000,00 foi aplicado a juros simples de 2% ao mês durante 6 meses. O montante ao final do período foi:",
+    "o": [
+     "R$ 240,00",
+     "R$ 2.040,00",
+     "R$ 2.240,00",
+     "R$ 2.400,00",
+     "R$ 2.120,00"
+    ],
+    "a": 2,
+    "e": "J = C × i × t = 2.000 × 0,02 × 6 = 240. M = C + J = 2.240."
+   },
+   {
+    "t": "MAT",
+    "s": "Seis pintores, trabalhando no mesmo ritmo, pintam uma escola em 10 dias. Quatro desses pintores fariam o mesmo serviço em:",
+    "o": [
+     "15 dias",
+     "6 dias",
+     "12 dias",
+     "8 dias",
+     "20 dias"
+    ],
+    "a": 0,
+    "e": "Menos pintores, mais dias: grandezas inversas. 6 × 10 = 4 × d, logo d = 15."
+   },
+   {
+    "t": "MAT",
+    "s": "O preço de um livro sofreu aumento de 10% e, em seguida, outro de 20%. O aumento total em relação ao preço inicial foi de:",
+    "o": [
+     "30%",
+     "20%",
+     "12%",
+     "32%",
+     "31%"
+    ],
+    "a": 3,
+    "e": "1,10 × 1,20 = 1,32: aumento acumulado de 32%. Somar as taxas (30%) é o erro mais comum."
+   },
+   {
+    "t": "MAT",
+    "s": "As notas de um aluno foram 5, 8, 6, 9, 7 e 10. A mediana dessas notas é:",
+    "o": [
+     "7",
+     "8",
+     "7,25",
+     "6,5",
+     "7,5"
+    ],
+    "a": 4,
+    "e": "Em ordem: 5, 6, 7, 8, 9, 10. Com quantidade par, a mediana é a média dos dois centrais: (7 + 8) ÷ 2 = 7,5."
+   },
+   {
+    "t": "MAT",
+    "s": "Em uma escola, a nota final é a média ponderada entre a prova, com peso 3, e o trabalho, com peso 2. Um aluno que tirou 8 na prova e 5 no trabalho terá nota final:",
+    "o": [
+     "6,5",
+     "7,0",
+     "6,8",
+     "6,2",
+     "7,4"
+    ],
+    "a": 2,
+    "e": "(8 × 3 + 5 × 2) ÷ (3 + 2) = 34 ÷ 5 = 6,8. A média simples daria 6,5."
+   },
+   {
+    "t": "MAT",
+    "s": "Uma escada de 5 m está apoiada em uma parede vertical, com o pé a 3 m da base da parede. A altura em que a escada toca a parede é:",
+    "o": [
+     "4 m",
+     "2 m",
+     "8 m",
+     "3,5 m",
+     "√34 m"
+    ],
+    "a": 0,
+    "e": "Pitágoras: 5² = 3² + h², logo h² = 16 e h = 4. É a terna 3-4-5."
+   },
+   {
+    "t": "MAT",
+    "s": "Uma caixa-d'água em forma de paralelepípedo mede 2 m de comprimento, 1,5 m de largura e 1 m de altura. Sua capacidade é de:",
+    "o": [
+     "300 litros",
+     "3.000 litros",
+     "30.000 litros",
+     "4.500 litros",
+     "3 litros"
+    ],
+    "a": 1,
+    "e": "Volume = 2 × 1,5 × 1 = 3 m³. Como 1 m³ = 1.000 L, são 3.000 litros."
+   },
+   {
+    "t": "MAT",
+    "s": "Na sequência 3, 7, 11, 15, …, que aumenta sempre 4 unidades, o 20º termo é:",
+    "o": [
+     "80",
+     "83",
+     "76",
+     "79",
+     "75"
+    ],
+    "a": 3,
+    "e": "an = a1 + (n − 1) × r = 3 + 19 × 4 = 79."
+   },
+   {
+    "t": "INFO",
+    "s": "No Windows, ao arrastar com o mouse um arquivo da unidade C: para um pendrive, sem pressionar nenhuma tecla, o arquivo será:",
+    "o": [
+     "movido para o pendrive, sendo removido da unidade C:.",
+     "excluído permanentemente.",
+     "copiado para o pendrive, permanecendo também na unidade C:.",
+     "enviado para a Lixeira.",
+     "compactado automaticamente."
+    ],
+    "a": 2,
+    "e": "Entre unidades diferentes, arrastar copia. Na mesma unidade, arrastar move."
+   },
+   {
+    "t": "INFO",
+    "s": "No Windows, ao selecionar um arquivo e pressionar Shift + Delete, após a confirmação, o arquivo será:",
+    "o": [
+     "enviado para a Lixeira.",
+     "excluído permanentemente, sem passar pela Lixeira.",
+     "copiado para a área de transferência.",
+     "renomeado.",
+     "ocultado da pasta."
+    ],
+    "a": 1,
+    "e": "Delete envia para a Lixeira; Shift + Delete exclui definitivamente."
+   },
+   {
+    "t": "INFO",
+    "s": "No Microsoft Word, o recurso para inserir um sumário automático, gerado a partir dos estilos de título, está na guia:",
+    "o": [
+     "Layout.",
+     "Referências.",
+     "Exibir.",
+     "Design.",
+     "Revisão."
+    ],
+    "a": 1,
+    "e": "Sumário, notas de rodapé e legendas ficam em Referências. Colunas e quebras de seção, em Layout."
+   },
+   {
+    "t": "INFO",
+    "s": "No Excel, a fórmula =B2*$A$1, digitada em C2, é copiada para C3. A fórmula resultante em C3 será:",
+    "o": [
+     "=B2*$A$1",
+     "=B3*$A$2",
+     "=B3*$A$1",
+     "=C3*$A$1",
+     "=B3*A2"
+    ],
+    "a": 2,
+    "e": "A referência relativa B2 vira B3; a absoluta $A$1 não muda ao ser copiada."
+   },
+   {
+    "t": "INFO",
+    "s": "No Excel, as células A1 a A5 contêm, respectivamente: 10, ok, (vazia), 5 e ausente. A fórmula =CONT.VALORES(A1:A5) retorna:",
+    "o": [
+     "2",
+     "5",
+     "4",
+     "3",
+     "15"
+    ],
+    "a": 2,
+    "e": "CONT.VALORES conta todas as células não vazias (números e textos): 4. CONT.NÚM contaria só os números: 2."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo o art. 205 da Constituição Federal, a educação, direito de todos e dever do Estado e da família, será promovida e incentivada com a colaboração da sociedade, visando:",
+    "o": [
+     "ao pleno desenvolvimento da pessoa, seu preparo para o exercício da cidadania e sua qualificação para o trabalho.",
+     "exclusivamente à qualificação para o mercado de trabalho.",
+     "ao ingresso no ensino superior.",
+     "à formação religiosa e moral dos educandos.",
+     "à alfabetização até os 8 anos de idade."
+    ],
+    "a": 0,
+    "e": "As três finalidades do art. 205. Na LDB (art. 2º), a ordem é família e Estado."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo a Constituição Federal, o acesso ao ensino obrigatório e gratuito é:",
+    "o": [
+     "direito facultativo, dependente de disponibilidade orçamentária.",
+     "garantido apenas para crianças de 6 a 14 anos.",
+     "garantido somente a quem estiver na idade própria.",
+     "dever exclusivo da família.",
+     "direito público subjetivo, e o seu não oferecimento ou oferta irregular importa responsabilidade da autoridade competente."
+    ],
+    "a": 4,
+    "e": "Art. 208, §§ 1º e 2º. O ensino obrigatório vai dos 4 aos 17 anos, inclusive para quem não teve acesso na idade própria."
+   },
+   {
+    "t": "CE",
+    "s": "De acordo com o art. 212 da Constituição Federal, os Municípios aplicarão anualmente na manutenção e desenvolvimento do ensino, no mínimo:",
+    "o": [
+     "18% da receita de impostos.",
+     "10% do orçamento total.",
+     "25% de todas as receitas, incluídas taxas e contribuições.",
+     "15% da receita de impostos.",
+     "25% da receita resultante de impostos, compreendida a proveniente de transferências."
+    ],
+    "a": 4,
+    "e": "Estados, DF e Municípios: 25%. A União: 18%."
+   },
+   {
+    "t": "CE",
+    "s": "Sobre o Fundeb, após a Emenda Constitucional nº 108/2020, é correto afirmar que:",
+    "o": [
+     "a complementação da União é de, no mínimo, 23% do total dos recursos dos fundos, e pelo menos 70% de cada fundo se destina ao pagamento dos profissionais da educação básica em efetivo exercício.",
+     "a complementação da União é de 10%, e 60% de cada fundo vai para os professores.",
+     "o Fundeb é temporário, com vigência até 2025.",
+     "os recursos do Fundeb podem ser aplicados livremente em qualquer área.",
+     "a complementação da União foi extinta."
+    ],
+    "a": 0,
+    "e": "Complementação mínima de 23% (VAAF 10, VAAT 10,5 e VAAR 2,5 pontos percentuais) e mínimo de 70% para os profissionais."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo o art. 4º, X, da LDB, o Estado garante vaga na escola pública de educação infantil ou de ensino fundamental mais próxima de sua residência a toda criança:",
+    "o": [
+     "a partir dos 6 anos completos até 31 de março.",
+     "a partir dos 3 anos de idade.",
+     "somente a partir do ensino fundamental.",
+     "desde o nascimento.",
+     "a partir do dia em que completar 4 anos de idade."
+    ],
+    "a": 4,
+    "e": "É a regra da vaga perto de casa a partir dos 4 anos, idade em que começa a escolaridade obrigatória."
+   },
+   {
+    "t": "CE",
+    "s": "De acordo com o art. 24 da LDB, a educação básica, nos níveis fundamental e médio, terá carga horária mínima anual de:",
+    "o": [
+     "1.000 horas em 180 dias, com frequência mínima de 60%.",
+     "800 horas, distribuídas por um mínimo de 200 dias de efetivo trabalho escolar, exigida frequência mínima de 75% do total de horas letivas.",
+     "800 horas em 180 dias, com frequência mínima de 75%.",
+     "600 horas em 200 dias, com frequência mínima de 50%.",
+     "1.400 horas em 200 dias, com frequência mínima de 75%."
+    ],
+    "a": 1,
+    "e": "800 horas, 200 dias e 75%. As 1.400 horas anuais aparecem no tempo integral (Res. 7/2010)."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo a LDB, na educação infantil:",
+    "o": [
+     "a frequência mínima exigida é de 75% do total de horas.",
+     "a jornada mínima é de 6 horas diárias no turno parcial.",
+     "a avaliação se fará mediante acompanhamento e registro do desenvolvimento das crianças, sem o objetivo de promoção, inclusive para o acesso ao ensino fundamental.",
+     "a avaliação tem caráter classificatório para o ingresso no ensino fundamental.",
+     "não há exigência de frequência."
+    ],
+    "a": 2,
+    "e": "Na pré-escola, a frequência mínima é de 60%; a jornada é de 4 horas (parcial) ou 7 horas (integral)."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo o art. 26, §5º, da LDB, a língua inglesa será ofertada no currículo do ensino fundamental:",
+    "o": [
+     "a partir do primeiro ano.",
+     "a partir do terceiro ano.",
+     "apenas no ensino médio.",
+     "a partir do sexto ano.",
+     "de forma facultativa, a critério da escola."
+    ],
+    "a": 3,
+    "e": "A BNCC trata o inglês como língua franca, a partir do 6º ano."
+   },
+   {
+    "t": "CE",
+    "s": "Sobre a relação entre a Base Nacional Comum Curricular e os currículos, é correto afirmar que:",
+    "o": [
+     "a BNCC é o currículo nacional único, que as escolas devem aplicar sem adaptações.",
+     "a BNCC substitui o projeto político-pedagógico das escolas.",
+     "a BNCC é facultativa para as redes municipais.",
+     "a BNCC é referência obrigatória para a elaboração dos currículos, mas não é o currículo; as redes e escolas decidem como ensinar.",
+     "a BNCC define os métodos de ensino que os professores devem usar."
+    ],
+    "a": 3,
+    "e": "BNCC e currículos se complementam: a base define as aprendizagens essenciais; os currículos e os PPPs definem o como."
+   },
+   {
+    "t": "CE",
+    "s": "São competências gerais da educação básica previstas na BNCC, exceto:",
+    "o": [
+     "disciplina e obediência às normas.",
+     "cultura digital.",
+     "empatia e cooperação.",
+     "autoconhecimento e autocuidado.",
+     "argumentação."
+    ],
+    "a": 0,
+    "e": "As dez competências: conhecimento; pensamento científico, crítico e criativo; repertório cultural; comunicação; cultura digital; trabalho e projeto de vida; argumentação; autoconhecimento e autocuidado; empatia e cooperação; responsabilidade e cidadania."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo a BNCC, são direitos de aprendizagem e desenvolvimento na educação infantil:",
+    "o": [
+     "ler, escrever, calcular, pesquisar, apresentar e avaliar.",
+     "conviver, brincar, participar, explorar, expressar e conhecer-se.",
+     "observar, associar e expressar.",
+     "interações e brincadeira.",
+     "conhecer, compreender, aplicar, analisar, sintetizar e avaliar."
+    ],
+    "a": 1,
+    "e": "São seis direitos. Interações e brincadeira são os eixos estruturantes; observação, associação e expressão são as fases dos centros de interesse de Decroly."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo a BNCC, o foco da ação pedagógica para a alfabetização deve ocorrer:",
+    "o": [
+     "nos três primeiros anos do ensino fundamental.",
+     "na pré-escola.",
+     "nos dois primeiros anos do ensino fundamental.",
+     "ao longo dos cinco anos iniciais, sem foco definido.",
+     "somente no 1º ano do ensino fundamental."
+    ],
+    "a": 2,
+    "e": "A BNCC concentra a alfabetização no 1º e 2º anos; do 3º ao 5º, ortografização e ampliação das práticas de linguagem."
+   },
+   {
+    "t": "CE",
+    "s": "Na BNCC, as unidades temáticas de Matemática no ensino fundamental são:",
+    "o": [
+     "aritmética, geometria e lógica.",
+     "números, álgebra, geometria, grandezas e medidas, probabilidade e estatística.",
+     "números, operações, frações e porcentagem.",
+     "matéria e energia, vida e evolução, Terra e Universo.",
+     "números, geometria e tratamento da informação, apenas."
+    ],
+    "a": 1,
+    "e": "São cinco unidades. Matéria e energia, vida e evolução, Terra e Universo são de Ciências."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo a BNCC e a obra de Silveira e Junqueira, o Ensino Religioso na escola pública deve ser:",
+    "o": [
+     "não confessional, fundamentado nas Ciências da Religião, respeitando a diversidade de crenças e filosofias de vida.",
+     "confessional, conforme a religião da maioria dos estudantes.",
+     "interconfessional, restrito às religiões cristãs.",
+     "catequético, ministrado por representantes religiosos.",
+     "obrigatório para todos os estudantes, sem possibilidade de dispensa."
+    ],
+    "a": 0,
+    "e": "O modelo não confessional supera o confessional e o interconfessional."
+   },
+   {
+    "t": "CE",
+    "s": "De acordo com o Decreto nº 12.686/2025, o atendimento educacional especializado é complementar para estudantes:",
+    "o": [
+     "com altas habilidades, e suplementar para estudantes com deficiência.",
+     "com deficiência e com transtorno do espectro autista, e suplementar para estudantes com altas habilidades ou superdotação.",
+     "com dificuldades de aprendizagem sem diagnóstico.",
+     "com deficiência, e substitutivo para os demais.",
+     "de escolas privadas apenas."
+    ],
+    "a": 1,
+    "e": "Complementar: deficiência e TEA. Suplementar: altas habilidades ou superdotação."
+   },
+   {
+    "t": "CE",
+    "s": "Uma escola condiciona a matrícula de um estudante no AEE à apresentação de laudo médico. À luz do Decreto nº 12.686/2025, essa exigência é:",
+    "o": [
+     "indevida, pois a oferta do AEE não pode ser condicionada a diagnóstico, laudo ou relatório; as necessidades são identificadas por estudo de caso.",
+     "correta, pois o laudo é condição para o AEE.",
+     "correta apenas para o TEA.",
+     "indevida apenas nas escolas privadas.",
+     "correta, desde que o laudo seja renovado anualmente."
+    ],
+    "a": 0,
+    "e": "O decreto afasta a exigência de laudo e adota o estudo de caso."
+   },
+   {
+    "t": "CE",
+    "s": "Para Maria Teresa Eglér Mantoan, a diferença entre integração e inclusão é que:",
+    "o": [
+     "na inclusão o aluno é atendido em classe especial.",
+     "na integração o aluno precisa se adaptar à escola, enquanto na inclusão é a escola que se transforma para atender a todos na classe comum.",
+     "a integração é total e incondicional.",
+     "a inclusão depende de currículo adaptado e separado para o aluno com deficiência.",
+     "não há diferença entre os conceitos."
+    ],
+    "a": 1,
+    "e": "Integração: parcial, condicionada, em cascata. Inclusão: total e incondicional, ensinando a turma toda sem separar."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo a Lei Brasileira de Inclusão, considera-se pessoa com deficiência aquela que tem impedimento de longo prazo de natureza física, mental, intelectual ou sensorial, o qual:",
+    "o": [
+     "impede, por si só, a participação na sociedade.",
+     "deve ser comprovado por laudo para qualquer direito.",
+     "é sempre temporário.",
+     "independe das barreiras do ambiente.",
+     "em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas."
+    ],
+    "a": 4,
+    "e": "O conceito é biopsicossocial: a deficiência resulta da interação entre o impedimento e as barreiras."
+   },
+   {
+    "t": "CE",
+    "s": "Libâneo classifica as tendências pedagógicas em liberais e progressistas. São tendências progressistas:",
+    "o": [
+     "tradicional, renovada progressivista e tecnicista.",
+     "renovada não diretiva, tecnicista e libertária.",
+     "libertadora, libertária e crítico-social dos conteúdos.",
+     "tradicional, libertadora e tecnicista.",
+     "crítico-social dos conteúdos, tradicional e renovada."
+    ],
+    "a": 2,
+    "e": "Liberais: tradicional, renovada progressivista, renovada não diretiva e tecnicista. Progressistas: libertadora, libertária e crítico-social dos conteúdos."
+   },
+   {
+    "t": "CE",
+    "s": "Para Antoni Zabala, em A prática educativa, os conteúdos atitudinais englobam:",
+    "o": [
+     "fatos, conceitos e princípios.",
+     "procedimentos, técnicas e métodos.",
+     "habilidades motoras e cognitivas.",
+     "competências e habilidades da BNCC.",
+     "valores, atitudes e normas."
+    ],
+    "a": 4,
+    "e": "Zabala classifica os conteúdos em factuais, conceituais, procedimentais e atitudinais; os atitudinais se dividem em valores, atitudes e normas."
+   },
+   {
+    "t": "CE",
+    "s": "Para Zabala e Arnau, competência é:",
+    "o": [
+     "o domínio de conceitos teóricos, independentemente da aplicação.",
+     "a memorização de procedimentos padronizados.",
+     "um sinônimo de habilidade motora.",
+     "o resultado das avaliações externas.",
+     "a capacidade de intervir de forma eficaz nos diferentes âmbitos da vida, mobilizando de forma inter-relacionada componentes atitudinais, procedimentais e conceituais."
+    ],
+    "a": 4,
+    "e": "A ação competente envolve analisar a situação, identificar problemas, selecionar e aplicar com flexibilidade um esquema de atuação."
+   },
+   {
+    "t": "CE",
+    "s": "Para Cipriano Luckesi, o ato de avaliar a aprendizagem envolve:",
+    "o": [
+     "aplicar provas e classificar os alunos.",
+     "selecionar os melhores e excluir os demais.",
+     "acolher o educando, diagnosticar sua situação e decidir sobre a intervenção para reorientar o ensino.",
+     "atribuir notas ao final do bimestre.",
+     "comparar os alunos entre si para premiar os melhores."
+    ],
+    "a": 2,
+    "e": "Luckesi opõe avaliação (diagnóstica, processual, inclusiva) ao exame (classificatório, pontual, excludente)."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo Celso Vasconcellos, o projeto político-pedagógico é composto de três grandes partes:",
+    "o": [
+     "objetivos, conteúdos e avaliação.",
+     "marco referencial, diagnóstico e programação.",
+     "planejamento, execução e controle.",
+     "currículo, calendário e regimento.",
+     "missão, visão e valores."
+    ],
+    "a": 1,
+    "e": "O marco referencial se subdivide em situacional, doutrinal e operativo."
+   },
+   {
+    "t": "CE",
+    "s": "O Índice de Desenvolvimento da Educação Básica (Ideb) é calculado a partir:",
+    "o": [
+     "apenas das notas dos estudantes no Enem.",
+     "exclusivamente da taxa de matrícula das escolas.",
+     "das notas atribuídas pelos professores em sala de aula.",
+     "do número de professores com pós-graduação.",
+     "do desempenho dos estudantes no Saeb e da taxa de aprovação (fluxo escolar) obtida no Censo Escolar."
+    ],
+    "a": 4,
+    "e": "Ideb = desempenho no Saeb (padronizado de 0 a 10) × indicador de rendimento (aprovação). O Saeb é bienal e avalia sistemas, não alunos individualmente."
+   },
+   {
+    "t": "CE",
+    "s": "Para Kátia Smole e Maria Ignez Diniz, problemas não convencionais, que ajudam o aluno a romper com a ideia de que todo problema tem uma única resposta numérica, incluem problemas:",
+    "o": [
+     "de conta armada, com uma única operação.",
+     "de repetição de modelos resolvidos pelo professor.",
+     "exclusivamente de cálculo mental.",
+     "sem solução, com mais de uma solução, com excesso de dados e de lógica.",
+     "que dispensam a leitura do enunciado."
+    ],
+    "a": 3,
+    "e": "São os quatro tipos de problema não convencional trabalhados pelas autoras."
+   }
+  ],
+  "texto": "<div class=\"texto\"><h4>A lição que vai para casa</h4><p>Poucas tarefas escolares provocam tanta discussão quanto a lição de casa. Para alguns pais, ela é prova de que a escola é exigente; para outros, é um peso que rouba o tempo do brincar e da convivência. Os dois lados têm parte de razão, e talvez por isso o debate raramente termine.</p><p>O problema não está na existência da tarefa, mas no seu propósito. Quando a lição apenas repete, em casa, o que a criança não conseguiu fazer na sala, ela tende a ampliar desigualdades: quem tem um adulto disponível para ajudar avança; quem não tem acumula frustração.</p><p>Uma boa tarefa de casa é curta, possível de fazer sem ajuda e ligada à vida da criança: entrevistar um avô sobre a infância dele, medir os cômodos da casa, ler uma história para um irmão menor. Nesses casos, a família não é chamada a ensinar, e sim a conversar.</p><p>Cabe à escola, portanto, devolver à lição de casa o seu sentido. Menos quantidade, mais intenção. E, sobretudo, a certeza de que ninguém será punido por não ter, em casa, aquilo que só a escola pode oferecer.</p><p class=\"src\">Texto escrito para este curso. Use-o nas questões 1 a 5.</p></div>"
+ }
+}

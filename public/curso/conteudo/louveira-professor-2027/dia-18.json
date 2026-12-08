@@ -1,0 +1,206 @@
+{
+ "dia": 18,
+ "titulo": "PNE, tempo integral e geometria",
+ "passos": [
+  "Ler a estrutura do PNE e os 12 objetivos gerais",
+  "Estudar os 19 objetivos e as metas mais cobradas; assistir ao vídeo",
+  "Ler a Res. CNE/CEB 7/2025 (tempo integral)",
+  "Estudar o Bloco B e assistir ao vídeo da questão AVANÇASP",
+  "Revisar os flashcards",
+  "Fazer o quiz de 10 questões"
+ ],
+ "flash": [
+  [
+   "Lei e data do novo PNE.",
+   "Lei 15.388, de 14 de abril de 2026; vigência de 10 anos a partir da publicação."
+  ],
+  [
+   "Estrutura do PNE.",
+   "17 diretrizes (art. 3º), 12 objetivos gerais (art. 4º) e 19 objetivos no Anexo, com metas e estratégias."
+  ],
+  [
+   "Meta de creche e pré-escola.",
+   "Creche para 60% das crianças de até 3 anos (fim do plano); pré-escola universal até o 2º ano de vigência."
+  ],
+  [
+   "Meta de alfabetização.",
+   "Crianças alfabetizadas ao fim do 2º ano do EF: 80% até o 5º ano do plano; todas até o fim."
+  ],
+  [
+   "Meta de tempo integral do PNE.",
+   "Ao fim: 65% das escolas públicas e 50% dos estudantes, com 7 h diárias ou 35 h semanais."
+  ],
+  [
+   "Meta de financiamento.",
+   "Investimento público de 7,5% do PIB até o 7º ano e 10% até o fim do decênio."
+  ],
+  [
+   "Escolha de diretores no PNE.",
+   "Critérios de mérito e desempenho, seguidos de consulta à comunidade escolar."
+  ],
+  [
+   "Prazos dos planos locais.",
+   "Estados e DF: 12 meses. Municípios: 15 meses."
+  ],
+  [
+   "Res. CNE/CEB 7/2025: jornada mínima.",
+   "7 horas diárias ou 35 horas semanais, em escolas públicas e privadas."
+  ],
+  [
+   "Res. 7/2025: modelos e currículo.",
+   "Escola integralmente em tempo integral ou mista; currículo integrado, sem divisão em turno e contraturno."
+  ],
+  [
+   "Teorema de Pitágoras.",
+   "a² = b² + c² (hipotenusa ao quadrado = soma dos quadrados dos catetos). Ternas: 3-4-5, 6-8-10, 5-12-13."
+  ],
+  [
+   "Volume e litros.",
+   "1 dm³ = 1 L; 1 m³ = 1.000 L."
+  ]
+ ],
+ "quiz": [
+  {
+   "s": "Sobre o Plano Nacional de Educação aprovado pela Lei nº 15.388/2026, é correto afirmar que:",
+   "o": [
+    "tem vigência indeterminada e organiza-se em 20 metas.",
+    "tem vigência de 5 anos, renovável por igual período.",
+    "tem vigência de 10 anos e, em seu Anexo, organiza-se em 19 objetivos, com metas e estratégias.",
+    "substituiu a LDB como lei geral da educação nacional.",
+    "aplica-se apenas à rede federal de ensino."
+   ],
+   "a": 2,
+   "e": "O PNE vale por 10 anos (art. 1º). O plano anterior (Lei 13.005/2014) tinha 20 metas; o novo se organiza em 19 objetivos."
+  },
+  {
+   "s": "De acordo com o novo PNE, a meta de alfabetização refere-se às crianças:",
+   "o": [
+    "ao final do 3º ano do ensino fundamental.",
+    "até os 8 anos de idade, sem referência ao ano escolar.",
+    "ao final da pré-escola.",
+    "ao final do 2º ano do ensino fundamental.",
+    "ao final do 5º ano do ensino fundamental."
+   ],
+   "a": 3,
+   "e": "Objetivo 3: alfabetização e aprendizagem adequada em Matemática ao fim do 2º ano do EF; ao menos 80% até o 5º ano do plano e todas até o fim. O PNE anterior falava no 3º ano."
+  },
+  {
+   "s": "Quanto ao financiamento, o novo PNE estabelece que o investimento público em educação deve atingir:",
+   "o": [
+    "5% do PIB até o fim do decênio.",
+    "7,5% do PIB até o 7º ano de vigência e 10% do PIB até o fim do decênio.",
+    "10% do PIB já no 1º ano de vigência.",
+    "7% do PIB até o 5º ano e 8% até o fim.",
+    "o mesmo percentual do PNE anterior, sem metas intermediárias."
+   ],
+   "a": 1,
+   "e": "Meta 19.a: 7,5% do PIB até o 7º ano e 10% até o fim do plano, com o Custo Aluno Qualidade como referência."
+  },
+  {
+   "s": "Segundo a Lei nº 15.388/2026, o órgão responsável por publicar, a cada dois anos, estudos para aferir o alcance das metas do PNE é:",
+   "o": [
+    "o Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep).",
+    "o Tribunal de Contas da União.",
+    "o Conselho Tutelar.",
+    "a Secretaria Municipal de Educação.",
+    "o Fundo Nacional de Desenvolvimento da Educação (FNDE)."
+   ],
+   "a": 0,
+   "e": "Art. 11: o Inep publica os estudos a cada 2 anos, até 31 de março. Monitoram o plano o MEC, o CNE, as Comissões de Educação do Congresso e o Fórum Nacional de Educação."
+  },
+  {
+   "s": "A Resolução CNE/CEB nº 7/2025 considera educação em tempo integral a jornada escolar de, no mínimo:",
+   "o": [
+    "5 horas diárias.",
+    "6 horas diárias ou 30 horas semanais.",
+    "8 horas diárias, exclusivamente no ensino médio.",
+    "4 horas diárias, acrescidas de atividades a distância.",
+    "7 horas diárias ou 35 horas semanais."
+   ],
+   "a": 4,
+   "e": "7 horas diárias ou 35 horas semanais, da educação infantil ao ensino médio, em escolas públicas e privadas."
+  },
+  {
+   "s": "Uma escola ampliou a jornada: de manhã os alunos têm as aulas regulares e, à tarde, oficinas de dança, xadrez e reforço sem relação com o currículo da manhã, conduzidas por voluntários. À luz da Resolução CNE/CEB nº 7/2025, essa organização:",
+   "o": [
+    "está adequada, pois a resolução exige apenas a ampliação do tempo.",
+    "está adequada, desde que a jornada total seja de 7 horas.",
+    "contraria a resolução, que exige currículo integrado, superando a divisão entre turno e contraturno.",
+    "contraria a resolução, que proíbe atividades artísticas no tempo integral.",
+    "só seria irregular em escolas privadas."
+   ],
+   "a": 2,
+   "e": "A resolução pede currículo integrado: o tempo ampliado deve ser formativo e articulado, e não um contraturno de atividades soltas."
+  },
+  {
+   "s": "Em um triângulo retângulo, os catetos medem 9 cm e 12 cm. O perímetro desse triângulo é:",
+   "o": [
+    "21 cm",
+    "36 cm",
+    "30 cm",
+    "54 cm",
+    "108 cm"
+   ],
+   "a": 1,
+   "e": "Hipotenusa: 9² + 12² = 81 + 144 = 225 → 15 cm. Perímetro: 9 + 12 + 15 = 36 cm. (Área seria 54 cm².)"
+  },
+  {
+   "s": "Um canteiro tem a forma de um trapézio com bases de 10 m e 6 m e altura de 4 m. Sua área é:",
+   "o": [
+    "20 m²",
+    "40 m²",
+    "64 m²",
+    "24 m²",
+    "32 m²"
+   ],
+   "a": 4,
+   "e": "(B + b) × h ÷ 2 = (10 + 6) × 4 ÷ 2 = 16 × 4 ÷ 2 = 32 m²."
+  },
+  {
+   "s": "Uma caixa-d’água em forma de bloco retangular tem 1,2 m de comprimento, 0,5 m de largura e 0,8 m de altura. Sua capacidade é de:",
+   "o": [
+    "48 litros",
+    "480 litros",
+    "4.800 litros",
+    "2,5 litros",
+    "250 litros"
+   ],
+   "a": 1,
+   "e": "1,2 × 0,5 × 0,8 = 0,48 m³. Como 1 m³ = 1.000 L, são 480 litros."
+  },
+  {
+   "s": "Um terreno retangular mede 12 m por 8 m. Sua área e seu perímetro são, respectivamente:",
+   "o": [
+    "96 m² e 40 m",
+    "40 m² e 96 m",
+    "96 m² e 20 m",
+    "48 m² e 40 m",
+    "20 m² e 96 m"
+   ],
+   "a": 0,
+   "e": "Área = 12 × 8 = 96 m². Perímetro = 2 × 12 + 2 × 8 = 40 m."
+  }
+ ],
+ "checks": {
+  "c38": {
+   "s": "Pare e responda: pelo novo PNE (Lei 15.388/2026), a pré-escola para crianças de 4 e 5 anos deve ser universalizada até",
+   "o": [
+    "o 2º ano de vigência do plano",
+    "o 5º ano de vigência do plano",
+    "o fim do decênio"
+   ],
+   "a": 0,
+   "e": "Meta 1.c: universalizar a pré-escola até o 2º ano de vigência. A creche deve atender 60% das crianças de até 3 anos até o fim do plano."
+  },
+  "c39": {
+   "s": "Pare e responda: um retângulo mede 8 cm por 5 cm. Sua área e seu perímetro são",
+   "o": [
+    "40 cm² e 13 cm",
+    "40 cm² e 26 cm",
+    "26 cm² e 40 cm"
+   ],
+   "a": 1,
+   "e": "Área = 8 × 5 = 40 cm². Perímetro = 2 × 8 + 2 × 5 = 26 cm."
+  }
+ }
+}

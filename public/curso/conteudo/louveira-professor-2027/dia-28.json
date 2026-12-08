@@ -1,0 +1,206 @@
+{
+ "dia": 28,
+ "titulo": "Letra da lei",
+ "passos": [
+  "Comparar as notas dos Simulados 1 e 2 e classificar os erros",
+  "Estudar o mapa: Constituição, LDB e financiamento",
+  "Estudar o mapa: ECA, bullying e proteção",
+  "Estudar o mapa: inclusão, diretrizes e planos",
+  "Revisar os flashcards",
+  "Fazer o treino de letra da lei"
+ ],
+ "flash": [
+  [
+   "CF, art. 206, V.",
+   "Ingresso no magistério público exclusivamente por concurso público de provas e títulos."
+  ],
+  [
+   "CF, art. 211, §2º.",
+   "Municípios atuam prioritariamente no ensino fundamental e na educação infantil."
+  ],
+  [
+   "LDB, art. 15.",
+   "Progressivos graus de autonomia pedagógica, administrativa e de gestão financeira."
+  ],
+  [
+   "LDB, art. 24, V.",
+   "Avaliação contínua e cumulativa, com prevalência dos aspectos qualitativos sobre os quantitativos."
+  ],
+  [
+   "LDB, art. 58.",
+   "Educação especial: modalidade, preferencialmente na rede regular."
+  ],
+  [
+   "ECA, art. 18-A.",
+   "Castigo físico: força física que resulte em sofrimento físico ou lesão."
+  ],
+  [
+   "ECA, art. 56: três condições das faltas.",
+   "Dirigente comunica; faltas reiteradas e evasão; esgotados os recursos escolares."
+  ],
+  [
+   "Lei 13.185/2015 e punição.",
+   "Evitar, tanto quanto possível, a punição, privilegiando responsabilização e mudança de comportamento."
+  ],
+  [
+   "Lei 15.100/2025: onde vale?",
+   "Aula, recreio e intervalos."
+  ],
+  [
+   "Lei Lucas: três palavras.",
+   "Anual; professores e funcionários; certificado visível."
+  ],
+  [
+   "PNE: alfabetização.",
+   "Ao fim do 2º ano do ensino fundamental."
+  ],
+  [
+   "EDH: 7 ou 5?",
+   "7 princípios (inclui a laicidade); 5 dimensões."
+  ]
+ ],
+ "quiz": [
+  {
+   "s": "Segundo a Constituição Federal, o ingresso nas carreiras do magistério público ocorre:",
+   "o": [
+    "exclusivamente por concurso público de provas e títulos.",
+    "preferencialmente por concurso público de provas e títulos.",
+    "por concurso público de provas ou de títulos.",
+    "por indicação do dirigente municipal de educação.",
+    "por processo seletivo simplificado, em qualquer caso."
+   ],
+   "a": 0,
+   "e": "Art. 206, V. As palavras “preferencialmente” e “ou” são as trocas típicas."
+  },
+  {
+   "s": "Conforme o art. 211, §2º, da Constituição Federal, os Municípios atuarão:",
+   "o": [
+    "exclusivamente na educação infantil.",
+    "prioritariamente no ensino médio.",
+    "prioritariamente no ensino fundamental e na educação infantil.",
+    "exclusivamente no ensino fundamental.",
+    "prioritariamente no ensino superior e no ensino médio."
+   ],
+   "a": 2,
+   "e": "O ensino médio é prioridade dos Estados. Os Municípios atuam prioritariamente no EF e na EI."
+  },
+  {
+   "s": "A LDB determina que os sistemas de ensino assegurarão às unidades escolares públicas de educação básica:",
+   "o": [
+    "plena autonomia pedagógica, administrativa e financeira desde a sua criação.",
+    "autonomia exclusivamente pedagógica.",
+    "autonomia financeira, vedada a autonomia pedagógica.",
+    "autonomia condicionada à aprovação do Conselho Tutelar.",
+    "progressivos graus de autonomia pedagógica e administrativa e de gestão financeira."
+   ],
+   "a": 4,
+   "e": "Art. 15: a palavra que decide é “progressivos”."
+  },
+  {
+   "s": "Segundo a LDB, a educação especial é modalidade de educação escolar oferecida:",
+   "o": [
+    "exclusivamente na rede regular de ensino.",
+    "preferencialmente na rede regular de ensino, para educandos com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação.",
+    "exclusivamente em escolas especializadas.",
+    "apenas no ensino fundamental.",
+    "somente a partir dos 6 anos de idade."
+   ],
+   "a": 1,
+   "e": "Art. 58. A oferta começa na educação infantil e se estende ao longo da vida."
+  },
+  {
+   "s": "Na educação básica, a verificação do rendimento escolar, segundo o art. 24, V, da LDB, observará avaliação contínua e cumulativa do desempenho do aluno, com:",
+   "o": [
+    "prevalência dos aspectos quantitativos sobre os qualitativos.",
+    "peso igual para provas finais e para o desempenho ao longo do período.",
+    "prevalência das provas finais sobre os resultados ao longo do período.",
+    "exclusão de qualquer aspecto quantitativo.",
+    "prevalência dos aspectos qualitativos sobre os quantitativos e dos resultados ao longo do período sobre os de eventuais provas finais."
+   ],
+   "a": 4,
+   "e": "A banca costuma inverter qualitativo e quantitativo, ou o peso das provas finais."
+  },
+  {
+   "s": "De acordo com o art. 56 do ECA, os dirigentes de estabelecimentos de ensino fundamental comunicarão ao Conselho Tutelar os casos de:",
+   "o": [
+    "qualquer falta injustificada, imediatamente.",
+    "faltas justificadas por atestado médico.",
+    "reprovação em uma disciplina.",
+    "reiteração de faltas injustificadas e de evasão escolar, esgotados os recursos escolares.",
+    "atraso na entrega de tarefas."
+   ],
+   "a": 3,
+   "e": "Três palavras decidem: dirigentes, reiteração e esgotados os recursos escolares."
+  },
+  {
+   "s": "Entre os objetivos do Programa de Combate à Intimidação Sistemática (Lei nº 13.185/2015) está:",
+   "o": [
+    "aplicar punições exemplares aos agressores para servir de exemplo.",
+    "evitar, tanto quanto possível, a punição dos agressores, privilegiando mecanismos e instrumentos alternativos que promovam a efetiva responsabilização e a mudança de comportamento hostil.",
+    "transferir compulsoriamente o agressor para outra escola.",
+    "comunicar todos os casos à polícia, independentemente da gravidade.",
+    "suspender os agressores por período mínimo de 30 dias."
+   ],
+   "a": 1,
+   "e": "Art. 4º, VIII. A lei aposta em responsabilização e mudança de comportamento, não em punição."
+  },
+  {
+   "s": "A Lei nº 15.100/2025 proíbe o uso, por estudantes, de aparelhos eletrônicos portáteis pessoais:",
+   "o": [
+    "somente durante as aulas, para os anos iniciais.",
+    "somente durante as avaliações.",
+    "durante a aula, o recreio ou intervalos entre as aulas, para todas as etapas da educação básica.",
+    "apenas nas escolas públicas, durante as aulas.",
+    "durante a aula, exceto no ensino médio."
+   ],
+   "a": 2,
+   "e": "A proibição inclui recreio e intervalos, em escolas públicas e privadas, com exceções pedagógicas, de emergência, de acessibilidade e de saúde."
+  },
+  {
+   "s": "Segundo o Decreto nº 12.686/2025, que institui a Política Nacional de Educação Especial Inclusiva, a oferta do atendimento educacional especializado:",
+   "o": [
+    "não pode ser condicionada à apresentação de diagnóstico, laudo ou relatório.",
+    "depende de laudo médico atualizado anualmente.",
+    "substitui a matrícula na classe comum.",
+    "é restrita a estudantes com deficiência física.",
+    "só pode ocorrer em escolas especiais."
+   ],
+   "a": 0,
+   "e": "A identificação das necessidades é feita pelo estudo de caso. O AEE complementa ou suplementa, sem substituir a classe comum."
+  },
+  {
+   "s": "A Resolução CNE/CP nº 1/2012, que estabelece as Diretrizes Nacionais para a Educação em Direitos Humanos, prevê:",
+   "o": [
+    "cinco princípios, sem menção à laicidade do Estado.",
+    "inserção exclusivamente por meio de disciplina específica.",
+    "aplicação apenas à educação básica, excluídos os cursos de formação de professores.",
+    "sete princípios, entre eles a laicidade do Estado, e a inserção dos conhecimentos de forma transversal, disciplinar ou mista.",
+    "caráter facultativo para as escolas privadas."
+   ],
+   "a": 3,
+   "e": "São 7 princípios e 5 dimensões. O art. 8º torna a EDH obrigatória na formação dos profissionais da educação."
+  }
+ ],
+ "checks": {
+  "c52": {
+   "s": "Pare e responda: segundo a LDB, a educação especial é oferecida",
+   "o": [
+    "preferencialmente na rede regular de ensino",
+    "exclusivamente na rede regular de ensino",
+    "exclusivamente em escolas especiais"
+   ],
+   "a": 0,
+   "e": "Art. 58: modalidade de educação escolar oferecida preferencialmente na rede regular. “Exclusivamente” é a troca típica da banca."
+  },
+  "c53": {
+   "s": "Pare e responda: pelo art. 56 do ECA, quem comunica ao Conselho Tutelar as faltas reiteradas é",
+   "o": [
+    "qualquer professor, na primeira falta",
+    "o dirigente do estabelecimento, esgotados os recursos escolares",
+    "a família, por obrigação legal"
+   ],
+   "a": 1,
+   "e": "O art. 56 fala nos dirigentes de estabelecimentos de ensino fundamental, em faltas reiteradas e após esgotados os recursos escolares."
+  }
+ }
+}

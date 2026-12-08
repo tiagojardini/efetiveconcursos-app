@@ -1,0 +1,206 @@
+{
+ "dia": 15,
+ "titulo": "ECA e equações",
+ "passos": [
+  "Ler os arts. 7º a 24 e a Lei Menino Bernardo",
+  "Ler os arts. 53 a 69 e assistir ao vídeo",
+  "Ler os arts. 131 a 140 (Conselho Tutelar)",
+  "Estudar o Bloco B e assistir ao vídeo sobre sistemas",
+  "Revisar os flashcards",
+  "Fazer o quiz de 10 questões"
+ ],
+ "flash": [
+  [
+   "Criança × adolescente no ECA.",
+   "Criança: até 12 anos incompletos. Adolescente: de 12 a 18 anos."
+  ],
+  [
+   "Abandono afetivo (Lei 15.240/2025).",
+   "Ilícito civil, sujeito a reparação de danos (art. 5º, parágrafo único). Não é crime."
+  ],
+  [
+   "Art. 13: suspeita de maus-tratos.",
+   "Comunicação obrigatória ao Conselho Tutelar."
+  ],
+  [
+   "Castigo físico (art. 18-A).",
+   "Ação disciplinar ou punitiva com uso de força física que resulte em sofrimento físico ou lesão."
+  ],
+  [
+   "Prazos do acolhimento.",
+   "Reavaliação no máximo a cada 3 meses; permanência máxima de 18 meses, salvo necessidade fundamentada."
+  ],
+  [
+   "Falta de recursos materiais e poder familiar.",
+   "Não é motivo para perda ou suspensão do poder familiar (art. 23)."
+  ],
+  [
+   "Art. 53, V.",
+   "Escola pública e gratuita perto de casa, com vaga garantida para irmãos na mesma etapa ou ciclo."
+  ],
+  [
+   "Art. 54, I, após a Lei 15.555/2026.",
+   "Educação básica obrigatória e gratuita dos 4 aos 17 anos, também para quem não teve acesso na idade própria."
+  ],
+  [
+   "Art. 56: o que o dirigente comunica ao Conselho Tutelar.",
+   "Maus-tratos; faltas reiteradas e evasão, esgotados os recursos escolares; elevada repetência; negligência, abuso ou abandono."
+  ],
+  [
+   "Conselho Tutelar: números.",
+   "Mínimo 1 por município; 5 membros; mandato de 4 anos; recondução permitida; mais de 21 anos."
+  ],
+  [
+   "Escolha e posse do Conselho Tutelar.",
+   "1º domingo de outubro do ano seguinte à eleição presidencial; posse em 10 de janeiro."
+  ],
+  [
+   "Sistema por adição.",
+   "Soma as equações para eliminar uma incógnita. Ex.: x + y = 17 e x − y = 5 → 2x = 22."
+  ]
+ ],
+ "quiz": [
+  {
+   "s": "A diretora de uma escola municipal identificou que um aluno do 4º ano acumula faltas injustificadas e reiteradas. A escola já conversou com a família, fez busca ativa e ofereceu reposição das atividades, sem resultado. De acordo com o art. 56 do ECA, a diretora deve:",
+   "o": [
+    "reprovar o aluno ao final do ano, sem outras providências.",
+    "encaminhar o caso diretamente ao juiz da Infância e da Juventude.",
+    "comunicar o fato ao Conselho Tutelar.",
+    "aplicar advertência à família, nos termos do art. 18-B.",
+    "aguardar o fim do semestre para comunicar a Secretaria de Educação."
+   ],
+   "a": 2,
+   "e": "O art. 56, II, manda o dirigente comunicar ao Conselho Tutelar a reiteração de faltas injustificadas e a evasão, esgotados os recursos escolares, como no caso. Advertência é medida aplicada pelo Conselho Tutelar, não pela escola."
+  },
+  {
+   "s": "Com a redação dada pela Lei nº 15.555/2026, o art. 54 do ECA estabelece como dever do Estado assegurar à criança e ao adolescente:",
+   "o": [
+    "ensino fundamental obrigatório e gratuito apenas dos 6 aos 14 anos.",
+    "educação infantil, em creche e pré-escola, às crianças de 0 a 6 anos.",
+    "atendimento educacional especializado exclusivamente em escolas especiais.",
+    "educação básica obrigatória e gratuita dos 4 aos 17 anos, assegurada a oferta gratuita a todos os que não tiveram acesso na idade própria.",
+    "ensino médio obrigatório apenas para quem concluiu o fundamental na idade certa."
+   ],
+   "a": 3,
+   "e": "É o novo inciso I. A educação infantil vai de 0 a 5 anos (Lei 13.306/2016) e o AEE é preferencialmente na rede regular."
+  },
+  {
+   "s": "O art. 53 do ECA assegura à criança e ao adolescente, entre outros direitos, todos os listados abaixo, exceto:",
+   "o": [
+    "ser respeitado por seus educadores.",
+    "contestar critérios avaliativos, podendo recorrer às instâncias escolares superiores.",
+    "organizar e participar de entidades estudantis.",
+    "acesso à escola pública e gratuita próxima de sua residência, com vaga garantida para irmãos na mesma etapa ou ciclo.",
+    "escolher os professores de sua turma no início do ano letivo."
+   ],
+   "a": 4,
+   "e": "Escolher professores não está no art. 53. Os demais são os incisos II, III, IV e V."
+  },
+  {
+   "s": "De acordo com o art. 18-A do ECA, incluído pela Lei nº 13.010/2014 (Lei Menino Bernardo), considera-se tratamento cruel ou degradante:",
+   "o": [
+    "a conduta que humilhe, ameace gravemente ou ridicularize a criança ou o adolescente.",
+    "qualquer forma de correção verbal feita pelos pais.",
+    "a ação com uso de força física que resulte em lesão.",
+    "a aplicação de medida socioeducativa pelo juiz.",
+    "a recusa dos pais em matricular o filho na escola."
+   ],
+   "a": 0,
+   "e": "Uso de força física que resulte em sofrimento ou lesão é a definição de castigo físico. Tratamento cruel ou degradante é humilhar, ameaçar gravemente ou ridicularizar."
+  },
+  {
+   "s": "Sobre o Conselho Tutelar, analise:<ol type=\"I\"><li>É órgão permanente e autônomo, não jurisdicional.</li><li>Em cada município há, no mínimo, um Conselho Tutelar com 5 membros, escolhidos pela população local para mandato de 4 anos.</li><li>É permitida a recondução por novos processos de escolha.</li><li>Suas decisões podem ser revistas pelo prefeito, a pedido de qualquer cidadão.</li></ol>Está correto o que se afirma em:",
+   "o": [
+    "I e IV, apenas.",
+    "I, II e III, apenas.",
+    "II e III, apenas.",
+    "I, II, III e IV.",
+    "III e IV, apenas."
+   ],
+   "a": 1,
+   "e": "IV está errada: as decisões do Conselho Tutelar só podem ser revistas pela autoridade judiciária, a pedido de quem tenha legítimo interesse (art. 137)."
+  },
+  {
+   "s": "A Lei nº 15.240/2025 alterou o ECA para estabelecer que a ação ou a omissão que ofenda direito fundamental da criança ou do adolescente, incluídos os casos de abandono afetivo, constitui:",
+   "o": [
+    "crime, com pena de reclusão.",
+    "infração administrativa punida com multa pelo Conselho Tutelar.",
+    "motivo automático para a perda do poder familiar.",
+    "conduta ilícita, sujeita a reparação de danos, sem prejuízo de outras sanções.",
+    "conduta apenas moralmente reprovável, sem consequência jurídica."
+   ],
+   "a": 3,
+   "e": "O parágrafo único do art. 5º trata o abandono afetivo como ilícito civil, que gera dever de indenizar. Não é crime e não leva automaticamente à perda do poder familiar."
+  },
+  {
+   "s": "A soma de um número com o seu dobro é igual a 51. Esse número é:",
+   "o": [
+    "15",
+    "16",
+    "17",
+    "18",
+    "25,5"
+   ],
+   "a": 2,
+   "e": "x + 2x = 51 → 3x = 51 → x = 17. Confira: 17 + 34 = 51."
+  },
+  {
+   "s": "Uma escola comprou 30 livros para a biblioteca, alguns a R$ 20,00 e outros a R$ 35,00, gastando R$ 780,00 no total. O número de livros de R$ 35,00 foi:",
+   "o": [
+    "18",
+    "12",
+    "10",
+    "15",
+    "8"
+   ],
+   "a": 1,
+   "e": "a + b = 30 e 20a + 35b = 780. Com a = 30 − b: 600 − 20b + 35b = 780 → 15b = 180 → b = 12. Confira: 18 × 20 + 12 × 35 = 360 + 420 = 780."
+  },
+  {
+   "s": "Uma professora gastou 2/5 do valor que tinha com livros e 1/4 com material de papelaria, e ainda lhe sobraram R$ 210,00. O valor inicial era:",
+   "o": [
+    "R$ 600,00",
+    "R$ 420,00",
+    "R$ 525,00",
+    "R$ 840,00",
+    "R$ 350,00"
+   ],
+   "a": 0,
+   "e": "Gastou 2/5 + 1/4 = 8/20 + 5/20 = 13/20. Sobraram 7/20 do valor: 7x/20 = 210 → x = 600."
+  },
+  {
+   "s": "Hoje, a idade de um pai é o triplo da idade do filho. Daqui a 12 anos, a idade do pai será o dobro da idade do filho. A idade atual do filho é:",
+   "o": [
+    "8 anos",
+    "10 anos",
+    "14 anos",
+    "16 anos",
+    "12 anos"
+   ],
+   "a": 4,
+   "e": "Pai = 3f. Daqui a 12 anos: 3f + 12 = 2(f + 12) → 3f + 12 = 2f + 24 → f = 12. Confira: pai 36; em 12 anos, 48 = 2 × 24."
+  }
+ ],
+ "checks": {
+  "c32": {
+   "s": "Pare e responda: segundo o ECA (art. 18-B), quem aplica as medidas aos pais que usam castigo físico, como a advertência e o encaminhamento a programa de proteção à família?",
+   "o": [
+    "o Conselho Tutelar",
+    "a direção da escola",
+    "o Conselho Escolar"
+   ],
+   "a": 0,
+   "e": "O parágrafo único do art. 18-B atribui essas medidas ao Conselho Tutelar, sem prejuízo de outras providências legais."
+  },
+  "c33": {
+   "s": "Pare e responda: se x + y = 20 e x − y = 4, então x vale",
+   "o": [
+    "8",
+    "12",
+    "16"
+   ],
+   "a": 1,
+   "e": "Somando as equações: 2x = 24, x = 12 (e y = 8). Confira: 12 + 8 = 20 e 12 − 8 = 4."
+  }
+ }
+}

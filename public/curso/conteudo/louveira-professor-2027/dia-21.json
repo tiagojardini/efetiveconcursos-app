@@ -1,0 +1,385 @@
+{
+ "dia": 21,
+ "titulo": "Mini-simulado 3",
+ "passos": [
+  "Refazer os erros da aba Meus erros (20 min)",
+  "Ler o Mapa da semana e as 12 pegadinhas (30 min)",
+  "Responder os flashcards mistos (10 min)",
+  "Fazer o Mini-simulado 3 com cronômetro (50 min)",
+  "Ler a correção comentada de todas as questões (30 min)"
+ ],
+ "flash": [
+  [
+   "Art. 56 do ECA após a Lei 15.240/2025.",
+   "Inclui a comunicação de negligência, abuso ou abandono ao Conselho Tutelar."
+  ],
+  [
+   "Requisitos para o Conselho Tutelar.",
+   "Idoneidade moral, mais de 21 anos e residência no município."
+  ],
+  [
+   "Bullying presencial × virtual (Lei 14.811/2024).",
+   "Multa × reclusão de 2 a 4 anos e multa."
+  ],
+  [
+   "Bullying para o MEC (2025).",
+   "Fenômeno relacional e multifatorial, com autor, alvo e testemunhas."
+  ],
+  [
+   "Parte diversificada (Res. 4/2010).",
+   "Enriquece a base nacional comum com características regionais e locais."
+  ],
+  [
+   "PNE: alfabetização.",
+   "Ao fim do 2º ano do ensino fundamental."
+  ],
+  [
+   "Res. 7/2025: o que é proibido?",
+   "Separar turno e contraturno: o currículo do tempo integral é integrado."
+  ],
+  [
+   "Parecer 3/2004: princípios.",
+   "Consciência política e histórica da diversidade; identidades e direitos; combate ao racismo."
+  ],
+  [
+   "bell hooks.",
+   "Pedagogia engajada, educação como prática da liberdade, inspirada em Freire."
+  ],
+  [
+   "EDH: inserção mista.",
+   "Combina transversalidade e disciplinaridade."
+  ]
+ ],
+ "quiz": [],
+ "checks": {},
+ "simulado": {
+  "questoes": [
+   {
+    "t": "CE",
+    "s": "De acordo com o art. 56 do ECA, os dirigentes de estabelecimentos de educação básica comunicarão ao Conselho Tutelar todos os casos abaixo, exceto:",
+    "o": [
+     "maus-tratos envolvendo seus alunos.",
+     "reiteração de faltas injustificadas e de evasão escolar, esgotados os recursos escolares.",
+     "elevados níveis de repetência.",
+     "nota abaixo da média em uma única avaliação bimestral.",
+     "negligência, abuso ou abandono."
+    ],
+    "a": 3,
+    "e": "Uma nota baixa isolada não é caso para o Conselho Tutelar. O inciso IV (negligência, abuso ou abandono) foi incluído pela Lei 15.240/2025."
+   },
+   {
+    "t": "CE",
+    "s": "Para a candidatura a membro do Conselho Tutelar, o art. 133 do ECA exige:",
+    "o": [
+     "reconhecida idoneidade moral, idade superior a 21 anos e residência no município.",
+     "formação superior em Direito e idade mínima de 18 anos.",
+     "idade superior a 30 anos e experiência no magistério.",
+     "filiação partidária e residência no estado.",
+     "aprovação em concurso público de provas e títulos."
+    ],
+    "a": 0,
+    "e": "São os três requisitos do art. 133. Os conselheiros são escolhidos pela população local para mandato de 4 anos."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo o art. 18-A do ECA, incluído pela Lei Menino Bernardo, castigo físico é:",
+    "o": [
+     "qualquer conduta que humilhe ou ridicularize a criança.",
+     "a ação de natureza disciplinar ou punitiva aplicada com o uso da força física que resulte em sofrimento físico ou lesão.",
+     "a advertência verbal feita pelos pais.",
+     "a medida socioeducativa de internação.",
+     "a suspensão das atividades escolares."
+    ],
+    "a": 1,
+    "e": "Humilhar, ameaçar gravemente ou ridicularizar é a definição de tratamento cruel ou degradante."
+   },
+   {
+    "t": "CE",
+    "s": "Há várias semanas, um grupo de alunos impede uma colega de sentar com eles no refeitório e a ignora nas atividades em grupo. Pela classificação da Lei nº 13.185/2015, trata-se de intimidação sistemática:",
+    "o": [
+     "material.",
+     "verbal.",
+     "moral.",
+     "física.",
+     "social."
+    ],
+    "a": 4,
+    "e": "Ignorar, isolar e excluir caracterizam o bullying social."
+   },
+   {
+    "t": "CE",
+    "s": "De acordo com a Lei nº 14.811/2024, que incluiu o art. 146-A no Código Penal, a intimidação sistemática praticada presencialmente, se a conduta não constituir crime mais grave, é punida com:",
+    "o": [
+     "reclusão de 2 a 4 anos.",
+     "detenção de 6 meses a 1 ano.",
+     "multa.",
+     "prestação de serviços à comunidade.",
+     "advertência pelo Conselho Tutelar."
+    ],
+    "a": 2,
+    "e": "Presencial: multa. A forma virtual (cyberbullying) tem pena de reclusão de 2 a 4 anos e multa."
+   },
+   {
+    "t": "CE",
+    "s": "Na publicação Bullying e convivência escolar: entendendo o fenômeno e os caminhos para uma cultura de paz (MEC, 2025), o bullying é compreendido como fenômeno:",
+    "o": [
+     "individual, causado por alunos com problemas de comportamento.",
+     "relacional e multifatorial, que envolve múltiplos papéis, inclusive o das testemunhas.",
+     "típico da idade, que se resolve sem intervenção.",
+     "exclusivo do ambiente virtual.",
+     "de responsabilidade exclusiva das famílias."
+    ],
+    "a": 1,
+    "e": "O documento trata o bullying como fenômeno coletivo, com autor, alvo e testemunhas, e defende prevenção e intervenção imediata como ações indissociáveis."
+   },
+   {
+    "t": "CE",
+    "s": "Em Ensinando a transgredir, bell hooks defende:",
+    "o": [
+     "a educação bancária, centrada na transmissão de conteúdos.",
+     "a neutralidade do professor diante das questões de raça, gênero e classe.",
+     "a separação entre teoria e experiência de vida.",
+     "uma pedagogia engajada, que trata a educação como prática da liberdade e valoriza a voz dos estudantes.",
+     "a avaliação classificatória como motor da aprendizagem."
+    ],
+    "a": 3,
+    "e": "Inspirada em Paulo Freire, hooks propõe transgredir as fronteiras de raça, gênero e classe na sala de aula."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo a Resolução CNE/CEB nº 7/2010, os três anos iniciais do ensino fundamental:",
+    "o": [
+     "devem promover a retenção dos alunos não alfabetizados ao final de cada ano.",
+     "são facultativos para crianças que cursaram a pré-escola.",
+     "destinam-se exclusivamente ao ensino de Língua Portuguesa.",
+     "constituem um bloco ou ciclo sequencial não passível de interrupção, voltado à alfabetização e ao letramento.",
+     "podem ser cursados a partir dos 5 anos completos."
+    ],
+    "a": 3,
+    "e": "Art. 30 da Res. 7/2010, mesmo no regime seriado."
+   },
+   {
+    "t": "CE",
+    "s": "Quanto à gestão democrática, o novo PNE (Lei nº 15.388/2026) prevê que a escolha de diretores escolares deve ocorrer:",
+    "o": [
+     "por indicação exclusiva do prefeito.",
+     "por sorteio entre os professores efetivos.",
+     "por eleição direta, sem qualquer critério técnico.",
+     "por tempo de serviço na rede.",
+     "com base em critérios técnicos de mérito e desempenho, seguidos de consulta pública à comunidade escolar."
+    ],
+    "a": 4,
+    "e": "Meta 18.a. O plano também prevê conselhos escolares em todas as escolas públicas."
+   },
+   {
+    "t": "CE",
+    "s": "Uma rede municipal quer implantar o tempo integral em apenas algumas turmas de uma escola, mantendo as demais em tempo parcial. Segundo a Resolução CNE/CEB nº 7/2025, essa possibilidade:",
+    "o": [
+     "é vedada, pois toda a escola deve funcionar em tempo integral.",
+     "é permitida, pois a resolução admite escolas mistas, com turmas em tempo integral e turmas em tempo parcial.",
+     "só é permitida no ensino médio.",
+     "só é permitida em escolas privadas.",
+     "depende de autorização do Conselho Tutelar."
+    ],
+    "a": 1,
+    "e": "A resolução prevê dois modelos: escola integralmente em tempo integral ou escola mista."
+   },
+   {
+    "t": "CE",
+    "s": "A Resolução CNE/CP nº 1/2004 deve ser observada pelas instituições de ensino de todos os níveis e modalidades, em especial pelas que:",
+    "o": [
+     "desenvolvem programas de formação inicial e continuada de professores.",
+     "atendem apenas a educação infantil.",
+     "oferecem exclusivamente educação a distância.",
+     "se localizam em comunidades quilombolas.",
+     "têm maioria de estudantes negros."
+    ],
+    "a": 0,
+    "e": "Art. 1º. O cumprimento das diretrizes é considerado na avaliação das instituições."
+   },
+   {
+    "t": "CE",
+    "s": "Uma escola decidiu tratar os direitos humanos em projetos que envolvem várias disciplinas e, ao mesmo tempo, como conteúdo específico das aulas de História. Segundo a Resolução CNE/CP nº 1/2012, essa forma de inserção é chamada de:",
+    "o": [
+     "transversal.",
+     "disciplinar.",
+     "extracurricular.",
+     "optativa.",
+     "mista."
+    ],
+    "a": 4,
+    "e": "Combinar transversalidade e disciplinaridade é a forma mista (art. 7º, III)."
+   },
+   {
+    "t": "LP",
+    "s": "De acordo com o texto “O que se aprende no recreio”, a ideia central é que:",
+    "o": [
+     "o recreio é um momento sem importância pedagógica.",
+     "os professores devem vigiar cada passo dos alunos durante o intervalo.",
+     "o recreio é um espaço em que se aprendem regras de convivência, e a escola deve estar presente para que o respeito também seja aprendido ali.",
+     "as crianças só aprendem quando alguém ensina em voz alta.",
+     "a exclusão entre crianças é inevitável e não deve ser comentada."
+    ],
+    "a": 2,
+    "e": "O texto diz que cuidar do recreio não é vigiar, mas estar presente; e que a escola ensina mesmo quando parece descansar."
+   },
+   {
+    "t": "LP",
+    "s": "No trecho “Se a exclusão passa sem comentário, ela vira regra”, o autor sugere que:",
+    "o": [
+     "o silêncio diante da exclusão contribui para naturalizá-la.",
+     "a exclusão desaparece quando ninguém fala dela.",
+     "as regras da escola devem ser escritas pelos alunos.",
+     "comentar a exclusão aumenta o conflito.",
+     "a exclusão é uma regra necessária à convivência."
+    ],
+    "a": 0,
+    "e": "A frase seguinte reforça: se alguém nomeia a exclusão, a regra pode mudar."
+   },
+   {
+    "t": "LP",
+    "s": "No primeiro parágrafo, a palavra “porém” poderia ser substituída, sem alteração de sentido, por:",
+    "o": [
+     "portanto",
+     "no entanto",
+     "porque",
+     "assim",
+     "conforme"
+    ],
+    "a": 1,
+    "e": "Porém e no entanto são adversativas. Portanto e assim são conclusivas; porque é causal; conforme, conformativa."
+   },
+   {
+    "t": "LP",
+    "s": "Assinale a alternativa que completa corretamente as lacunas:<br>“Depois do intervalo, os alunos voltaram ___ sala e dedicaram-se ___ leitura ___ partir das 10h.”",
+    "o": [
+     "a – a – à",
+     "à – a – à",
+     "a – à – a",
+     "à – à – a",
+     "à – à – à"
+    ],
+    "a": 3,
+    "e": "Voltar a + a sala = à; dedicar-se a + a leitura = à. Antes de verbo (partir), não há crase: a partir."
+   },
+   {
+    "t": "LP",
+    "s": "Assinale a frase em que a colocação do pronome está de acordo com a norma-padrão:",
+    "o": [
+     "Me avisaram da reunião muito tarde.",
+     "Não avisaram-me da reunião.",
+     "Avisarei-lhe da reunião amanhã.",
+     "Quando avisaram-me, a reunião já tinha começado.",
+     "Ninguém me avisou da reunião."
+    ],
+    "a": 4,
+    "e": "“Ninguém” (pronome indefinido) atrai o pronome: próclise. As demais desrespeitam a norma: início de frase, palavra atrativa (não, quando) e futuro sem atração (avisar-lhe-ei)."
+   },
+   {
+    "t": "MAT",
+    "s": "Em uma turma de 32 alunos, há 6 meninas a mais que meninos. O número de meninas é:",
+    "o": [
+     "13",
+     "16",
+     "19",
+     "20",
+     "26"
+    ],
+    "a": 2,
+    "e": "m + n = 32 e m = n + 6 → 2n + 6 = 32 → n = 13 e m = 19. Confira: 19 + 13 = 32 e 19 − 13 = 6."
+   },
+   {
+    "t": "MAT",
+    "s": "Uma escada de 5 m está apoiada em uma parede vertical, com o pé a 3 m da base da parede. A altura que a escada alcança na parede é:",
+    "o": [
+     "2 m",
+     "4 m",
+     "3,5 m",
+     "8 m",
+     "6 m"
+    ],
+    "a": 1,
+    "e": "Pitágoras: 5² = 3² + h² → 25 = 9 + h² → h² = 16 → h = 4 m (terna 3-4-5)."
+   },
+   {
+    "t": "MAT",
+    "s": "Um aquário tem 50 cm de comprimento, 30 cm de largura e 40 cm de altura. Sua capacidade, em litros, é:",
+    "o": [
+     "6 litros",
+     "600 litros",
+     "120 litros",
+     "60 litros",
+     "6.000 litros"
+    ],
+    "a": 3,
+    "e": "50 × 30 × 40 = 60.000 cm³ = 60 dm³ = 60 litros."
+   },
+   {
+    "t": "MAT",
+    "s": "Na sequência 1, 3, 7, 15, 31, …, o próximo termo é:",
+    "o": [
+     "47",
+     "62",
+     "63",
+     "61",
+     "64"
+    ],
+    "a": 2,
+    "e": "Cada termo é o dobro do anterior mais 1: 31 × 2 + 1 = 63. (As diferenças dobram: 2, 4, 8, 16, 32.)"
+   },
+   {
+    "t": "MAT",
+    "s": "Paulo, Rita e Sônia preferem bebidas diferentes: café, chá ou suco. Rita não gosta de café nem de chá. Paulo não gosta de café. Quem prefere chá é:",
+    "o": [
+     "Rita.",
+     "Sônia.",
+     "Paulo.",
+     "Rita ou Paulo, não é possível saber.",
+     "ninguém."
+    ],
+    "a": 2,
+    "e": "Rita só pode preferir suco. Paulo não gosta de café e o suco é de Rita: Paulo prefere chá. Sônia fica com o café."
+   },
+   {
+    "t": "INFO",
+    "s": "No Excel, a célula C2 contém a fórmula =$A1*B$1. Ao copiá-la para a célula D3, a fórmula resultante será:",
+    "o": [
+     "=$A2*C$1",
+     "=$A1*B$1",
+     "=$B2*C$2",
+     "=$A2*C$2",
+     "=$A1*C$1"
+    ],
+    "a": 0,
+    "e": "Da C2 para a D3: uma coluna à direita e uma linha abaixo. $A1 mantém a coluna A e muda a linha (A2). B$1 passa para a coluna seguinte e mantém a linha 1: C$1."
+   },
+   {
+    "t": "INFO",
+    "s": "No Excel, as células A1, A2, A3 e A4 contêm, respectivamente, 4, 6, nada (vazia) e 8. O resultado de =MÉDIA(A1:A4) é:",
+    "o": [
+     "4,5",
+     "4",
+     "18",
+     "#DIV/0!",
+     "6"
+    ],
+    "a": 4,
+    "e": "MÉDIA ignora células vazias: (4 + 6 + 8) ÷ 3 = 6. Dividir por 4 (dando 4,5) é o erro mais comum."
+   },
+   {
+    "t": "INFO",
+    "s": "No Excel, a célula A1 contém o valor 5. O resultado da fórmula =SE(A1>=7;\"Bom\";SE(A1>=5;\"Regular\";\"Insuficiente\")) é:",
+    "o": [
+     "Regular",
+     "Insuficiente",
+     "5",
+     "Bom",
+     "FALSO"
+    ],
+    "a": 0,
+    "e": "O primeiro teste (5 ≥ 7) é falso, então o Excel avalia o segundo SE: 5 ≥ 5 é verdadeiro, resultado “Regular”."
+   }
+  ],
+  "texto": "<div class=\"texto\"><h4>O que se aprende no recreio</h4><p>O recreio costuma ser visto como uma pausa entre as aulas, o intervalo em que nada de importante acontece. Quem observa com atenção, porém, percebe que ali se decidem coisas sérias: quem entra na brincadeira, quem fica de fora, quem é ouvido e quem é ignorado.</p><p>Nessas pequenas escolhas, as crianças aprendem, sem que ninguém ensine em voz alta, o que vale e o que não vale na convivência. Se a exclusão passa sem comentário, ela vira regra. Se alguém a nomeia, a regra pode mudar.</p><p>Por isso, cuidar do recreio não significa vigiar cada passo, mas estar presente o bastante para que o respeito também seja aprendido ali. Afinal, a escola ensina mesmo quando acha que está apenas descansando.</p><p class=\"src\">Texto escrito para este curso. Use-o nas questões 13 a 15.</p></div>"
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "dia": 26,
+ "titulo": "Revisão dos 5 temas",
+ "passos": [
+  "Ler a nota por disciplina do Simulado 1 e decidir as prioridades",
+  "Classificar cada erro (não sabia, confundi, li errado)",
+  "Revisar os temas 1 e 2: números da lei e autores",
+  "Revisar os temas 3, 4 e 5: inclusão, Português e Matemática",
+  "Revisar os flashcards",
+  "Fazer o treino dirigido de 10 questões"
+ ],
+ "flash": [
+  [
+   "Frequência mínima: EF e EM × pré-escola.",
+   "75% × 60%."
+  ],
+  [
+   "Educação infantil: horas diárias.",
+   "4 h no turno parcial; 7 h na jornada integral."
+  ],
+  [
+   "Mínimo do Município em MDE.",
+   "25% da receita de impostos, incluídas as transferências (CF, art. 212)."
+  ],
+  [
+   "Conselho Tutelar: números.",
+   "5 membros, mandato de 4 anos, mais de 21 anos."
+  ],
+  [
+   "Crítico-social × histórico-crítica.",
+   "Crítico-social dos conteúdos: Libâneo. Histórico-crítica: Saviani."
+  ],
+  [
+   "Território em disputa.",
+   "Arroyo: o currículo não é neutro; é disputado por professores, alunos e coletivos."
+  ],
+  [
+   "Partes do PPP (Vasconcellos).",
+   "Marco referencial, diagnóstico e programação."
+  ],
+  [
+   "Única norma que admite substituir o ensino comum.",
+   "Res. CNE/CEB 2/2001, “em alguns casos”, em caráter extraordinário."
+  ],
+  [
+   "AEE e laudo (decreto de 2025).",
+   "A oferta não pode ser condicionada a laudo; a identificação é pelo estudo de caso."
+  ],
+  [
+   "Precisa-se ou precisam-se de professores?",
+   "Precisa-se: com preposição, o verbo fica no singular."
+  ],
+  [
+   "Aumentos de 10% e 10%.",
+   "1,1 × 1,1 = 1,21: aumento total de 21%."
+  ],
+  [
+   "Negação de “Todo A é B”.",
+   "Algum A não é B."
+  ]
+ ],
+ "quiz": [
+  {
+   "s": "Segundo a LDB, a frequência mínima exigida para aprovação no ensino fundamental e a frequência mínima exigida na pré-escola são, respectivamente:",
+   "o": [
+    "60% e 75%.",
+    "75% do total de horas letivas e 60% do total de horas.",
+    "75% e 75%.",
+    "50% e 60%.",
+    "80% e 60%."
+   ],
+   "a": 1,
+   "e": "Ensino fundamental e médio: 75% das horas letivas. Pré-escola: 60% do total de horas, com avaliação sem objetivo de promoção."
+  },
+  {
+   "s": "De acordo com o ECA, em cada município haverá, no mínimo, um Conselho Tutelar composto de:",
+   "o": [
+    "3 membros, nomeados pelo Prefeito para mandato de 2 anos.",
+    "5 membros, nomeados pelo juiz da infância para mandato de 3 anos.",
+    "5 membros, escolhidos pela população local para mandato de 4 anos, permitida a recondução.",
+    "7 membros, eleitos pela Câmara Municipal para mandato de 4 anos.",
+    "5 membros, escolhidos pela população para mandato de 4 anos, vedada a recondução."
+   ],
+   "a": 2,
+   "e": "São 5 membros, mandato de 4 anos e recondução permitida; os requisitos incluem idade superior a 21 anos."
+  },
+  {
+   "s": "Para Miguel Arroyo, em Currículo, território em disputa, o currículo:",
+   "o": [
+    "é uma lista técnica de conteúdos definida por especialistas.",
+    "deve ser idêntico em todas as escolas do país, sem adaptações.",
+    "é responsabilidade exclusiva do Ministério da Educação.",
+    "deve excluir os saberes dos coletivos populares.",
+    "não é neutro: é um campo em que professores, alunos e coletivos sociais disputam o reconhecimento de seus saberes e experiências."
+   ],
+   "a": 4,
+   "e": "A ideia de território em disputa é a marca do livro. Não confunda com Vasconcellos (partes do PPP)."
+  },
+  {
+   "s": "A pedagogia crítico-social dos conteúdos, que valoriza conteúdos vivos e articulados à realidade social, com o professor como mediador, é a tendência defendida por:",
+   "o": [
+    "Dermeval Saviani, que a chama de pedagogia libertadora.",
+    "José Carlos Libâneo.",
+    "Paulo Freire, em Pedagogia da Autonomia.",
+    "Carl Rogers, na pedagogia não diretiva.",
+    "B. F. Skinner, na pedagogia tecnicista."
+   ],
+   "a": 1,
+   "e": "Libâneo classifica as tendências em liberais e progressistas e defende a crítico-social dos conteúdos. Saviani formula a pedagogia histórico-crítica; a libertadora é associada a Freire."
+  },
+  {
+   "s": "Entre as normas estudadas sobre educação especial, aquela que admite, em alguns casos e em caráter extraordinário, que o atendimento educacional especializado substitua o ensino comum, por meio de classes e escolas especiais, é:",
+   "o": [
+    "a Resolução CNE/CEB nº 2/2001.",
+    "a Resolução CNE/CEB nº 4/2009.",
+    "o Decreto nº 12.686/2025.",
+    "a Lei Brasileira de Inclusão.",
+    "a Resolução CNE/CEB nº 4/2010."
+   ],
+   "a": 0,
+   "e": "Só a Res. 2/2001 traz a expressão “em alguns casos, substituir”. A Res. 4/2009 e o decreto de 2025 afirmam que o AEE não substitui a classe comum."
+  },
+  {
+   "s": "Segundo a Resolução CNE/CEB nº 4/2009, o atendimento educacional especializado:",
+   "o": [
+    "substitui a classe comum para estudantes com deficiência.",
+    "ocorre obrigatoriamente no mesmo turno da classe comum.",
+    "depende de laudo médico para ser ofertado.",
+    "é planejado exclusivamente pela família do estudante.",
+    "é realizado prioritariamente na sala de recursos multifuncionais, no turno inverso ao da escolarização, não sendo substitutivo às classes comuns."
+   ],
+   "a": 4,
+   "e": "A resolução também prevê a dupla matrícula, contada em dobro no Fundeb, e atribui ao professor de AEE a elaboração do plano."
+  },
+  {
+   "s": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão:",
+   "o": [
+    "Precisam-se de professores com formação em educação especial.",
+    "Aluga-se salas para reuniões da comunidade.",
+    "Divulgou-se as notas do simulado.",
+    "Precisa-se de professores com formação em educação especial.",
+    "Faz-se consertos de computadores na escola."
+   ],
+   "a": 3,
+   "e": "Com preposição (precisar de), o “se” indetermina o sujeito e o verbo fica no singular. Sem preposição, há voz passiva e o verbo concorda: alugam-se salas, divulgaram-se as notas, fazem-se consertos."
+  },
+  {
+   "s": "Assinale a alternativa em que o emprego do acento indicativo de crase está correto:",
+   "o": [
+    "Os alunos irão à Louveira pela manhã e a Bahia nas férias.",
+    "A professora começou à corrigir as provas.",
+    "Entregamos os certificados à todos os participantes.",
+    "Os alunos irão a Louveira pela manhã e à Bahia nas férias.",
+    "A coordenadora referiu-se à um documento antigo."
+   ],
+   "a": 3,
+   "e": "Quem vai a Louveira volta de Louveira (sem artigo, sem crase); quem vai à Bahia volta da Bahia (com artigo, com crase). Não há crase antes de verbo, de pronome indefinido ou de artigo indefinido."
+  },
+  {
+   "s": "O valor da mensalidade de um curso sofreu dois aumentos sucessivos de 10%. Em relação ao valor inicial, o aumento total foi de:",
+   "o": [
+    "20%",
+    "10%",
+    "21%",
+    "22%",
+    "11%"
+   ],
+   "a": 2,
+   "e": "1,10 × 1,10 = 1,21. Porcentagens sucessivas se multiplicam: o aumento acumulado é de 21%."
+  },
+  {
+   "s": "A negação da proposição “Todos os professores participaram da formação” é:",
+   "o": [
+    "Algum professor não participou da formação.",
+    "Nenhum professor participou da formação.",
+    "Todos os professores não participaram da formação.",
+    "Algum professor participou da formação.",
+    "Nenhum professor deixou de participar da formação."
+   ],
+   "a": 0,
+   "e": "Para negar “todo”, basta um contraexemplo: “algum… não”."
+  }
+ ],
+ "checks": {
+  "c50": {
+   "s": "Pare e responda: você sabia o conteúdo, mas marcou uma alternativa correta numa questão que pedia a “incorreta”. Esse erro é do tipo",
+   "o": [
+    "não sabia",
+    "confundi",
+    "li errado"
+   ],
+   "a": 2,
+   "e": "Sabia o conteúdo e falhou na palavra de comando: erro de leitura. O remédio é sublinhar “incorreta”, “exceto” ou “não” antes de ler as alternativas."
+  },
+  "c51": {
+   "s": "Pare e responda: um material teve desconto de 20% e, depois, aumento de 20%. Em relação ao preço inicial, o preço final",
+   "o": [
+    "é igual",
+    "é 4% menor",
+    "é 4% maior"
+   ],
+   "a": 1,
+   "e": "0,80 × 1,20 = 0,96: o preço final é 96% do inicial, ou seja, 4% menor. Porcentagens sucessivas se multiplicam."
+  }
+ }
+}

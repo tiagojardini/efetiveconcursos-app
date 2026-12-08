@@ -1,0 +1,668 @@
+{
+ "dia": 29,
+ "titulo": "Simulado 3",
+ "passos": [
+  "Preparar o ambiente de prova, de preferência às 9h (10 min)",
+  "Fazer o Simulado 3 com cronômetro (3 h)",
+  "Ler a correção comentada de todas as questões (30 min)",
+  "Comparar as três notas (10 min)"
+ ],
+ "flash": [],
+ "quiz": [],
+ "checks": {},
+ "simulado": {
+  "questoes": [
+   {
+    "t": "LP",
+    "s": "O texto defende principalmente que:",
+    "o": [
+     "o brincar é uma recompensa para depois da lição.",
+     "as brincadeiras devem ser substituídas por atividades no caderno.",
+     "o professor deve inventar brincadeiras pedagógicas para cada conteúdo.",
+     "a BNCC desvaloriza a brincadeira.",
+     "o brincar é uma forma de aprendizagem e deve ter lugar garantido na educação infantil."
+    ],
+    "a": 4,
+    "e": "O texto contesta a visão do brincar como intervalo e mostra que brincando a criança aprende."
+   },
+   {
+    "t": "LP",
+    "s": "No segundo parágrafo, os exemplos da casinha e do pega-pega têm a função de:",
+    "o": [
+     "contrariar a tese defendida no primeiro parágrafo.",
+     "ilustrar aprendizagens que acontecem durante a brincadeira.",
+     "criticar a Base Nacional Comum Curricular.",
+     "mostrar que as brincadeiras não têm regras.",
+     "provar que as crianças preferem o caderno."
+    ],
+    "a": 1,
+    "e": "Os exemplos concretizam a tese: contar, planejar, negociar regras."
+   },
+   {
+    "t": "LP",
+    "s": "A expressão “Não por acaso”, no início do terceiro parágrafo, indica que:",
+    "o": [
+     "a BNCC foi elaborada sem fundamentos.",
+     "o autor discorda da BNCC.",
+     "a escolha da BNCC foi uma coincidência.",
+     "a escolha da BNCC é coerente com o que foi exposto nos parágrafos anteriores.",
+     "o tema vai mudar a partir dali."
+    ],
+    "a": 3,
+    "e": "A expressão afasta a ideia de coincidência: a BNCC valoriza a brincadeira justamente pelas aprendizagens descritas antes."
+   },
+   {
+    "t": "LP",
+    "s": "No trecho “Quando a escola encurta o parque para adiantar o conteúdo, troca o certo pelo duvidoso”, o autor sugere que a escola:",
+    "o": [
+     "faz uma escolha segura e acertada.",
+     "deve aumentar o tempo de conteúdo a qualquer custo.",
+     "abre mão de uma aprendizagem garantida em troca de um ganho incerto.",
+     "não deve ter parque.",
+     "acerta ao priorizar o caderno."
+    ],
+    "a": 2,
+    "e": "A expressão idiomática indica uma troca desvantajosa: o certo (aprendizagem pela brincadeira) pelo duvidoso."
+   },
+   {
+    "t": "LP",
+    "s": "Em “observar as que as crianças já criam”, no terceiro parágrafo, o termo “as” retoma:",
+    "o": [
+     "crianças.",
+     "interações.",
+     "brincadeiras.",
+     "eixos estruturantes.",
+     "regras."
+    ],
+    "a": 2,
+    "e": "Coesão referencial: “as” retoma “brincadeiras”, citada antes no mesmo período."
+   },
+   {
+    "t": "LP",
+    "s": "Assinale a alternativa em que o acento indicativo de crase está empregado corretamente:",
+    "o": [
+     "Fiz referência à um autor clássico.",
+     "A professora começou à corrigir as redações.",
+     "Entreguei o livro à você.",
+     "Vamos à Louveira no sábado.",
+     "A reunião foi marcada para as 14 horas e começou às 14h10."
+    ],
+    "a": 4,
+    "e": "“Às 14h10” indica hora determinada (crase). “Para as 14 horas” não tem crase porque já há preposição “para”. Não há crase antes de artigo indefinido, verbo, pronome de tratamento “você” e cidade sem artigo."
+   },
+   {
+    "t": "LP",
+    "s": "Assinale a alternativa que está de acordo com a norma-padrão quanto à concordância:",
+    "o": [
+     "Precisam-se de monitores para a feira.",
+     "Vendem-se uniformes na secretaria da escola.",
+     "Aluga-se salas para eventos.",
+     "Divulgou-se os resultados do concurso.",
+     "Consertam-se de tudo na oficina."
+    ],
+    "a": 1,
+    "e": "Em “vendem-se uniformes”, há voz passiva sintética e “uniformes” é o sujeito. Com verbo que pede preposição, o verbo fica no singular (precisa-se de)."
+   },
+   {
+    "t": "LP",
+    "s": "Em “Nas férias, os alunos leram Monteiro Lobato”, ocorre a figura de linguagem chamada:",
+    "o": [
+     "metáfora.",
+     "hipérbole.",
+     "antítese.",
+     "eufemismo.",
+     "metonímia."
+    ],
+    "a": 4,
+    "e": "Troca-se a obra pelo autor: metonímia (relação de proximidade, não de semelhança)."
+   },
+   {
+    "t": "LP",
+    "s": "Assinale a alternativa em que o termo destacado entre aspas exerce a função de complemento nominal:",
+    "o": [
+     "A casa “do diretor” foi reformada.",
+     "O livro “da professora” sumiu.",
+     "A construção “da quadra” atrasou.",
+     "A chegada “dos alunos” foi animada.",
+     "A opinião “dos pais” foi ouvida."
+    ],
+    "a": 2,
+    "e": "A quadra é paciente da construção (é construída): complemento nominal. Nos demais, o termo indica posse ou agente: adjunto adnominal."
+   },
+   {
+    "t": "LP",
+    "s": "Assinale a alternativa que está de acordo com a norma-padrão quanto à grafia e à acentuação:",
+    "o": [
+     "Os alunos vem de longe todos os dias.",
+     "Precisamos por ordem na sala.",
+     "Eles tem razão sobre o horário.",
+     "Ontem a professora não pôde comparecer à reunião.",
+     "Hoje ela não pôde vir; talvez amanhã possa."
+    ],
+    "a": 3,
+    "e": "“Pôde” (passado) mantém o acento diferencial; no presente é “pode”. “Vêm”, “pôr” e “têm” também levam acento."
+   },
+   {
+    "t": "MAT",
+    "s": "O MDC de dois números é 6 e o MMC é 72. Se um dos números é 18, o outro é:",
+    "o": [
+     "12",
+     "24",
+     "36",
+     "48",
+     "4"
+    ],
+    "a": 1,
+    "e": "MMC × MDC = produto dos números: 72 × 6 = 432; 432 ÷ 18 = 24."
+   },
+   {
+    "t": "MAT",
+    "s": "Em uma turma de 32 alunos, há 6 meninas a mais que meninos. O número de meninas é:",
+    "o": [
+     "13",
+     "19",
+     "16",
+     "26",
+     "18"
+    ],
+    "a": 1,
+    "e": "x + y = 32 e x − y = 6. Somando: 2x = 38, x = 19 meninas; 13 meninos."
+   },
+   {
+    "t": "MAT",
+    "s": "Dos 250 alunos de uma escola, 18% usam o transporte escolar. O número de alunos que usam o transporte é:",
+    "o": [
+     "18",
+     "25",
+     "50",
+     "45",
+     "36"
+    ],
+    "a": 3,
+    "e": "0,18 × 250 = 45."
+   },
+   {
+    "t": "MAT",
+    "s": "Um capital de R$ 1.500,00, aplicado a juros simples durante 6 meses, rendeu R$ 270,00 de juros. A taxa mensal foi de:",
+    "o": [
+     "18%",
+     "3%",
+     "2%",
+     "4,5%",
+     "1,8%"
+    ],
+    "a": 1,
+    "e": "J = C × i × t: 270 = 1.500 × i × 6, logo i = 270 ÷ 9.000 = 0,03 = 3% ao mês. 18% é a taxa do período todo."
+   },
+   {
+    "t": "MAT",
+    "s": "Um pátio retangular mede 12 m por 9 m. Um canteiro quadrado de 3 m de lado, dentro do pátio, não será pavimentado. A área a pavimentar é:",
+    "o": [
+     "108 m²",
+     "105 m²",
+     "42 m²",
+     "99 m²",
+     "96 m²"
+    ],
+    "a": 3,
+    "e": "Área do pátio: 12 × 9 = 108 m². Canteiro: 3 × 3 = 9 m². 108 − 9 = 99 m²."
+   },
+   {
+    "t": "MAT",
+    "s": "Em um gráfico de setores (pizza), a categoria que representa 15% do total ocupa um setor de:",
+    "o": [
+     "15°",
+     "54°",
+     "36°",
+     "90°",
+     "45°"
+    ],
+    "a": 1,
+    "e": "15% de 360° = 0,15 × 360 = 54°."
+   },
+   {
+    "t": "MAT",
+    "s": "Em um mapa na escala 1:50.000, a distância entre a escola e o museu é de 4 cm. A distância real é de:",
+    "o": [
+     "2 km",
+     "200 m",
+     "20 km",
+     "500 m",
+     "4 km"
+    ],
+    "a": 0,
+    "e": "4 cm × 50.000 = 200.000 cm = 2.000 m = 2 km."
+   },
+   {
+    "t": "MAT",
+    "s": "Bandeirinhas foram penduradas repetindo sempre a ordem: vermelha, azul, verde, amarela. A 50ª bandeirinha é:",
+    "o": [
+     "vermelha.",
+     "verde.",
+     "amarela.",
+     "impossível de determinar.",
+     "azul."
+    ],
+    "a": 4,
+    "e": "O ciclo tem 4 cores. 50 ÷ 4 dá resto 2: a 50ª ocupa a 2ª posição do ciclo, azul."
+   },
+   {
+    "t": "MAT",
+    "s": "Ana, Bia e Caio lecionam Arte, Inglês e Educação Física, um componente cada. Ana não leciona Inglês nem Arte. Bia não leciona Arte. Caio leciona:",
+    "o": [
+     "Inglês.",
+     "Educação Física.",
+     "Arte.",
+     "Inglês ou Arte, não sendo possível determinar.",
+     "nenhum dos três componentes."
+    ],
+    "a": 2,
+    "e": "Ana só pode lecionar Educação Física. Bia, sem Arte e sem Educação Física, leciona Inglês. Sobra Arte para Caio."
+   },
+   {
+    "t": "MAT",
+    "s": "A negação da proposição “O aluno estuda e faz os exercícios” é:",
+    "o": [
+     "O aluno não estuda ou não faz os exercícios.",
+     "O aluno não estuda e não faz os exercícios.",
+     "O aluno estuda ou faz os exercícios.",
+     "Se o aluno estuda, então não faz os exercícios.",
+     "O aluno não estuda e faz os exercícios."
+    ],
+    "a": 0,
+    "e": "Negação de “p e q”: “não p ou não q” (lei de De Morgan)."
+   },
+   {
+    "t": "INFO",
+    "s": "No Microsoft Word em português, o atalho Ctrl + Enter:",
+    "o": [
+     "insere uma quebra de página.",
+     "insere uma nova linha no mesmo parágrafo.",
+     "salva o documento.",
+     "aplica negrito ao texto selecionado.",
+     "abre a caixa de impressão."
+    ],
+    "a": 0,
+    "e": "Ctrl + Enter força o início de nova página. No Word em português, Ctrl + B salva e Ctrl + N aplica negrito."
+   },
+   {
+    "t": "INFO",
+    "s": "No Microsoft Word, para dividir o texto de uma página em duas colunas, como em um jornal, o usuário deve acessar a guia:",
+    "o": [
+     "Referências.",
+     "Inserir.",
+     "Layout.",
+     "Revisão.",
+     "Correspondências."
+    ],
+    "a": 2,
+    "e": "Colunas e quebras de seção ficam na guia Layout."
+   },
+   {
+    "t": "INFO",
+    "s": "Em uma planilha do Excel, as células A1, A2, A3 e A4 contêm, respectivamente, 2, 4, 6 e 8. A fórmula =SOMA(A1;A4) retorna:",
+    "o": [
+     "20",
+     "8",
+     "10",
+     "2",
+     "14"
+    ],
+    "a": 2,
+    "e": "O ponto e vírgula separa células individuais: soma só A1 e A4 (2 + 8). =SOMA(A1:A4), com dois-pontos, daria 20."
+   },
+   {
+    "t": "INFO",
+    "s": "No PowerPoint, as anotações inseridas abaixo de cada slide:",
+    "o": [
+     "ficam visíveis para o apresentador no Modo de Exibição do Apresentador, mas não aparecem para a plateia.",
+     "aparecem na tela da plateia durante a apresentação.",
+     "são exibidas como legenda automática.",
+     "substituem o título do slide.",
+     "só podem ser vistas depois de impressas."
+    ],
+    "a": 0,
+    "e": "As anotações são apoio ao apresentador."
+   },
+   {
+    "t": "INFO",
+    "s": "Em um programa de e-mail, ao usar a opção Responder a todos em uma mensagem recebida, a resposta será enviada:",
+    "o": [
+     "somente ao remetente, com os anexos originais.",
+     "a todos os contatos do catálogo de endereços.",
+     "também aos destinatários ocultos (Cco).",
+     "somente aos destinatários em cópia (Cc).",
+     "ao remetente e a todos os destinatários que estavam nos campos Para e Cc, sem reenviar os anexos originais."
+    ],
+    "a": 4,
+    "e": "Destinatários em Cco não aparecem para ninguém e não entram no Responder a todos. Anexos só seguem ao encaminhar."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo o Estatuto da Criança e do Adolescente, considera-se criança a pessoa:",
+    "o": [
+     "até 10 anos, e adolescente entre 10 e 18 anos.",
+     "até 14 anos, e adolescente entre 14 e 18 anos.",
+     "até 12 anos completos, e adolescente entre 13 e 21 anos.",
+     "até 12 anos de idade incompletos, e adolescente aquela entre 12 e 18 anos.",
+     "até 6 anos, e adolescente entre 6 e 18 anos."
+    ],
+    "a": 3,
+    "e": "Art. 2º do ECA."
+   },
+   {
+    "t": "CE",
+    "s": "Uma professora suspeita que um aluno sofre maus-tratos em casa. De acordo com o art. 13 do ECA, a suspeita deve ser:",
+    "o": [
+     "investigada pela própria professora antes de qualquer comunicação.",
+     "comunicada apenas se houver prova material.",
+     "obrigatoriamente comunicada ao Conselho Tutelar da respectiva localidade.",
+     "discutida primeiro com a família do aluno, que decide se haverá comunicação.",
+     "registrada somente no diário de classe."
+    ],
+    "a": 2,
+    "e": "Casos de suspeita ou confirmação de maus-tratos são obrigatoriamente comunicados ao Conselho Tutelar, sem prejuízo de outras providências legais."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo o art. 18-A do ECA, castigo físico é a ação de natureza disciplinar ou punitiva aplicada com o uso da força física sobre a criança ou o adolescente que resulte em:",
+    "o": [
+     "humilhação.",
+     "ameaça grave.",
+     "ridicularização.",
+     "sofrimento físico ou lesão.",
+     "qualquer constrangimento verbal."
+    ],
+    "a": 3,
+    "e": "Humilhar, ameaçar gravemente ou ridicularizar caracterizam o tratamento cruel ou degradante, definido no mesmo artigo."
+   },
+   {
+    "t": "CE",
+    "s": "Para a candidatura a membro do Conselho Tutelar, o ECA exige os seguintes requisitos:",
+    "o": [
+     "curso superior em Pedagogia, idade superior a 25 anos e residência no município.",
+     "experiência mínima de 5 anos na área da infância e idade superior a 18 anos.",
+     "filiação partidária e idade superior a 21 anos.",
+     "aprovação em concurso público de provas e títulos.",
+     "reconhecida idoneidade moral, idade superior a 21 anos e residência no município."
+    ],
+    "a": 4,
+    "e": "Art. 133. A escolha é feita pela população local, com mandato de 4 anos."
+   },
+   {
+    "t": "CE",
+    "s": "A Lei nº 15.240/2025 alterou o ECA para tratar do abandono afetivo. Segundo essa alteração, o abandono afetivo constitui:",
+    "o": [
+     "ilícito civil, sujeito à reparação de danos.",
+     "crime punido com reclusão.",
+     "infração administrativa punida com multa à escola.",
+     "conduta sem consequência jurídica.",
+     "causa automática de perda do poder familiar."
+    ],
+    "a": 0,
+    "e": "É ilícito civil, com reparação de danos, e não crime."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo a Lei nº 13.185/2015, a intimidação sistemática pode ser classificada conforme as ações praticadas. Ignorar, isolar e excluir alguém caracteriza o bullying:",
+    "o": [
+     "social.",
+     "moral.",
+     "verbal.",
+     "material.",
+     "psicológico."
+    ],
+    "a": 0,
+    "e": "Moral: difamar, caluniar, disseminar rumores. Material: furtar, roubar, destruir pertences. Psicológico: perseguir, amedrontar, manipular."
+   },
+   {
+    "t": "CE",
+    "s": "Com a Lei nº 14.811/2024, a intimidação sistemática passou a ser tipificada no Código Penal. Quando realizada por meio da internet ou de outros meios virtuais, a pena prevista é de:",
+    "o": [
+     "apenas multa.",
+     "detenção de 6 meses a 1 ano.",
+     "reclusão de 2 a 4 anos e multa, se a conduta não constituir crime mais grave.",
+     "advertência verbal.",
+     "prestação de serviços à comunidade, exclusivamente."
+    ],
+    "a": 2,
+    "e": "O bullying presencial tem pena de multa; o cyberbullying, de reclusão de 2 a 4 anos e multa."
+   },
+   {
+    "t": "CE",
+    "s": "Na gestão de conflitos escolares, a diferença entre mediação e arbitragem é que:",
+    "o": [
+     "na mediação o terceiro impõe a decisão às partes.",
+     "a arbitragem é sempre informal e sem decisão final.",
+     "as duas são sinônimas.",
+     "a mediação só pode ser feita por juízes.",
+     "na mediação as próprias partes constroem a solução com a ajuda de um terceiro, enquanto na arbitragem o terceiro decide."
+    ],
+    "a": 4,
+    "e": "Na mediação, o mediador facilita o diálogo, mas a decisão é das partes."
+   },
+   {
+    "t": "CE",
+    "s": "Sobre os Parâmetros Curriculares Nacionais (PCN) e as Diretrizes Curriculares Nacionais (DCN), é correto afirmar que:",
+    "o": [
+     "os PCN são referências flexíveis e não obrigatórias, enquanto as DCN são normas obrigatórias fixadas pelo Conselho Nacional de Educação.",
+     "os PCN são obrigatórios, e as DCN, facultativas.",
+     "os PCN e as DCN são leis aprovadas pelo Congresso Nacional.",
+     "as DCN substituíram integralmente a LDB.",
+     "os PCN foram elaborados pelos municípios."
+    ],
+    "a": 0,
+    "e": "PCN: referência. DCN: norma do CNE, de observância obrigatória."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo a Resolução CNE/CEB nº 4/2010, que define as Diretrizes Curriculares Nacionais Gerais para a Educação Básica:",
+    "o": [
+     "educar e cuidar são dimensões indissociáveis do processo educativo.",
+     "cuidar é tarefa exclusiva da educação infantil.",
+     "educar e cuidar são etapas sucessivas.",
+     "o cuidado deve ser delegado à família.",
+     "a avaliação ocorre em uma única dimensão, a da aprendizagem."
+    ],
+    "a": 0,
+    "e": "A resolução também prevê avaliação em três dimensões: da aprendizagem, institucional e de redes."
+   },
+   {
+    "t": "CE",
+    "s": "De acordo com a Resolução CNE/CEB nº 7/2010, para o ingresso no 1º ano do ensino fundamental, a criança deve ter:",
+    "o": [
+     "6 anos completos até 30 de junho.",
+     "7 anos completos até 31 de dezembro.",
+     "5 anos completos até 31 de março.",
+     "6 anos de idade completos ou a completar até 31 de março do ano da matrícula.",
+     "6 anos completos até 31 de dezembro."
+    ],
+    "a": 3,
+    "e": "A mesma resolução organiza os três anos iniciais como bloco ou ciclo sequencial não passível de interrupção."
+   },
+   {
+    "t": "CE",
+    "s": "O Plano Nacional de Educação aprovado pela Lei nº 15.388/2026 prevê, quanto à escolha de diretores das escolas públicas, que ela ocorra:",
+    "o": [
+     "por indicação exclusiva do Prefeito.",
+     "por eleição direta, sem qualquer critério técnico.",
+     "por sorteio entre os professores efetivos.",
+     "por antiguidade na carreira.",
+     "com base em critérios técnicos de mérito e desempenho, seguidos de consulta à comunidade escolar."
+    ],
+    "a": 4,
+    "e": "É a combinação de mérito e desempenho com participação da comunidade."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo a Resolução CNE/CEB nº 7/2025, que trata da educação em tempo integral:",
+    "o": [
+     "as atividades do contraturno devem ser separadas das disciplinas do turno regular.",
+     "a jornada mínima é de 5 horas diárias.",
+     "a resolução vale apenas para as escolas privadas.",
+     "o tempo integral é exclusivo do ensino médio.",
+     "o currículo deve ser integrado, sem divisão entre turno e contraturno, com jornada mínima de 7 horas diárias ou 35 horas semanais."
+    ],
+    "a": 4,
+    "e": "A resolução admite escolas integralmente em tempo integral ou mistas, sempre com currículo integrado."
+   },
+   {
+    "t": "CE",
+    "s": "O Parecer CNE/CP nº 3/2004, que fundamenta as Diretrizes para a Educação das Relações Étnico-Raciais, apresenta como princípios:",
+    "o": [
+     "neutralidade, imparcialidade e silêncio sobre as diferenças.",
+     "consciência política e histórica da diversidade; fortalecimento de identidades e de direitos; ações educativas de combate ao racismo e a discriminações.",
+     "assimilação cultural, democracia racial e mérito.",
+     "laicidade, sustentabilidade e transversalidade, apenas.",
+     "integração, adaptação e normalização."
+    ],
+    "a": 1,
+    "e": "São os três princípios do parecer. Laicidade e sustentabilidade aparecem entre os princípios da EDH."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo o art. 79-B da LDB, o calendário escolar incluirá:",
+    "o": [
+     "o dia 13 de maio como Dia da Abolição, com feriado escolar.",
+     "o dia 20 de novembro como Dia Nacional da Consciência Negra.",
+     "o dia 19 de abril como único dia dedicado à diversidade.",
+     "a Semana da Pátria como conteúdo obrigatório de História.",
+     "o dia 21 de março como feriado nacional."
+    ],
+    "a": 1,
+    "e": "O dia 20 de novembro também se tornou feriado nacional pela Lei nº 14.759/2023."
+   },
+   {
+    "t": "CE",
+    "s": "Para bell hooks, em Ensinando a transgredir, a pedagogia engajada:",
+    "o": [
+     "defende a neutralidade do professor diante das questões sociais.",
+     "propõe a transmissão de conteúdos sem diálogo.",
+     "considera irrelevante a experiência dos estudantes.",
+     "valoriza a voz dos estudantes, compreende a sala de aula como comunidade e exige também o bem-estar do professor, inspirada em Paulo Freire.",
+     "rejeita as ideias de Paulo Freire."
+    ],
+    "a": 3,
+    "e": "A autora entende a educação como prática da liberdade, em diálogo com Freire."
+   },
+   {
+    "t": "CE",
+    "s": "São princípios da Educação em Direitos Humanos, segundo a Resolução CNE/CP nº 1/2012, entre outros:",
+    "o": [
+     "ensino religioso confessional e disciplina militar.",
+     "neutralidade política e meritocracia.",
+     "uniformidade cultural e assimilação.",
+     "dignidade humana, igualdade de direitos, laicidade do Estado e democracia na educação.",
+     "obediência hierárquica e punição exemplar."
+    ],
+    "a": 3,
+    "e": "Os sete princípios: dignidade humana; igualdade de direitos; diferenças e diversidades; laicidade; democracia na educação; transversalidade, vivência e globalidade; sustentabilidade socioambiental."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo o guia Crianças, adolescentes e telas (Secom, 2024), para adolescentes de 12 a 17 anos recomenda-se:",
+    "o": [
+     "o uso livre e sem acompanhamento, por já terem autonomia.",
+     "o uso de dispositivos, aplicativos e redes sociais com acompanhamento de familiares ou educadores, respeitando a Classificação Indicativa.",
+     "a proibição total de redes sociais até os 18 anos.",
+     "o uso das telas como recompensa por boas notas.",
+     "smartphone próprio apenas a partir dos 16 anos."
+    ],
+    "a": 1,
+    "e": "O guia também desaconselha usar a tela como moeda de troca e alerta para o sharenting."
+   },
+   {
+    "t": "CE",
+    "s": "Em Pedagogia da Autonomia, Paulo Freire afirma que é a consciência de ser inacabado que torna o ser humano educável e capaz de ir além dos seus condicionamentos. Essa ideia corresponde ao saber segundo o qual ensinar exige:",
+    "o": [
+     "rigorosidade metódica.",
+     "corporeificação das palavras pelo exemplo.",
+     "estética e ética.",
+     "consciência do inacabamento.",
+     "saber escutar."
+    ],
+    "a": 3,
+    "e": "Saber-se inacabado torna o ser humano educável e capaz de transformar sua realidade. Os saberes do inacabamento e do reconhecimento de ser condicionado abrem o capítulo 2."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo Libâneo, Oliveira e Toschi, a concepção interpretativa de organização e gestão escolar:",
+    "o": [
+     "baseia-se na hierarquia de cargos e na eficiência.",
+     "recusa qualquer forma de autoridade e decide tudo em assembleia.",
+     "considera a escola uma realidade social construída subjetivamente pelos significados e pelas interações das pessoas.",
+     "combina participação com direção e avaliação compartilhada.",
+     "trata a escola como empresa voltada ao lucro."
+    ],
+    "a": 2,
+    "e": "A técnico-científica privilegia hierarquia; a autogestionária recusa autoridade; a democrático-participativa combina participação e direção."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo a Lei nº 15.100/2025, a proibição do uso de aparelhos eletrônicos portáteis pessoais pelos estudantes não se aplica:",
+    "o": [
+     "em situações de perigo, de necessidade ou de força maior.",
+     "aos estudantes do ensino médio, em qualquer situação.",
+     "durante o recreio.",
+     "às escolas privadas.",
+     "às atividades de educação física."
+    ],
+    "a": 0,
+    "e": "Art. 2º, §2º. Também são exceções o uso pedagógico orientado e o uso para acessibilidade, inclusão, saúde e direitos fundamentais."
+   },
+   {
+    "t": "CE",
+    "s": "Na pedagogia histórico-crítica de Dermeval Saviani, o ponto de partida e o ponto de chegada do trabalho educativo são:",
+    "o": [
+     "os conteúdos do livro didático.",
+     "a prática social, comum a professor e alunos, compreendida no início de forma sincrética pelo aluno e, ao final, de forma sintética.",
+     "os interesses espontâneos e imediatos das crianças.",
+     "as avaliações externas.",
+     "os objetivos operacionais definidos pelo especialista."
+    ],
+    "a": 1,
+    "e": "A sequência vai da prática social inicial à prática social final, passando por problematização, instrumentalização e catarse."
+   },
+   {
+    "t": "CE",
+    "s": "A Lei nº 13.722/2018 (Lei Lucas) estabelece que, em caso de descumprimento de suas disposições por estabelecimento de ensino público, será aplicada, entre outras medidas:",
+    "o": [
+     "a cassação do alvará de funcionamento.",
+     "o fechamento imediato da escola.",
+     "a responsabilização patrimonial do agente público, além de notificação de descumprimento.",
+     "a demissão de todos os professores não capacitados.",
+     "nenhuma penalidade, pois a lei é recomendação."
+    ],
+    "a": 2,
+    "e": "As penalidades são notificação, multa (dobrada na reincidência) e, em nova reincidência, cassação do alvará para as privadas ou responsabilização do agente público para as públicas."
+   },
+   {
+    "t": "CE",
+    "s": "Um aluno desmaia na fila do refeitório. Segundo o guia de primeiros socorros do MMFDH, é conduta adequada:",
+    "o": [
+     "sacudi-lo com força para que acorde.",
+     "jogar água no rosto do aluno.",
+     "dar tapas no rosto até que ele desperte.",
+     "oferecer água e comida imediatamente.",
+     "afrouxar as roupas, deixá-lo deitado de lado e acionar o socorro se ele não recuperar a consciência em poucos minutos."
+    ],
+    "a": 4,
+    "e": "O guia contraindica sacudir, dar tapas e jogar água."
+   },
+   {
+    "t": "CE",
+    "s": "Para José Manuel Moran, em A educação que desejamos, a incorporação das tecnologias pelas escolas ocorre em etapas. Na etapa mais avançada:",
+    "o": [
+     "há mudança profunda, com currículos mais flexíveis e integração entre atividades presenciais e virtuais.",
+     "a tecnologia serve apenas para fazer melhor o que já se fazia.",
+     "os computadores substituem os professores.",
+     "as tecnologias são proibidas para preservar a atenção.",
+     "a escola se limita a instalar laboratórios de informática."
+    ],
+    "a": 0,
+    "e": "Primeiro, apoio periférico; depois, ambientes virtuais; por fim, mudança profunda do modelo e do currículo."
+   }
+  ],
+  "texto": "<div class=\"texto\"><h4>Brincar é coisa séria</h4><p>Há quem veja no brincar um intervalo entre as coisas importantes, uma recompensa para depois da lição. Quem observa a infância com atenção aponta o contrário: é brincando que a criança experimenta papéis, testa hipóteses, negocia regras e aprende a lidar com a frustração de perder.</p><p>Na brincadeira de casinha, por exemplo, a menina que prepara a comida conta, organiza, nomeia e planeja. No pega-pega, as crianças discutem o que vale e o que não vale, e descobrem que uma regra só funciona se todos a aceitarem. Nada disso aparece num caderno, mas tudo isso é aprendizagem.</p><p>Não por acaso, a Base Nacional Comum Curricular coloca as interações e a brincadeira como eixos estruturantes da educação infantil. O desafio do professor não é inventar brincadeiras “pedagógicas”, mas observar as que as crianças já criam e enriquecê-las com tempo, espaço e materiais.</p><p>Quando a escola encurta o parque para adiantar o conteúdo, troca o certo pelo duvidoso. A criança que brinca bem hoje é, muitas vezes, o aluno que amanhã saberá perguntar, esperar a vez e insistir diante do problema difícil.</p><p class=\"src\">Texto escrito para este curso. Use-o nas questões 1 a 5.</p></div>"
+ }
+}

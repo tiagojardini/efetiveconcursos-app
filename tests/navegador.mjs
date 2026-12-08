@@ -76,15 +76,21 @@ await foto("05-hoje-dia2");
 await ev(`document.querySelector('.tab[data-aba=cronograma]').click()`); await espera(500);
 const crono = await ev(`document.querySelector('#app').innerText`);
 ok(/Dia 30 · seg, 11\/01/.test(crono), "Dia 30 cai em seg, 11/01");
-ok((crono.match(/Abrir a aula/g) || []).length === 13, "13 aulas prontas no cronograma");
+ok((crono.match(/Abrir a aula/g) || []).length === 30, "30 aulas prontas no cronograma");
 ok(await ev(`document.querySelector('.linha.hoje')?.innerText.includes('Sua próxima aula') && getComputedStyle(document.querySelector('.linha.hoje')).backgroundColor !== 'rgb(255, 255, 255)'`), "A3: próxima aula destacada em verde no cronograma");
 await foto("06-cronograma");
 // 4b. Aba "Aula" a partir do Cronograma (bug de 30/11: ficava em "Abrindo a aula…")
 await ev(`document.querySelector('.tab[data-aba=aula]').click()`); await espera(1500);
 ok((await ev(`location.hash`)) === "#aula-2" && (await ev(`!!document.querySelector('.day-art h2')`)), "aba Aula abre a próxima aula (Dia 2) e o conteúdo carrega");
-// 5. Aula ainda não pronta
-await ir(BASE + "/curso/#aula-14"); await espera(300);
-ok(/sendo preparada/.test(await ev(`document.querySelector('#app').innerText`)), "Dia 14 mostra 'sendo preparada'");
+// 5. Simulado de 3 h (Dias 25, 27 e 29): tempo, meta e texto vêm da caixa (data-min, data-meta, data-textat).
+// Bug de 08/12: o app lia "3:00:00" como 3 minutos.
+await ir(BASE + "/curso/#aula-25"); await espera(1500);
+ok(await ev(`document.querySelectorAll('[data-simq] .q').length`) === 50, "Dia 25: simulado com 50 questões");
+ok(await ev(`document.querySelector('[data-simq]').firstElementChild.classList.contains('texto')`), "Dia 25: texto-base antes da questão 1");
+await ev(`document.querySelector('[data-sim] [data-start]').click()`); await espera(1200);
+ok(/^2:59:\d\d$|^3:00:00$/.test(await ev(`document.querySelector('[data-timer]').textContent`)), "Dia 25: cronômetro de 3 h rodando");
+await ev(`(()=>{const b=document.querySelector('[data-sim] [data-submit]');b.click();b.click()})()`); await espera(200);
+ok(/meta de 35/.test(await ev(`document.querySelector('[data-simresult]').innerText`)), "Dia 25: meta de 35 acertos");
 // 5b. Simulado do Dia 7: correção só na entrega
 await ir(BASE + "/curso/#aula-7"); await espera(1500);
 ok(await ev(`document.querySelectorAll('[data-simq] .q').length`) === 25, "Dia 7: simulado com 25 questões");

@@ -1,0 +1,207 @@
+{
+ "dia": 23,
+ "titulo": "Fundamentos e lógica",
+ "passos": [
+  "Estudar os três capítulos da Pedagogia da Autonomia e assistir ao vídeo",
+  "Estudar os cinco momentos de Saviani e assistir ao vídeo",
+  "Comparar Cortella e Luckesi",
+  "Comparar Piaget, Vygotsky e Wallon",
+  "Estudar conectivos, negações e diagramas e assistir ao vídeo",
+  "Revisar os flashcards",
+  "Fazer o quiz de 10 questões"
+ ],
+ "flash": [
+  [
+   "Os três capítulos da Pedagogia da Autonomia.",
+   "1. Não há docência sem discência. 2. Ensinar não é transferir conhecimento. 3. Ensinar é uma especificidade humana."
+  ],
+  [
+   "Quantos saberes e como se distribuem?",
+   "27 saberes, nove por capítulo, sempre “ensinar exige…”."
+  ],
+  [
+   "Curiosidade em Freire.",
+   "Passar da curiosidade ingênua à curiosidade epistemológica, metodicamente rigorosa."
+  ],
+  [
+   "Inacabamento.",
+   "Saber-se inacabado torna o ser humano educável; somos condicionados, não determinados."
+  ],
+  [
+   "Função da escola para Saviani.",
+   "Socializar o saber sistematizado (ciência, arte, filosofia)."
+  ],
+  [
+   "Os cinco momentos da PHC.",
+   "Prática social inicial, problematização, instrumentalização, catarse, prática social final."
+  ],
+  [
+   "Momento culminante na PHC.",
+   "A catarse: incorporação efetiva dos instrumentos culturais."
+  ],
+  [
+   "Cortella: três posições.",
+   "Otimismo ingênuo, pessimismo ingênuo e otimismo crítico (defendido pelo autor)."
+  ],
+  [
+   "Luckesi: três sentidos da educação.",
+   "Redenção, reprodução e transformação da sociedade."
+  ],
+  [
+   "ZDP (Vygotsky).",
+   "Distância entre o que a criança faz sozinha (nível real) e o que faz com ajuda (nível potencial)."
+  ],
+  [
+   "Estágios de Wallon.",
+   "Impulsivo-emocional; sensório-motor e projetivo; personalismo; categorial; puberdade e adolescência."
+  ],
+  [
+   "Quando a condicional é falsa?",
+   "Só quando o antecedente é verdadeiro e o consequente é falso (V → F)."
+  ]
+ ],
+ "quiz": [
+  {
+   "s": "Em Pedagogia da Autonomia, Paulo Freire organiza os saberes necessários à prática educativa em três capítulos. O saber “ensinar exige querer bem aos educandos” pertence ao capítulo:",
+   "o": [
+    "Não há docência sem discência.",
+    "Ensinar não é transferir conhecimento.",
+    "Ensinar é uma especificidade humana.",
+    "A pedagogia do oprimido.",
+    "Educação como prática da liberdade."
+   ],
+   "a": 2,
+   "e": "É o último saber do capítulo 3. As duas últimas alternativas são títulos de outros livros de Freire."
+  },
+  {
+   "s": "Para Freire, em Pedagogia da Autonomia, a passagem da curiosidade ingênua, própria do senso comum, para uma curiosidade metodicamente rigorosa corresponde ao desenvolvimento da:",
+   "o": [
+    "curiosidade epistemológica.",
+    "curiosidade espontânea.",
+    "educação bancária.",
+    "neutralidade pedagógica.",
+    "memorização sistemática."
+   ],
+   "a": 0,
+   "e": "A curiosidade se torna epistemológica quando ganha rigor metódico, sem perder o caráter de busca."
+  },
+  {
+   "s": "Na pedagogia histórico-crítica de Dermeval Saviani, o momento em que o aluno incorpora efetivamente os instrumentos culturais e passa a expressar uma nova compreensão da prática social é denominado:",
+   "o": [
+    "problematização.",
+    "catarse.",
+    "instrumentalização.",
+    "prática social inicial.",
+    "assimilação."
+   ],
+   "a": 1,
+   "e": "A catarse é o ponto culminante. A ordem é: prática social inicial, problematização, instrumentalização, catarse e prática social final."
+  },
+  {
+   "s": "Segundo Saviani, a função específica da escola é:",
+   "o": [
+    "a valorização exclusiva do saber espontâneo do aluno.",
+    "a preparação técnica para o mercado de trabalho.",
+    "o desenvolvimento livre dos interesses imediatos das crianças.",
+    "a adaptação do indivíduo à sociedade existente.",
+    "a socialização do saber sistematizado."
+   ],
+   "a": 4,
+   "e": "Para a pedagogia histórico-crítica, a escola transmite o conhecimento elaborado (ciência, arte, filosofia), e não o saber espontâneo."
+  },
+  {
+   "s": "Cortella, em A escola e o conhecimento, e Luckesi, em Filosofia da Educação, defendem a compreensão da escola como instituição contraditória, que conserva, mas também abre espaço para a mudança social. Essa posição corresponde, respectivamente, a:",
+   "o": [
+    "otimismo ingênuo e educação como redenção da sociedade.",
+    "pessimismo ingênuo e educação como reprodução da sociedade.",
+    "pessimismo crítico e educação como adaptação.",
+    "neutralidade pedagógica e educação tecnicista.",
+    "otimismo crítico e educação como meio de transformação da sociedade."
+   ],
+   "a": 4,
+   "e": "Otimismo ingênuo corresponde à redenção; pessimismo ingênuo, à reprodução; otimismo crítico, à transformação."
+  },
+  {
+   "s": "Sobre as teorias de Piaget, Vygotsky e Wallon, assinale a alternativa correta:",
+   "o": [
+    "Para Piaget, a zona de desenvolvimento proximal define o que a criança faz com ajuda.",
+    "Para Vygotsky, a aprendizagem depende inteiramente da maturação biológica.",
+    "Para Wallon, a emoção deve ser afastada do processo educativo.",
+    "Para Wallon, o desenvolvimento integra afetividade, movimento e cognição e não é linear, sendo marcado por conflitos e crises.",
+    "Para Piaget, o desenvolvimento ocorre sem estágios."
+   ],
+   "a": 3,
+   "e": "A ZDP é conceito de Vygotsky; para ele, a aprendizagem impulsiona o desenvolvimento. Piaget propõe estágios; Wallon destaca a emoção."
+  },
+  {
+   "s": "A negação da proposição “Se o professor planeja, então a aula flui” é:",
+   "o": [
+    "O professor planeja e a aula não flui.",
+    "Se o professor não planeja, então a aula não flui.",
+    "O professor não planeja e a aula flui.",
+    "Se a aula não flui, então o professor não planeja.",
+    "O professor não planeja ou a aula não flui."
+   ],
+   "a": 0,
+   "e": "Nega-se a condicional mantendo o antecedente e negando o consequente (p e não q). A frase “Se a aula não flui, então o professor não planeja” é equivalente à original, não sua negação."
+  },
+  {
+   "s": "A proposição “Se a escola tem biblioteca, então os alunos leem mais” é logicamente equivalente a:",
+   "o": [
+    "Se os alunos leem mais, então a escola tem biblioteca.",
+    "Se a escola não tem biblioteca, então os alunos não leem mais.",
+    "A escola tem biblioteca e os alunos não leem mais.",
+    "Se os alunos não leem mais, então a escola não tem biblioteca.",
+    "A escola tem biblioteca e os alunos leem mais."
+   ],
+   "a": 3,
+   "e": "É a contrapositiva: se p, então q equivale a se não q, então não p. Inverter sem negar, ou negar sem inverter, não preserva a equivalência."
+  },
+  {
+   "s": "A negação de “Todos os alunos entregaram a tarefa” é:",
+   "o": [
+    "Nenhum aluno entregou a tarefa.",
+    "Algum aluno não entregou a tarefa.",
+    "Todos os alunos não entregaram a tarefa.",
+    "Algum aluno entregou a tarefa.",
+    "Apenas um aluno entregou a tarefa."
+   ],
+   "a": 1,
+   "e": "Basta um aluno que não entregou para a frase ser falsa: a negação de “todo A é B” é “algum A não é B”."
+  },
+  {
+   "s": "Considere as premissas: “Todo professor é leitor” e “Nenhum leitor é desatento”. Conclui-se corretamente que:",
+   "o": [
+    "todo leitor é professor.",
+    "algum desatento é professor.",
+    "nenhum professor é desatento.",
+    "todo desatento é leitor.",
+    "nenhum leitor é professor."
+   ],
+   "a": 2,
+   "e": "O conjunto dos professores está dentro do dos leitores, que não tem intersecção com o dos desatentos. Logo, nenhum professor é desatento."
+  }
+ ],
+ "checks": {
+  "c46": {
+   "s": "Pare e responda: “ensinar exige consciência do inacabamento” está no capítulo da Pedagogia da Autonomia intitulado",
+   "o": [
+    "Não há docência sem discência",
+    "Ensinar não é transferir conhecimento",
+    "Ensinar é uma especificidade humana"
+   ],
+   "a": 1,
+   "e": "É o primeiro saber do capítulo 2. O capítulo 1 começa com a rigorosidade metódica; o capítulo 3, com segurança, competência profissional e generosidade."
+  },
+  "c47": {
+   "s": "Pare e responda: a negação de “Se a reunião acabar cedo, então vou à biblioteca” é",
+   "o": [
+    "Se a reunião não acabar cedo, então não vou à biblioteca",
+    "A reunião acaba cedo e não vou à biblioteca",
+    "A reunião não acaba cedo ou vou à biblioteca"
+   ],
+   "a": 1,
+   "e": "Nega-se a condicional mantendo o antecedente e negando o consequente: p e não q."
+  }
+ }
+}

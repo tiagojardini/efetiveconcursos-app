@@ -1,0 +1,206 @@
+{
+ "dia": 22,
+ "titulo": "Tecnologias e informática",
+ "passos": [
+  "Ler o marco legal e o guia de educação digital e midiática",
+  "Estudar o guia de telas e a Lei 15.100/2025; assistir ao vídeo",
+  "Ler Moran e a mediação pedagógica",
+  "Estudar PowerPoint, e-mail e internet e assistir ao vídeo",
+  "Revisar os flashcards",
+  "Fazer o quiz de 10 questões"
+ ],
+ "flash": [
+  [
+   "Lei da Política Nacional de Educação Digital.",
+   "Lei 14.533/2023 (PNED)."
+  ],
+  [
+   "Três eixos da BNCC Computação.",
+   "Pensamento computacional, mundo digital e cultura digital."
+  ],
+  [
+   "Guia do MEC de 2025.",
+   "Educação digital e midiática: como elaborar e implementar o currículo nas escolas; área interdisciplinar voltada à cidadania digital."
+  ],
+  [
+   "Guia de telas: menores de 2 anos.",
+   "Não usar telas, salvo videochamada com familiares, com um adulto junto."
+  ],
+  [
+   "Guia de telas: smartphone próprio.",
+   "Não antes dos 12 anos; quanto mais tarde, melhor."
+  ],
+  [
+   "Guia de telas: de 12 a 17 anos.",
+   "Uso acompanhado por familiares ou educadores; redes sociais conforme a Classificação Indicativa."
+  ],
+  [
+   "Lei 15.100/2025: onde vale a proibição?",
+   "Na aula, no recreio e nos intervalos, em todas as etapas da educação básica, públicas e privadas."
+  ],
+  [
+   "Lei 15.100/2025: exceções.",
+   "Fins pedagógicos orientados pelo professor; perigo, necessidade ou força maior; acessibilidade, inclusão, saúde e direitos fundamentais."
+  ],
+  [
+   "Moran: bases da educação inovadora.",
+   "Conhecimento integrador e inovador; autoestima e autoconhecimento; alunos empreendedores; alunos cidadãos; aprendizagem flexível."
+  ],
+  [
+   "Mediação pedagógica (Masetto).",
+   "O professor como facilitador e incentivador, ponte entre o aluno e o conhecimento."
+  ],
+  [
+   "F5 × Shift + F5.",
+   "F5 começa do primeiro slide; Shift + F5, do slide atual."
+  ],
+  [
+   "Cc × Cco.",
+   "Cc: todos veem o endereço. Cco: os demais destinatários não veem."
+  ]
+ ],
+ "quiz": [
+  {
+   "s": "De acordo com a Lei nº 15.100/2025, o uso de aparelhos eletrônicos portáteis pessoais pelos estudantes da educação básica é proibido:",
+   "o": [
+    "apenas durante as aulas, liberado no recreio.",
+    "somente no ensino fundamental, liberado no ensino médio.",
+    "durante a aula, o recreio e os intervalos entre as aulas.",
+    "apenas nas escolas públicas.",
+    "somente nas avaliações bimestrais."
+   ],
+   "a": 2,
+   "e": "Art. 2º: aula, recreio e intervalos, em todas as etapas, públicas e privadas."
+  },
+  {
+   "s": "Um estudante com deficiência visual usa o celular com leitor de tela para acompanhar os textos. À luz da Lei nº 15.100/2025, esse uso:",
+   "o": [
+    "é proibido, pois a lei não admite exceções.",
+    "só é permitido com autorização judicial.",
+    "é permitido apenas no recreio.",
+    "depende de aprovação do Conselho Tutelar.",
+    "é permitido, pois a lei garante o uso para fins de acessibilidade e inclusão."
+   ],
+   "a": 4,
+   "e": "Art. 3º: o uso é sempre permitido para garantir acessibilidade, inclusão, condições de saúde e direitos fundamentais."
+  },
+  {
+   "s": "Segundo o guia Crianças, adolescentes e telas (Secom, 2024), para crianças com menos de 2 anos recomenda-se:",
+   "o": [
+    "até uma hora diária de vídeos educativos.",
+    "uso livre, desde que o conteúdo seja infantil.",
+    "smartphone próprio com controle parental.",
+    "não usar telas, exceto em videochamadas com familiares, acompanhadas por um adulto.",
+    "uso apenas de jogos eletrônicos educativos."
+   ],
+   "a": 3,
+   "e": "Abaixo de 2 anos, nenhuma tela, salvo videochamada com acompanhamento. Smartphone próprio, só depois dos 12 anos."
+  },
+  {
+   "s": "A Base Nacional Comum Curricular de Computação, complemento à BNCC, organiza-se em três eixos:",
+   "o": [
+    "programação, robótica e redes sociais.",
+    "letramento, numeramento e cidadania.",
+    "pensamento computacional, mundo digital e cultura digital.",
+    "hardware, software e internet.",
+    "inclusão, acessibilidade e segurança."
+   ],
+   "a": 2,
+   "e": "São os três eixos da BNCC Computação (Parecer CNE/CEB 2/2022), retomados pelo guia do MEC de educação digital e midiática."
+  },
+  {
+   "s": "Para José Manuel Moran, em A educação que desejamos, as tecnologias na escola:",
+   "o": [
+    "não mudam a educação sozinhas; a mudança depende do projeto pedagógico e de educadores humanos, competentes e éticos.",
+    "substituem o professor como fonte principal de informação.",
+    "devem ser proibidas, pois prejudicam a atenção.",
+    "resolvem os problemas da escola desde que haja equipamentos suficientes.",
+    "só fazem sentido no ensino superior."
+   ],
+   "a": 0,
+   "e": "Moran vê a tecnologia em etapas: apoio periférico, ambientes virtuais e, por fim, mudança profunda do currículo. Sem mudança de concepção, ela só reproduz a aula tradicional."
+  },
+  {
+   "s": "Em Novas tecnologias e mediação pedagógica, a mediação pedagógica é entendida como:",
+   "o": [
+    "a transmissão de conteúdos por meio de plataformas digitais.",
+    "a atitude do professor que se coloca como facilitador e incentivador da aprendizagem, ponte entre o aluno e o conhecimento.",
+    "a substituição das aulas presenciais por aulas gravadas.",
+    "o controle do uso do celular pelo professor.",
+    "a resolução de conflitos entre alunos e famílias."
+   ],
+   "a": 1,
+   "e": "Para Masetto, o professor medeia: orienta, problematiza e ajuda o aluno a transformar informação em conhecimento."
+  },
+  {
+   "s": "No Microsoft PowerPoint, a tecla de atalho que inicia a apresentação a partir do slide atual é:",
+   "o": [
+    "Shift + F5",
+    "F5",
+    "Ctrl + M",
+    "Ctrl + P",
+    "Esc"
+   ],
+   "a": 0,
+   "e": "F5 inicia do primeiro slide; Ctrl + M insere novo slide; Ctrl + P imprime; Esc encerra a apresentação."
+  },
+  {
+   "s": "No PowerPoint, para alterar de uma só vez a fonte dos títulos e incluir o logotipo da escola em todos os slides, o recurso mais adequado é:",
+   "o": [
+    "a guia Transições.",
+    "a guia Animações.",
+    "o botão de ação.",
+    "o Modo de Exibição de Leitura.",
+    "o Slide Mestre."
+   ],
+   "a": 4,
+   "e": "O Slide Mestre define a formatação padrão de todos os slides da apresentação."
+  },
+  {
+   "s": "Uma coordenadora enviará um e-mail a 40 famílias e não quer que uma família veja o endereço das outras. Ela deve colocar os endereços no campo:",
+   "o": [
+    "Para.",
+    "Cc (com cópia).",
+    "Assunto.",
+    "Cco (cópia oculta).",
+    "Anexo."
+   ],
+   "a": 3,
+   "e": "Os destinatários em Cco não aparecem para os demais. Em Para e em Cc, todos os endereços ficam visíveis."
+  },
+  {
+   "s": "Ao receber um e-mail com um arquivo anexo e querer repassá-lo, com o anexo, a uma colega que não estava entre os destinatários, o usuário deve usar a opção:",
+   "o": [
+    "Responder.",
+    "Encaminhar.",
+    "Responder a todos.",
+    "Excluir.",
+    "Marcar como não lido."
+   ],
+   "a": 1,
+   "e": "Encaminhar envia a mensagem com os anexos a novos destinatários. Responder e Responder a todos não reenviam os anexos originais."
+  }
+ ],
+ "checks": {
+  "c44": {
+   "s": "Pare e responda: pela Lei 15.100/2025, um aluno do 6º ano pode usar o celular no recreio",
+   "o": [
+    "sempre, pois a proibição vale só durante a aula",
+    "nunca, em nenhuma hipótese",
+    "para garantir acessibilidade ou em situação de perigo"
+   ],
+   "a": 2,
+   "e": "A proibição inclui o recreio e os intervalos. As exceções são uso pedagógico em sala, perigo, necessidade ou força maior, e acessibilidade, inclusão, saúde e direitos fundamentais."
+  },
+  "c45": {
+   "s": "Pare e responda: no PowerPoint, o efeito aplicado a uma imagem para que ela entre girando no slide é",
+   "o": [
+    "uma animação",
+    "uma transição",
+    "um botão de ação"
+   ],
+   "a": 0,
+   "e": "Animação atua em objetos dentro do slide. Transição é o efeito de passagem de um slide para outro."
+  }
+ }
+}

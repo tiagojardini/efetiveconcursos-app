@@ -1,0 +1,206 @@
+{
+ "dia": 17,
+ "titulo": "DCN, PCN e Excel",
+ "passos": [
+  "Ler a Res. 4/2010 (DCN Gerais)",
+  "Ler a Res. 7/2010 e os PCN",
+  "Assistir ao vídeo sobre as DCN",
+  "Estudar o Bloco B (Excel) e assistir ao vídeo",
+  "Revisar os flashcards",
+  "Fazer o quiz de 10 questões"
+ ],
+ "flash": [
+  [
+   "PCN × DCN.",
+   "PCN: referência flexível, não obrigatória. DCN: normas obrigatórias do CNE."
+  ],
+  [
+   "Educar e cuidar (Res. 4/2010).",
+   "Dimensões indissociáveis da educação básica."
+  ],
+  [
+   "Três dimensões da avaliação (Res. 4/2010).",
+   "Da aprendizagem; institucional interna e externa; de redes de educação básica."
+  ],
+  [
+   "Modalidades (Res. 4/2010, art. 27).",
+   "EJA, Educação Especial, Educação Profissional e Tecnológica, do Campo, Escolar Indígena e a Distância."
+  ],
+  [
+   "Data de corte (Res. 7/2010).",
+   "6 anos completos ou a completar até 31 de março do ano da matrícula."
+  ],
+  [
+   "Três anos iniciais (Res. 7/2010, art. 30).",
+   "Alfabetização e letramento, em bloco ou ciclo sequencial não passível de interrupção."
+  ],
+  [
+   "Tempo integral (Res. 7/2010).",
+   "No mínimo 7 horas diárias e 1.400 horas anuais."
+  ],
+  [
+   "Níveis de concretização dos PCN.",
+   "1º PCN; 2º propostas de estados e municípios; 3º proposta da escola; 4º programação do professor."
+  ],
+  [
+   "Temas transversais dos PCN (anos iniciais).",
+   "Ética, Saúde, Meio Ambiente, Orientação Sexual e Pluralidade Cultural."
+  ],
+  [
+   "Referência absoluta no Excel.",
+   "$A$1: não muda ao copiar. F4 alterna os tipos."
+  ],
+  [
+   "CONT.NÚM × CONT.VALORES.",
+   "CONT.NÚM conta números; CONT.VALORES conta todas as células não vazias."
+  ],
+  [
+   "Estrutura da função SE.",
+   "=SE(teste;valor se verdadeiro;valor se falso)."
+  ]
+ ],
+ "quiz": [
+  {
+   "s": "Sobre os Parâmetros Curriculares Nacionais (PCN) e as Diretrizes Curriculares Nacionais (DCN), é correto afirmar que:",
+   "o": [
+    "os PCN são normas obrigatórias aprovadas pelo Congresso Nacional.",
+    "as DCN são referências facultativas, sem força normativa.",
+    "os PCN constituem referencial de qualidade aberto e flexível, enquanto as DCN são normas fixadas pelo Conselho Nacional de Educação.",
+    "PCN e DCN substituíram a LDB na organização da educação básica.",
+    "as DCN tratam apenas do ensino médio."
+   ],
+   "a": 2,
+   "e": "PCN são parâmetros, de caráter orientador. DCN são resoluções do CNE, obrigatórias para os sistemas de ensino."
+  },
+  {
+   "s": "De acordo com a Resolução CNE/CEB nº 4/2010, a avaliação no ambiente educacional compreende três dimensões:",
+   "o": [
+    "avaliação da aprendizagem; avaliação institucional interna e externa; avaliação de redes de educação básica.",
+    "diagnóstica, formativa e somativa.",
+    "prova, trabalho e participação.",
+    "autoavaliação, heteroavaliação e coavaliação.",
+    "avaliação do professor, do diretor e da família."
+   ],
+   "a": 0,
+   "e": "É o art. 46. Diagnóstica, formativa e somativa são funções da avaliação, não as dimensões da resolução."
+  },
+  {
+   "s": "São modalidades da educação básica, segundo a Resolução CNE/CEB nº 4/2010, todas as alternativas abaixo, exceto:",
+   "o": [
+    "Educação de Jovens e Adultos.",
+    "Educação Especial.",
+    "Educação Profissional e Tecnológica.",
+    "Educação Básica do Campo.",
+    "Ensino Médio."
+   ],
+   "a": 4,
+   "e": "O ensino médio é etapa, como a educação infantil e o ensino fundamental. As demais alternativas são modalidades (art. 27)."
+  },
+  {
+   "s": "Uma criança completará 6 anos em 15 de junho. Segundo a Resolução CNE/CEB nº 7/2010, no início do ano letivo ela deverá ser matriculada:",
+   "o": [
+    "no 1º ano do ensino fundamental, pois completará 6 anos no mesmo ano.",
+    "na educação infantil (pré-escola), pois só completará 6 anos depois de 31 de março.",
+    "no 2º ano do ensino fundamental, caso já saiba ler.",
+    "em classe especial de transição.",
+    "no ensino fundamental, a critério exclusivo da família."
+   ],
+   "a": 1,
+   "e": "A matrícula no 1º ano é obrigatória para quem tem 6 anos completos ou a completar até 31 de março. Quem completa depois permanece na educação infantil (art. 8º, §§1º e 2º)."
+  },
+  {
+   "s": "De acordo com o art. 30 da Resolução CNE/CEB nº 7/2010, os três anos iniciais do ensino fundamental:",
+   "o": [
+    "devem promover a reprovação dos alunos não alfabetizados ao final de cada ano.",
+    "destinam-se exclusivamente à alfabetização, sem outras áreas de conhecimento.",
+    "podem ser organizados livremente, com retenção obrigatória no 1º ano.",
+    "são facultativos para crianças que frequentaram a pré-escola.",
+    "devem assegurar a alfabetização e o letramento e, mesmo no regime seriado, constituem um bloco ou ciclo sequencial não passível de interrupção."
+   ],
+   "a": 4,
+   "e": "O art. 30 garante alfabetização e letramento, diversas formas de expressão e continuidade da aprendizagem, evitando a repetência nas passagens do 1º para o 2º e do 2º para o 3º ano."
+  },
+  {
+   "s": "Os PCN preveem quatro níveis de concretização curricular. O terceiro nível corresponde:",
+   "o": [
+    "aos próprios Parâmetros Curriculares Nacionais.",
+    "às propostas curriculares de estados e municípios.",
+    "à elaboração da proposta curricular de cada instituição escolar.",
+    "à programação do professor para sua turma.",
+    "à avaliação externa feita pelo Inep."
+   ],
+   "a": 2,
+   "e": "1º nível: PCN. 2º: propostas de estados e municípios. 3º: proposta da escola. 4º: programação do professor em sala."
+  },
+  {
+   "s": "No Microsoft Excel, a célula C1 contém a fórmula =A1*$B$1. Se essa fórmula for copiada para a célula C2, ela passará a ser:",
+   "o": [
+    "=A1*$B$1",
+    "=A2*$B$2",
+    "=A2*$B$1",
+    "=B1*$B$1",
+    "=A2*B2"
+   ],
+   "a": 2,
+   "e": "A referência relativa A1 desce uma linha (A2). A referência absoluta $B$1 não muda."
+  },
+  {
+   "s": "Em uma planilha do Excel, as células A1, A2, A3 e A4 contêm, respectivamente, os valores 2, 4, 6 e 8. Os resultados das fórmulas =SOMA(A1:A4) e =SOMA(A1;A4) são, respectivamente:",
+   "o": [
+    "20 e 20",
+    "10 e 20",
+    "20 e 8",
+    "20 e 10",
+    "8 e 10"
+   ],
+   "a": 3,
+   "e": "Dois-pontos indica intervalo (A1 até A4): 2 + 4 + 6 + 8 = 20. Ponto e vírgula separa células: só A1 e A4, 2 + 8 = 10."
+  },
+  {
+   "s": "Uma professora usa a fórmula =SE(B2>=6;\"Aprovado\";\"Recuperação\") em sua planilha de notas. Se a célula B2 contiver o valor 5,5, o resultado exibido será:",
+   "o": [
+    "Recuperação",
+    "Aprovado",
+    "5,5",
+    "VERDADEIRO",
+    "#VALOR!"
+   ],
+   "a": 0,
+   "e": "5,5 não é maior ou igual a 6: o teste é falso, e a função retorna o terceiro argumento, “Recuperação”."
+  },
+  {
+   "s": "No intervalo A1:A5 de uma planilha do Excel, há os seguintes conteúdos: 7, 9, “faltou”, 6 e uma célula vazia. Os resultados de =CONT.NÚM(A1:A5) e =CONT.VALORES(A1:A5) são, respectivamente:",
+   "o": [
+    "3 e 5",
+    "4 e 4",
+    "5 e 5",
+    "3 e 4",
+    "4 e 5"
+   ],
+   "a": 3,
+   "e": "CONT.NÚM conta só números (7, 9 e 6 = 3). CONT.VALORES conta todas as células não vazias, inclusive texto (4)."
+  }
+ ],
+ "checks": {
+  "c36": {
+   "s": "Pare e responda: para a Res. CNE/CEB 4/2010, educar e cuidar na educação básica são dimensões",
+   "o": [
+    "indissociáveis",
+    "exclusivas da educação infantil",
+    "sucessivas: primeiro cuidar, depois educar"
+   ],
+   "a": 0,
+   "e": "O art. 6º trata educar e cuidar em sua inseparabilidade, em todas as etapas, com o estudante no centro."
+  },
+  "c37": {
+   "s": "Pare e responda: no Excel, a fórmula =2+3*4 retorna",
+   "o": [
+    "20",
+    "14",
+    "24"
+   ],
+   "a": 1,
+   "e": "A multiplicação vem antes da soma: 3 × 4 = 12; 12 + 2 = 14. Com parênteses, =(2+3)*4 daria 20."
+  }
+ }
+}

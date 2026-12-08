@@ -1,0 +1,385 @@
+{
+ "dia": 14,
+ "titulo": "Mini-simulado 2",
+ "passos": [
+  "Refazer os erros da aba Meus erros (20 min)",
+  "Ler o Mapa da semana e as 12 pegadinhas (30 min)",
+  "Responder os flashcards mistos (10 min)",
+  "Fazer o Mini-simulado 2 com cronômetro (50 min)",
+  "Ler a correção comentada de todas as questões (30 min)"
+ ],
+ "flash": [
+  [
+   "AEE complementar × suplementar.",
+   "Complementar: deficiência e TEA. Suplementar: altas habilidades ou superdotação."
+  ],
+  [
+   "Formação do profissional de apoio (decreto de 2025).",
+   "Nível médio + 180 horas. Professor de AEE: docência + 360 horas."
+  ],
+  [
+   "Onde está “em alguns casos, substituir”?",
+   "Só na Res. CNE/CEB 2/2001."
+  ],
+  [
+   "Integração × inclusão (Mantoan).",
+   "Integração: aluno se adapta, inserção parcial. Inclusão: escola se transforma, todos na classe comum."
+  ],
+  [
+   "Tendência defendida por Libâneo.",
+   "Crítico-social dos conteúdos: conteúdos vivos ligados à realidade social, professor mediador."
+  ],
+  [
+   "Conteúdos atitudinais (Zabala).",
+   "Valores, atitudes e normas."
+  ],
+  [
+   "Competência para Zabala e Arnau.",
+   "Intervir com eficácia mobilizando, de forma inter-relacionada, componentes atitudinais, procedimentais e conceituais."
+  ],
+  [
+   "Zona de desenvolvimento proximal.",
+   "Distância entre o que a criança faz sozinha e o que faz com ajuda (Vygotsky)."
+  ],
+  [
+   "Ato de avaliar em Luckesi.",
+   "Acolher, diagnosticar e decidir."
+  ],
+  [
+   "Partes do PPP (Vasconcellos).",
+   "Marco referencial, diagnóstico e programação."
+  ]
+ ],
+ "quiz": [],
+ "checks": {},
+ "simulado": {
+  "questoes": [
+   {
+    "t": "CE",
+    "s": "O Decreto nº 12.686/2025, com a redação dada pelo Decreto nº 12.773/2025, prevê que o atendimento educacional especializado (AEE) ofertado aos estudantes com altas habilidades ou superdotação tem caráter:",
+    "o": [
+     "complementar, por suprir barreiras de acesso ao currículo.",
+     "suplementar, por ampliar e aprofundar as aprendizagens.",
+     "substitutivo, por dispensar a frequência à classe comum.",
+     "obrigatório, no mesmo turno das aulas regulares.",
+     "facultativo, ofertado apenas em escolas especializadas."
+    ],
+    "a": 1,
+    "e": "Complementar é o AEE para estudantes com deficiência e TEA; suplementar, para altas habilidades ou superdotação. O AEE não substitui a classe comum."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo o decreto federal de 2025 sobre a Política Nacional de Educação Especial Inclusiva, o profissional de apoio escolar deve ter formação mínima de:",
+    "o": [
+     "nível superior em Pedagogia e especialização de 360 horas.",
+     "nível médio e formação específica de 360 horas.",
+     "nível médio e formação específica de 180 horas.",
+     "licenciatura em Educação Especial.",
+     "ensino fundamental completo e curso de 80 horas."
+    ],
+    "a": 2,
+    "e": "Profissional de apoio: nível médio + 180 horas. A carga de 360 horas é a exigida do professor de AEE, que também precisa ser docente."
+   },
+   {
+    "t": "CE",
+    "s": "Uma escola particular informou à família de um aluno com deficiência que a matrícula seria aceita mediante o pagamento de uma taxa extra para custear o profissional de apoio. À luz da Lei Brasileira de Inclusão (Lei nº 13.146/2015), essa cobrança é:",
+    "o": [
+     "permitida, desde que prevista em contrato.",
+     "permitida apenas se o aluno precisar de apoio em tempo integral.",
+     "permitida, porque as escolas privadas não se submetem à LBI.",
+     "obrigatória, por se tratar de serviço especializado.",
+     "vedada, pois a lei proíbe a cobrança de valores adicionais de qualquer natureza em mensalidades, anuidades e matrículas."
+    ],
+    "a": 4,
+    "e": "Art. 28, §1º, da LBI. Recusar a matrícula por causa da deficiência também é crime (Lei 7.853/1989, art. 8º)."
+   },
+   {
+    "t": "CE",
+    "s": "Uma escola decidiu que um aluno com deficiência intelectual passaria a frequentar apenas a sala de recursos multifuncionais, no mesmo horário das aulas, deixando a classe comum. De acordo com a Resolução CNE/CEB nº 4/2009, essa decisão:",
+    "o": [
+     "contraria a norma, pois o AEE é realizado no turno inverso ao da escolarização e não é substitutivo às classes comuns.",
+     "está correta, pois o AEE pode substituir a escolarização quando a família concorda.",
+     "está correta, desde que o professor de AEE elabore um plano individual.",
+     "só seria irregular se o aluno tivesse laudo médico.",
+     "é obrigatória para alunos com deficiência intelectual."
+    ],
+    "a": 0,
+    "e": "A Res. 4/2009 prevê o AEE prioritariamente na sala de recursos multifuncionais, no turno inverso, sem substituir a classe comum, com dupla matrícula."
+   },
+   {
+    "t": "CE",
+    "s": "A expressão “apoiar, complementar, suplementar e, em alguns casos, substituir os serviços educacionais comuns”, ao definir a educação especial, aparece:",
+    "o": [
+     "no Decreto nº 12.686/2025.",
+     "na Lei Brasileira de Inclusão.",
+     "na Resolução CNE/CEB nº 4/2009.",
+     "na Resolução CNE/CEB nº 2/2001.",
+     "na Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva de 2008."
+    ],
+    "a": 3,
+    "e": "Só a Res. 2/2001 admite substituir os serviços comuns. A política de 2008, a Res. 4/2009, a LBI e o decreto de 2025 tratam o AEE como não substitutivo."
+   },
+   {
+    "t": "CE",
+    "s": "Para Maria Teresa Eglér Mantoan, a inclusão escolar diferencia-se da integração porque:",
+    "o": [
+     "exige que o aluno com deficiência prove estar preparado para frequentar a classe comum.",
+     "propõe a inserção parcial e condicionada, conforme o nível do aluno.",
+     "exige que a escola se transforme para receber todos os alunos, sem exceção, enquanto na integração é o aluno que deve se adaptar.",
+     "prioriza as classes especiais como etapa preparatória.",
+     "mantém o modelo em cascata, com serviços segregados."
+    ],
+    "a": 2,
+    "e": "A integração é parcial e condicional, em cascata; a inclusão é total e incondicional, e muda a escola."
+   },
+   {
+    "t": "CE",
+    "s": "Na estrutura didática da aula proposta por Libâneo, o momento em que os alunos realizam exercícios e revisões para fixar e aprimorar o que foi aprendido é o da:",
+    "o": [
+     "preparação e introdução da matéria.",
+     "consolidação e aprimoramento dos conhecimentos e habilidades.",
+     "tratamento didático da matéria nova.",
+     "controle e avaliação dos resultados.",
+     "aplicação a situações novas."
+    ],
+    "a": 1,
+    "e": "Os momentos são: preparação e introdução; tratamento da matéria nova; consolidação e aprimoramento; aplicação; controle e avaliação."
+   },
+   {
+    "t": "CE",
+    "s": "Na tipologia de conteúdos de Zabala, “respeitar as regras de convivência combinadas pela turma” é um conteúdo:",
+    "o": [
+     "factual.",
+     "conceitual.",
+     "procedimental.",
+     "atitudinal.",
+     "metacognitivo."
+    ],
+    "a": 3,
+    "e": "Os atitudinais englobam valores, atitudes e normas; respeitar regras combinadas é aprender uma norma."
+   },
+   {
+    "t": "CE",
+    "s": "Para Zabala e Arnau, em Métodos para ensinar competências, a competência caracteriza-se por:",
+    "o": [
+     "acumular o maior número possível de conteúdos conceituais.",
+     "executar procedimentos de forma mecânica e repetitiva.",
+     "demonstrar atitudes adequadas, independentemente do conhecimento.",
+     "obter bons resultados em avaliações externas.",
+     "intervir de forma eficaz em situações reais, mobilizando ao mesmo tempo e de forma inter-relacionada componentes atitudinais, procedimentais e conceituais."
+    ],
+    "a": 4,
+    "e": "A competência integra os três tipos de conteúdo e se manifesta na ação eficaz em situações reais."
+   },
+   {
+    "t": "CE",
+    "s": "Entre os conceitos apresentados por Filatro ao tratar do socioconstrutivismo, a zona de desenvolvimento proximal, de Vygotsky, refere-se:",
+    "o": [
+     "ao período em que a criança aprende sem nenhuma interferência do adulto.",
+     "à distância entre o que a criança realiza sozinha e o que consegue realizar com a ajuda de alguém mais experiente.",
+     "ao estágio final do desenvolvimento cognitivo.",
+     "à resposta reforçada positivamente pelo professor.",
+     "ao conhecimento prévio onde o novo conteúdo se ancora."
+    ],
+    "a": 1,
+    "e": "A ZDP é onde o ensino deve atuar. Reforço é conceito behaviorista; conhecimento prévio de ancoragem é o subsunçor de Ausubel."
+   },
+   {
+    "t": "CE",
+    "s": "Para Luckesi, a diferença entre verificar e avaliar a aprendizagem é que:",
+    "o": [
+     "a verificação encerra-se na obtenção do dado, enquanto a avaliação exige atribuir qualidade aos dados e tomar uma decisão sobre o que fazer.",
+     "verificar é próprio da educação infantil e avaliar, do ensino fundamental.",
+     "avaliar dispensa instrumentos de coleta de dados.",
+     "avaliar significa atribuir nota, e verificar significa observar.",
+     "não há diferença: os termos são sinônimos."
+    ],
+    "a": 0,
+    "e": "Avaliação é juízo de qualidade sobre dados relevantes, tendo em vista uma tomada de decisão."
+   },
+   {
+    "t": "CE",
+    "s": "Na estrutura do Projeto Político-Pedagógico proposta por Celso Vasconcellos, a parte que reúne as ações concretas, as linhas de ação, as atividades permanentes e as normas para suprir as necessidades identificadas é:",
+    "o": [
+     "a programação.",
+     "o marco situacional.",
+     "o marco doutrinal.",
+     "o diagnóstico.",
+     "o marco operativo."
+    ],
+    "a": 0,
+    "e": "Marco referencial (o que queremos), diagnóstico (o que nos falta), programação (o que faremos)."
+   },
+   {
+    "t": "LP",
+    "s": "De acordo com o texto “Escutar antes de corrigir”, a ideia central é que:",
+    "o": [
+     "ouvir o raciocínio do aluno antes de corrigir torna a correção mais eficaz.",
+     "o professor deve evitar corrigir as respostas erradas.",
+     "corrigir imediatamente é sempre a estratégia mais eficiente.",
+     "os erros dos alunos resultam, em geral, de falta de atenção.",
+     "a escuta substitui a correção no processo de ensino."
+    ],
+    "a": 0,
+    "e": "O texto defende escutar primeiro para diagnosticar a premissa equivocada. A última frase deixa claro que a correção continua necessária, mas vem depois."
+   },
+   {
+    "t": "LP",
+    "s": "No trecho “o mesmo erro reaparece, embora com outra roupa”, a expressão destacada indica que o erro:",
+    "o": [
+     "desaparece definitivamente após a correção.",
+     "é cometido por outro aluno da turma.",
+     "volta com aparência diferente, mas com a mesma origem.",
+     "torna-se mais grave a cada atividade.",
+     "é provocado pela forma de vestir dos alunos."
+    ],
+    "a": 2,
+    "e": "“Com outra roupa” é linguagem figurada: o erro muda de forma, mas a premissa equivocada que o causa continua a mesma."
+   },
+   {
+    "t": "LP",
+    "s": "No início do terceiro parágrafo, em “Escutar, portanto, não é perder tempo”, a palavra “portanto” poderia ser substituída, sem alteração de sentido, por:",
+    "o": [
+     "porém",
+     "logo",
+     "embora",
+     "porque",
+     "conforme"
+    ],
+    "a": 1,
+    "e": "Portanto é conclusiva, como logo. Porém é adversativa; embora, concessiva; porque, causal ou explicativa; conforme, conformativa."
+   },
+   {
+    "t": "LP",
+    "s": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão:",
+    "o": [
+     "Haviam muitas respostas parecidas na prova.",
+     "Fazem duas semanas que a turma usa o caderno de erros.",
+     "Vende-se cadernos de exercícios na papelaria da escola.",
+     "Precisam-se de monitores para o projeto de leitura.",
+     "Faz dois meses que a turma usa o caderno de erros."
+    ],
+    "a": 4,
+    "e": "Fazer indicando tempo é impessoal: faz dois meses. Corrija as outras: havia muitas respostas; faz duas semanas; vendem-se cadernos; precisa-se de monitores."
+   },
+   {
+    "t": "LP",
+    "s": "Assinale a alternativa corretamente pontuada:",
+    "o": [
+     "Os alunos que erraram a questão, refizeram a atividade.",
+     "A professora, perguntou como o aluno havia pensado.",
+     "Corrigir depressa parece eficiente, mas tem um custo.",
+     "O mesmo erro, reaparece na atividade seguinte.",
+     "Na atividade seguinte o erro, reaparece com outra roupa."
+    ],
+    "a": 2,
+    "e": "A vírgula antes de “mas” separa orações coordenadas adversativas. Nas demais, a vírgula separa indevidamente o sujeito do verbo."
+   },
+   {
+    "t": "MAT",
+    "s": "Um livro custava R$ 80,00 e teve dois descontos sucessivos de 10%. O preço final passou a ser:",
+    "o": [
+     "R$ 64,00",
+     "R$ 64,80",
+     "R$ 65,60",
+     "R$ 72,00",
+     "R$ 62,00"
+    ],
+    "a": 1,
+    "e": "Descontos sucessivos multiplicam: 80 × 0,9 × 0,9 = 64,80. Somar os descontos (20%) daria R$ 64,00, o que está errado."
+   },
+   {
+    "t": "MAT",
+    "s": "Um capital de R$ 1.200,00 foi aplicado a juros simples de 2% ao mês durante 5 meses. O montante ao final do período foi:",
+    "o": [
+     "R$ 1.320,00",
+     "R$ 1.212,00",
+     "R$ 1.440,00",
+     "R$ 1.260,00",
+     "R$ 120,00"
+    ],
+    "a": 0,
+    "e": "J = 1.200 × 0,02 × 5 = 120. M = C + J = 1.320. R$ 120,00 é só o juro."
+   },
+   {
+    "t": "MAT",
+    "s": "A nota final de uma disciplina é a média ponderada da prova (peso 2) e do trabalho (peso 3). Um aluno tirou 5 na prova e 8 no trabalho. Sua nota final é:",
+    "o": [
+     "6,5",
+     "7,0",
+     "6,2",
+     "6,8",
+     "7,2"
+    ],
+    "a": 3,
+    "e": "(5 × 2 + 8 × 3) ÷ (2 + 3) = (10 + 24) ÷ 5 = 34 ÷ 5 = 6,8. A média simples daria 6,5."
+   },
+   {
+    "t": "MAT",
+    "s": "As notas de seis alunos em uma atividade foram: 3, 9, 4, 7, 12 e 6. A mediana dessas notas é:",
+    "o": [
+     "6",
+     "7",
+     "6,5",
+     "6,8",
+     "7,5"
+    ],
+    "a": 2,
+    "e": "Em ordem: 3, 4, 6, 7, 9, 12. Com quantidade par, a mediana é a média dos dois centrais: (6 + 7) ÷ 2 = 6,5."
+   },
+   {
+    "t": "MAT",
+    "s": "Em uma pesquisa com 80 alunos sobre o componente curricular preferido, 12 escolheram Ciências. Em um gráfico de setores, o ângulo correspondente a Ciências mede:",
+    "o": [
+     "12°",
+     "15°",
+     "48°",
+     "60°",
+     "54°"
+    ],
+    "a": 4,
+    "e": "12 de 80 = 15%. 15% de 360° = 54°."
+   },
+   {
+    "t": "INFO",
+    "s": "No Microsoft Word, para inserir automaticamente um sumário a partir dos estilos de título aplicados ao documento, o usuário deve acessar a guia:",
+    "o": [
+     "Inserir.",
+     "Revisão.",
+     "Layout.",
+     "Referências.",
+     "Página Inicial."
+    ],
+    "a": 3,
+    "e": "Sumário, notas de rodapé, legendas e índice ficam na guia Referências."
+   },
+   {
+    "t": "INFO",
+    "s": "Em um relatório no Word, todas as páginas estão em orientação retrato, mas a página 5 precisa ficar em paisagem para comportar uma tabela larga. O recurso adequado é:",
+    "o": [
+     "inserir uma quebra de página antes da tabela.",
+     "inserir uma caixa de texto com a tabela.",
+     "alterar a orientação do documento inteiro para paisagem.",
+     "inserir quebras de seção antes e depois da página 5 e alterar a orientação apenas dessa seção.",
+     "aplicar o modo de exibição Leitura."
+    ],
+    "a": 3,
+    "e": "A quebra de seção permite configurar orientação, margens e cabeçalhos diferentes em partes do documento. Quebra de página só passa para a página seguinte."
+   },
+   {
+    "t": "INFO",
+    "s": "No Microsoft Word em português, o atalho de teclado Ctrl + Enter:",
+    "o": [
+     "salva o documento.",
+     "aplica negrito ao texto selecionado.",
+     "seleciona todo o texto.",
+     "abre um novo documento.",
+     "insere uma quebra de página."
+    ],
+    "a": 4,
+    "e": "Ctrl + Enter insere quebra de página. Ctrl + B salva, Ctrl + N aplica negrito, Ctrl + O abre novo documento e Ctrl + T seleciona tudo."
+   }
+  ],
+  "texto": "<div class=\"texto\"><h4>Escutar antes de corrigir</h4><p>Em muitas salas de aula, a primeira reação diante de uma resposta errada é corrigi-la imediatamente. O gesto parece eficiente: o erro desaparece, a aula segue e todos ganham tempo. Mas a pressa tem um custo que raramente aparece no planejamento.</p><p>Quando o professor pergunta “como você pensou?” antes de dizer o certo, descobre com frequência que o aluno seguiu um raciocínio coerente a partir de uma premissa equivocada. Corrigir apenas o resultado deixa a premissa intacta; na atividade seguinte, o mesmo erro reaparece, embora com outra roupa.</p><p>Escutar, portanto, não é perder tempo. É investir em um diagnóstico mais preciso, que permite ajustar a explicação ao que o aluno realmente pensa. A correção continua necessária, mas chega depois, e chega no lugar certo.</p><p class=\"src\">Texto escrito para este curso. Use-o nas questões 13 a 15.</p></div>"
+ }
+}

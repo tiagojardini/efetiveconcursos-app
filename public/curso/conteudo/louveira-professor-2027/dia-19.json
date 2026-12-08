@@ -1,0 +1,206 @@
+{
+ "dia": 19,
+ "titulo": "Relações étnico-raciais e sintaxe",
+ "passos": [
+  "Ler LDB 26-A e a Res. CNE/CP 1/2004",
+  "Assistir ao vídeo sobre a Res. 1/2004",
+  "Ler Mota e bell hooks e assistir ao vídeo",
+  "Estudar análise sintática e colocação pronominal",
+  "Revisar os flashcards",
+  "Fazer o quiz de 10 questões"
+ ],
+ "flash": [
+  [
+   "Leis que alteraram a LDB (art. 26-A).",
+   "Lei 10.639/2003 (afro-brasileira) e Lei 11.645/2008 (afro-brasileira e indígena)."
+  ],
+  [
+   "Onde se ensina história e cultura afro-brasileira e indígena?",
+   "Em todo o currículo, em especial Arte, Literatura e História; EF e EM, públicos e privados."
+  ],
+  [
+   "20 de novembro.",
+   "Dia Nacional da Consciência Negra no calendário escolar (LDB 79-B); feriado nacional desde a Lei 14.759/2023."
+  ],
+  [
+   "Três princípios do Parecer CNE/CP 3/2004.",
+   "Consciência política e histórica da diversidade; fortalecimento de identidades e de direitos; ações educativas de combate ao racismo e a discriminações."
+  ],
+  [
+   "A quem a Res. 1/2004 se dirige em especial?",
+   "Às instituições de formação inicial e continuada de professores."
+  ],
+  [
+   "Racismo na Res. 1/2004.",
+   "Tratado como crime inafiançável e imprescritível (CF, art. 5º, XLII); colegiados escolares tratam os casos."
+  ],
+  [
+   "Ensino antirracista para Mota.",
+   "Repensar todas as disciplinas, superar o eurocentrismo e enfrentar o racismo estrutural; tarefa de todos."
+  ],
+  [
+   "Pedagogia engajada (bell hooks).",
+   "Valoriza a voz dos alunos, exige o bem-estar do professor e vê a sala de aula como comunidade; inspirada em Paulo Freire."
+  ],
+  [
+   "Complemento nominal × adjunto adnominal.",
+   "CN: paciente, com preposição (leitura do livro). AA: agente (leitura do aluno)."
+  ],
+  [
+   "Próclise.",
+   "Com palavras atrativas: negação, advérbio, pronome relativo, indefinido, demonstrativo, conjunção subordinativa."
+  ],
+  [
+   "Mesóclise.",
+   "Futuro do presente ou do pretérito sem palavra atrativa: entregar-lhe-ei."
+  ],
+  [
+   "Início de frase.",
+   "Na norma-padrão, nunca começa com pronome oblíquo átono: Empresta-me (não “Me empresta”)."
+  ]
+ ],
+ "quiz": [
+  {
+   "s": "De acordo com o art. 26-A da LDB, com a redação dada pela Lei nº 11.645/2008:",
+   "o": [
+    "o estudo da história e cultura afro-brasileira e indígena é obrigatório nos estabelecimentos de ensino fundamental e médio, públicos e privados, e deve ser ministrado no âmbito de todo o currículo, em especial nas áreas de educação artística e de literatura e história brasileiras.",
+    "o estudo da história e cultura afro-brasileira é facultativo nas escolas privadas.",
+    "o conteúdo deve ser ministrado exclusivamente na disciplina de História.",
+    "a obrigatoriedade restringe-se ao ensino médio.",
+    "a temática indígena foi excluída do currículo pela Lei nº 11.645/2008."
+   ],
+   "a": 0,
+   "e": "A Lei 11.645/2008 incluiu a temática indígena (a Lei 10.639/2003 tratava da afro-brasileira). A obrigação vale para públicas e privadas e atravessa todo o currículo."
+  },
+  {
+   "s": "O Parecer CNE/CP nº 3/2004 estabelece princípios para a educação das relações étnico-raciais. Analise:<ol type=\"I\"><li>Consciência política e histórica da diversidade.</li><li>Fortalecimento de identidades e de direitos.</li><li>Ações educativas de combate ao racismo e a discriminações.</li><li>Assimilação cultural dos grupos minoritários à cultura dominante.</li></ol>São princípios previstos no Parecer apenas:",
+   "o": [
+    "I e II.",
+    "II e IV.",
+    "I, II e III.",
+    "I, III e IV.",
+    "III e IV."
+   ],
+   "a": 2,
+   "e": "IV contraria a proposta: o parecer valoriza as diferentes identidades, não a assimilação."
+  },
+  {
+   "s": "Segundo a Resolução CNE/CP nº 1/2004, os casos que caracterizem racismo no ambiente escolar devem ser tratados como:",
+   "o": [
+    "infrações disciplinares leves, resolvidas apenas pelo professor.",
+    "questões de foro íntimo das famílias.",
+    "crimes imprescritíveis e inafiançáveis, nos termos da Constituição Federal.",
+    "conflitos a serem resolvidos exclusivamente por mediação entre os alunos.",
+    "bullying, nos termos da Lei nº 13.185/2015."
+   ],
+   "a": 2,
+   "e": "Art. 6º, parágrafo único. Os órgãos colegiados das escolas devem tratar os casos de discriminação."
+  },
+  {
+   "s": "Uma escola limita o trabalho com a história e a cultura afro-brasileira a uma apresentação no dia 20 de novembro. À luz do livro Ensino antirracista na educação básica, organizado por Thiago Henrique Mota, essa prática:",
+   "o": [
+    "é suficiente, pois a lei exige apenas a data comemorativa.",
+    "é adequada, desde que a apresentação seja feita pelos alunos negros.",
+    "é desnecessária, pois o racismo não tem relação com o currículo.",
+    "deveria ser substituída por uma disciplina optativa no contraturno.",
+    "é insuficiente, pois o ensino antirracista exige repensar todas as disciplinas e enfrentar o eurocentrismo do currículo ao longo do ano."
+   ],
+   "a": 4,
+   "e": "Para Mota, ensino antirracista não é acréscimo pontual: atravessa todas as disciplinas e é tarefa de todos, não só das pessoas negras."
+  },
+  {
+   "s": "Em Ensinando a transgredir, bell hooks propõe uma pedagogia engajada que:",
+   "o": [
+    "valoriza a voz e a experiência dos alunos, entende a sala de aula como comunidade e exige do professor compromisso com o próprio bem-estar e crescimento.",
+    "defende a transmissão neutra de conteúdos, sem relação com a vida dos estudantes.",
+    "propõe que o professor abra mão de qualquer autoridade e responsabilidade.",
+    "separa mente e corpo, priorizando apenas o intelecto.",
+    "restringe-se ao ensino superior norte-americano, sem aplicação à educação básica."
+   ],
+   "a": 0,
+   "e": "A pedagogia engajada é mais exigente que a crítica convencional: envolve alunos e professor como pessoas inteiras."
+  },
+  {
+   "s": "A principal influência teórica reconhecida por bell hooks em Ensinando a transgredir, a quem dedica um capítulo em forma de diálogo, é:",
+   "o": [
+    "B. F. Skinner.",
+    "Paulo Freire.",
+    "Jean Piaget.",
+    "Émile Durkheim.",
+    "Cipriano Luckesi."
+   ],
+   "a": 1,
+   "e": "O subtítulo “a educação como prática da liberdade” retoma Freire, que hooks considera seu professor."
+  },
+  {
+   "s": "Assinale a alternativa em que a colocação pronominal está de acordo com a norma-padrão:",
+   "o": [
+    "Me disseram que a reunião foi adiada.",
+    "Não disseram-me que a reunião foi adiada.",
+    "Entregarei-lhe o relatório amanhã.",
+    "Nunca me disseram que a reunião foi adiada.",
+    "Quando avisaram-me, já era tarde."
+   ],
+   "a": 3,
+   "e": "“Nunca” atrai o pronome (próclise). Não se inicia frase com oblíquo átono; “não” e “quando” exigem próclise; com futuro sem atração, usa-se mesóclise: entregar-lhe-ei."
+  },
+  {
+   "s": "Na frase “______ o resultado aos pais na próxima reunião”, iniciada pelo verbo no futuro do presente e sem palavra atrativa, a forma que respeita a norma-padrão é:",
+   "o": [
+    "Lhes comunicaremos",
+    "Comunicaremos-lhes",
+    "Comunicar-lhes-emos",
+    "Comunicaremo-lhes",
+    "Comunicar-emos-lhes"
+   ],
+   "a": 2,
+   "e": "Futuro do presente, sem palavra atrativa e em início de frase: mesóclise (comunicar-lhes-emos)."
+  },
+  {
+   "s": "Na oração “A professora entregou os boletins aos responsáveis”, o termo “aos responsáveis” exerce a função de:",
+   "o": [
+    "objeto direto.",
+    "complemento nominal.",
+    "adjunto adverbial.",
+    "objeto indireto.",
+    "agente da passiva."
+   ],
+   "a": 3,
+   "e": "Entregar algo (objeto direto: os boletins) a alguém (objeto indireto: aos responsáveis)."
+  },
+  {
+   "s": "Na frase “O respeito às diferenças deve orientar a convivência escolar”, o termo “às diferenças” é:",
+   "o": [
+    "adjunto adnominal.",
+    "objeto indireto.",
+    "adjunto adverbial.",
+    "agente da passiva.",
+    "complemento nominal."
+   ],
+   "a": 4,
+   "e": "Completa o nome “respeito” com preposição e tem sentido passivo (as diferenças são respeitadas): complemento nominal."
+  }
+ ],
+ "checks": {
+  "c40": {
+   "s": "Pare e responda: pela LDB (art. 26-A), os conteúdos de história e cultura afro-brasileira e indígena são ministrados",
+   "o": [
+    "apenas nas aulas de História",
+    "no âmbito de todo o currículo, em especial em Arte, Literatura e História brasileiras",
+    "somente em escolas públicas"
+   ],
+   "a": 1,
+   "e": "Todo o currículo, “em especial” nessas áreas, em escolas públicas e privadas de ensino fundamental e médio."
+  },
+  "c41": {
+   "s": "Pare e responda: qual frase segue a norma-padrão?",
+   "o": [
+    "Não disseram-me a data da prova.",
+    "Me disseram a data da prova.",
+    "Não me disseram a data da prova."
+   ],
+   "a": 2,
+   "e": "“Não” é palavra atrativa e exige próclise. Na norma-padrão, não se inicia frase com pronome oblíquo átono."
+  }
+ }
+}

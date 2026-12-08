@@ -1,0 +1,207 @@
+{
+ "dia": 24,
+ "titulo": "Gestão, primeiros socorros e redação oficial",
+ "passos": [
+  "Estudar as concepções de gestão e a LDB; assistir ao vídeo",
+  "Estudar prevenção e primeiros socorros; assistir ao vídeo",
+  "Ler a Lei Lucas",
+  "Estudar coesão e conectivos",
+  "Estudar redação oficial e assistir ao vídeo",
+  "Revisar os flashcards",
+  "Fazer o quiz de 10 questões"
+ ],
+ "flash": [
+  [
+   "Concepção técnico-científica.",
+   "Hierarquia de cargos, regras, racionalização e eficiência; poder centralizado."
+  ],
+  [
+   "Concepção democrático-participativa.",
+   "Relação orgânica entre direção e participação; decisões coletivas e responsabilidades assumidas."
+  ],
+  [
+   "Concepção interpretativa.",
+   "A escola como realidade construída pelos significados e interações das pessoas."
+  ],
+  [
+   "LDB, art. 14: princípios.",
+   "Profissionais da educação na elaboração do projeto pedagógico; comunidade escolar e local em conselhos escolares."
+  ],
+  [
+   "LDB, art. 15.",
+   "Progressivos graus de autonomia pedagógica, administrativa e de gestão financeira às escolas públicas."
+  ],
+  [
+   "Engasgo em bebê.",
+   "Cinco batidas entre as escápulas (bebê de bruços, cabeça baixa) e cinco compressões no tórax com dois dedos."
+  ],
+  [
+   "Queimadura: o que não fazer.",
+   "Aplicar qualquer produto ou estourar bolhas."
+  ],
+  [
+   "Convulsão: o que não fazer.",
+   "Colocar objetos na boca ou segurar os membros."
+  ],
+  [
+   "Lei Lucas: periodicidade e público.",
+   "Curso anual para professores e funcionários de escolas de educação básica e recreação infantil."
+  ],
+  [
+   "Lei Lucas: o que a escola afixa?",
+   "A certificação da capacitação, com os nomes dos capacitados, em local visível."
+  ],
+  [
+   "Atributos da redação oficial (MRPR 2018).",
+   "Clareza e precisão; objetividade; concisão; coesão e coerência; impessoalidade; formalidade e padronização; norma-padrão."
+  ],
+  [
+   "Fechos de ofício.",
+   "Respeitosamente: hierarquia superior. Atenciosamente: mesma hierarquia ou inferior."
+  ]
+ ],
+ "quiz": [
+  {
+   "s": "Segundo Libâneo, Oliveira e Toschi, a concepção de organização e gestão escolar que se baseia na hierarquia de cargos e funções, na racionalização do trabalho e na eficiência dos serviços é a:",
+   "o": [
+    "autogestionária.",
+    "interpretativa.",
+    "democrático-participativa.",
+    "sociocrítica.",
+    "técnico-científica."
+   ],
+   "a": 4,
+   "e": "A técnico-científica (funcionalista) privilegia normas, hierarquia e eficiência, com poder centralizado."
+  },
+  {
+   "s": "Na concepção democrático-participativa de gestão escolar, segundo Libâneo, Oliveira e Toschi:",
+   "o": [
+    "recusa-se qualquer forma de direção ou autoridade.",
+    "há relação orgânica entre a direção e a participação dos membros da equipe; as decisões são tomadas coletivamente e cada um assume sua parte no trabalho.",
+    "o diretor decide sozinho, e a equipe executa.",
+    "prioriza-se apenas a experiência subjetiva, sem planejamento.",
+    "a participação da comunidade é dispensável."
+   ],
+   "a": 1,
+   "e": "A democrático-participativa combina participação com direção, planejamento, avaliação e responsabilidades definidas. A recusa de autoridade é marca da autogestionária."
+  },
+  {
+   "s": "De acordo com o art. 14 da LDB, os sistemas de ensino definirão as normas da gestão democrática do ensino público na educação básica conforme os princípios de:",
+   "o": [
+    "participação dos profissionais da educação na elaboração do projeto pedagógico da escola e participação das comunidades escolar e local em conselhos escolares ou equivalentes.",
+    "eleição direta de todos os diretores e autonomia financeira plena das escolas.",
+    "escolha do diretor exclusivamente pelo Prefeito.",
+    "participação apenas dos professores efetivos nas decisões administrativas.",
+    "gestão compartilhada com empresas privadas."
+   ],
+   "a": 0,
+   "e": "São os dois incisos do art. 14. O art. 15 trata de progressivos graus de autonomia pedagógica, administrativa e de gestão financeira."
+  },
+  {
+   "s": "Durante o lanche, um bebê de 10 meses da creche engasga e não consegue chorar nem tossir. Segundo o guia de primeiros socorros do MMFDH, a conduta correta é:",
+   "o": [
+    "colocar o dedo na garganta do bebê para retirar o alimento às cegas.",
+    "oferecer água para ajudar a descer o alimento.",
+    "colocar o bebê de bruços sobre o antebraço, com a cabeça mais baixa, dar cinco batidas entre as escápulas e, em seguida, virá-lo e fazer cinco compressões no tórax com dois dedos.",
+    "sacudir o bebê de cabeça para baixo pelos pés.",
+    "fazer compressões abdominais com o punho fechado, como em adultos."
+   ],
+   "a": 2,
+   "e": "Em bebês: batidas nas costas e compressões no tórax, repetidas até desobstruir. Só se retira o objeto se estiver visível; buscas às cegas são contraindicadas."
+  },
+  {
+   "s": "Uma aluna tem uma crise convulsiva no pátio. Segundo o guia de primeiros socorros do MMFDH, é conduta adequada:",
+   "o": [
+    "colocar um objeto entre os dentes para evitar que ela morda a língua.",
+    "segurar firmemente braços e pernas até a crise passar.",
+    "afastar objetos ao redor, proteger e lateralizar a cabeça, afrouxar as roupas e acionar o serviço de emergência.",
+    "jogar água no rosto para que ela desperte.",
+    "oferecer água assim que os movimentos começarem."
+   ],
+   "a": 2,
+   "e": "Não se força a boca, não se introduzem objetos e não se imobilizam os membros."
+  },
+  {
+   "s": "Sobre a Lei nº 13.722/2018 (Lei Lucas), é correto afirmar que:",
+   "o": [
+    "aplica-se apenas às escolas privadas.",
+    "exige capacitação somente dos professores, a cada cinco anos.",
+    "dispensa as escolas de manter kits de primeiros socorros.",
+    "obriga a capacitação anual de professores e funcionários de estabelecimentos de educação básica e de recreação infantil em noções básicas de primeiros socorros.",
+    "proíbe que a escola divulgue os nomes dos profissionais capacitados."
+   ],
+   "a": 3,
+   "e": "A lei vale para escolas públicas e privadas, exige kits e determina que a certificação, com os nomes dos capacitados, fique em local visível."
+  },
+  {
+   "s": "Em “Embora a escola tenha ampliado a jornada, os resultados ainda não melhoraram”, o conectivo “embora” pode ser substituído, sem alteração de sentido, por:",
+   "o": [
+    "Porque",
+    "Portanto",
+    "Desde que",
+    "Ainda que",
+    "À medida que"
+   ],
+   "a": 3,
+   "e": "“Embora” e “ainda que” são concessivos. “Porque” indica causa; “portanto”, conclusão; “desde que”, condição; “à medida que”, proporção."
+  },
+  {
+   "s": "No trecho “A coordenadora reuniu os professores. Ela apresentou o plano de formação, e eles aprovaram a proposta”, os pronomes “Ela” e “eles” são exemplos de:",
+   "o": [
+    "coesão sequencial por conectivo.",
+    "catáfora.",
+    "elipse do sujeito.",
+    "coesão por conjunção adversativa.",
+    "coesão referencial por anáfora."
+   ],
+   "a": 4,
+   "e": "Os pronomes retomam termos já citados (a coordenadora, os professores): coesão referencial anafórica."
+  },
+  {
+   "s": "Segundo o Manual de Redação da Presidência da República (3ª ed., 2018), em um ofício dirigido a autoridade de hierarquia superior à do remetente, o fecho adequado é:",
+   "o": [
+    "Atenciosamente,",
+    "Respeitosamente,",
+    "Cordialmente,",
+    "Sem mais para o momento,",
+    "Abraços,"
+   ],
+   "a": 1,
+   "e": "O Manual prevê dois fechos: “Respeitosamente” para autoridades superiores e “Atenciosamente” para mesma hierarquia ou inferior."
+  },
+  {
+   "s": "Assinale a alternativa em que a concordância com o pronome de tratamento está correta:",
+   "o": [
+    "Vossa Senhoria receberá o seu certificado na próxima semana.",
+    "Vossa Senhoria recebereis o vosso certificado na próxima semana.",
+    "Vossa Senhoria receberá o vosso certificado na próxima semana.",
+    "Vossa Senhoria recebeis o seu certificado na próxima semana.",
+    "Vós Senhoria receberá o seu certificado na próxima semana."
+   ],
+   "a": 0,
+   "e": "Os pronomes de tratamento levam verbo e possessivo na 3ª pessoa: receberá, seu."
+  }
+ ],
+ "checks": {
+  "c48": {
+   "s": "Pare e responda: a concepção de gestão que recusa normas e autoridade e decide tudo em assembleia é a",
+   "o": [
+    "técnico-científica",
+    "democrático-participativa",
+    "autogestionária"
+   ],
+   "a": 2,
+   "e": "A autogestionária enfatiza o poder coletivo e recusa o exercício da autoridade. A democrático-participativa combina participação com direção e responsabilidades definidas."
+  },
+  "c49": {
+   "s": "Pare e responda: em “O prazo era curto; ainda assim, a equipe entregou o projeto”, a expressão destacada indica",
+   "o": [
+    "conclusão",
+    "oposição (concessão)",
+    "causa"
+   ],
+   "a": 1,
+   "e": "“Ainda assim” introduz algo que acontece apesar do que foi dito antes: valor de oposição, próximo da concessão."
+  }
+ }
+}

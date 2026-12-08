@@ -230,25 +230,35 @@ const AREAS = {
 /**
  * Simulado portado do caderno original (initSim): o aluno responde sem ver
  * o gabarito, entrega (ou o tempo acaba) e só então vê a correção, a nota por
- * disciplina e os erros, que vão para "Meus erros". Meta: 70% (18 de 25).
+ * disciplina e os erros, que vão para "Meus erros".
+ *
+ * A caixa da aula diz o tempo, a meta e onde entra o texto-base
+ * (data-min, data-meta, data-textat), como no initSim da Renata de 07/12.
+ * Sem eles (mini-simulados): 50 min, meta de 70% e texto antes da 1ª de Português.
+ * O texto-base pode ser um só (string) ou vários, por questão ({ "0": "...", "12": "..." }).
  */
 function montarSimulado(box, n, dados, store, opts) {
   const QS = dados.simulado.questoes;
   const TEXTO = dados.simulado.texto || "";
-  const iTexto = QS.findIndex((q) => q.t === "LP"); // o texto-base abre o bloco de Português
+  const ds = box.dataset;
+  const iTexto = ds.textat !== undefined && ds.textat !== "" ? Number(ds.textat) : QS.findIndex((q) => q.t === "LP");
+  const textoAntes = (i) => (TEXTO && typeof TEXTO === "object" ? TEXTO[i] || "" : i === iTexto ? TEXTO : "");
   const chave = "sim-" + n;
-  const meta = Math.ceil(QS.length * 0.7);
+  const meta = Number(ds.meta) || Math.ceil(QS.length * 0.7);
   const q$ = (s) => box.querySelector(s);
   const timerEl = q$("[data-timer]");
-  const minutos = Number((timerEl?.textContent || "").split(":")[0]) || 50;
-  const LIMITE = minutos * 60 * 1000;
+  const LIMITE = (Number(ds.min) || 50) * 60 * 1000;
   const rotuloEntregar = q$("[data-submit]")?.textContent || "Entregar";
   let tick = null;
   let confirmar = false;
   const st = () => store.get(chave, { ans: {}, start: null, done: false });
   const fmt = (ms) => {
     ms = Math.max(0, ms);
-    return String(Math.floor(ms / 60000)).padStart(2, "0") + ":" + String(Math.floor((ms % 60000) / 1000)).padStart(2, "0");
+    const h = Math.floor(ms / 3600000);
+    const p = (x) => String(x).padStart(2, "0");
+    const m = p(Math.floor((ms % 3600000) / 60000));
+    const s = p(Math.floor((ms % 60000) / 1000));
+    return h ? `${h}:${m}:${s}` : `${m}:${s}`;
   };
 
   function desenhar() {
@@ -271,7 +281,7 @@ function montarSimulado(box, n, dados, store, opts) {
         ? `<div class="exp"><b>${a === undefined ? "Em branco. Gabarito: " + L[q.a] + "." : a === q.a ? "Certo." : "Errado. Gabarito: " + L[q.a] + "."}</b> ${q.e}</div>`
         : "";
       const etiqueta = area ? `<span class="area" style="--c:${area[1]}" title="${area[0]}">${q.t}</span>` : "";
-      return (i === iTexto ? TEXTO : "") + `<div class="q"><div class="stem">${etiqueta}${i + 1}. ${q.s}</div><div class="opts">${opcoes}</div>${exp}</div>`;
+      return textoAntes(i) + `<div class="q"><div class="stem">${etiqueta}${i + 1}. ${q.s}</div><div class="opts">${opcoes}</div>${exp}</div>`;
     }).join("");
     q$("[data-answered]").textContent = `${Object.keys(S.ans).length} de ${QS.length} respondidas`;
     q$("[data-submit]").hidden = feito;

@@ -1,0 +1,206 @@
+{
+ "dia": 16,
+ "titulo": "Bullying, mediação, regência e crase",
+ "passos": [
+  "Ler a Lei 13.185/2015 e a Lei 14.811/2024",
+  "Assistir ao vídeo sobre bullying",
+  "Ler o protocolo do MEC e a parte de mediação",
+  "Estudar regência e crase e assistir ao vídeo",
+  "Revisar os flashcards",
+  "Fazer o quiz de 10 questões"
+ ],
+ "flash": [
+  [
+   "Elementos da definição de bullying.",
+   "Violência física ou psicológica, intencional, repetitiva, sem motivação evidente, para intimidar ou agredir, com desequilíbrio de poder."
+  ],
+  [
+   "Bullying moral.",
+   "Difamar, caluniar, disseminar rumores."
+  ],
+  [
+   "Bullying social.",
+   "Ignorar, isolar e excluir."
+  ],
+  [
+   "Bullying material.",
+   "Furtar, roubar, destruir pertences."
+  ],
+  [
+   "Objetivo do art. 4º, VIII.",
+   "Evitar, tanto quanto possível, a punição dos agressores, privilegiando a responsabilização e a mudança de comportamento."
+  ],
+  [
+   "Relatórios de ocorrências (art. 6º).",
+   "Bimestrais, nos estados e municípios."
+  ],
+  [
+   "Lei 14.811/2024: penas.",
+   "Bullying (art. 146-A do CP): multa. Cyberbullying: reclusão de 2 a 4 anos e multa."
+  ],
+  [
+   "Protocolo MEC 2025: com o autor do bullying.",
+   "Limites firmes e reflexão, sem exposição pública."
+  ],
+  [
+   "Mediação × arbitragem.",
+   "Na mediação, as partes decidem; na arbitragem, o terceiro decide."
+  ],
+  [
+   "Assistir no sentido de ver.",
+   "Assistir a: assisti ao filme, à aula."
+  ],
+  [
+   "Preferir.",
+   "Preferir algo a algo. Nunca “preferir mais” nem “do que”."
+  ],
+  [
+   "Teste da crase.",
+   "Troque por palavra masculina: se virar “ao”, há crase."
+  ]
+ ],
+ "quiz": [
+  {
+   "s": "Segundo a Lei nº 13.185/2015, a intimidação sistemática (bullying) caracteriza-se por todos os elementos abaixo, exceto:",
+   "o": [
+    "ato de violência física ou psicológica intencional.",
+    "repetição das agressões.",
+    "ausência de motivação evidente.",
+    "relação de desequilíbrio de poder entre as partes.",
+    "ocorrência de um único episódio de agressão, ainda que leve."
+   ],
+   "a": 4,
+   "e": "Um episódio isolado pode ser violência, mas não é bullying: a lei exige ato intencional e repetitivo."
+  },
+  {
+   "s": "Em uma turma do 5º ano, um grupo de alunos passou a espalhar, por várias semanas, o boato de que uma colega furtava lanches. De acordo com a classificação do art. 3º da Lei nº 13.185/2015, essa conduta é intimidação sistemática:",
+   "o": [
+    "verbal.",
+    "moral.",
+    "social.",
+    "material.",
+    "física."
+   ],
+   "a": 1,
+   "e": "Difamar, caluniar e disseminar rumores é bullying moral. Verbal é insultar, xingar e apelidar; social é ignorar, isolar e excluir."
+  },
+  {
+   "s": "Entre os objetivos do Programa de Combate à Intimidação Sistemática, previstos no art. 4º da Lei nº 13.185/2015, está:",
+   "o": [
+    "evitar, tanto quanto possível, a punição dos agressores, privilegiando mecanismos e instrumentos alternativos que promovam a efetiva responsabilização e a mudança de comportamento hostil.",
+    "transferir para as famílias a responsabilidade exclusiva pela prevenção.",
+    "aplicar a suspensão imediata do agressor como primeira medida.",
+    "dar assistência psicológica apenas às vítimas, excluídos os agressores.",
+    "publicar anualmente a lista dos alunos agressores de cada escola."
+   ],
+   "a": 0,
+   "e": "É o inciso VIII. A lei prevê assistência psicológica, social e jurídica às vítimas e aos agressores (inciso V) e relatórios bimestrais de ocorrências, sem identificar alunos."
+  },
+  {
+   "s": "A Lei nº 14.811/2024 incluiu no Código Penal o crime de intimidação sistemática (art. 146-A). Quando a conduta é realizada por meio da internet, de redes sociais, aplicativos ou jogos on-line, a pena prevista é de:",
+   "o": [
+    "multa, apenas.",
+    "detenção de 1 a 6 meses.",
+    "reclusão de 2 a 4 anos, e multa, se a conduta não constituir crime mais grave.",
+    "advertência e prestação de serviços à comunidade.",
+    "reclusão de 4 a 8 anos."
+   ],
+   "a": 2,
+   "e": "Bullying presencial: multa. Cyberbullying (parágrafo único): reclusão de 2 a 4 anos e multa, se não for crime mais grave."
+  },
+  {
+   "s": "Durante o intervalo, uma professora presenciou um aluno ameaçando e empurrando um colega mais novo, o que, segundo outros alunos, acontecia havia semanas. Conforme as orientações do Protocolo de enfrentamento do Bullying do MEC (2025), a conduta mais adequada é:",
+   "o": [
+    "levar os dois alunos para a frente da turma, para que o agressor peça desculpas publicamente.",
+    "ignorar o episódio, pois brigas entre alunos se resolvem sozinhas.",
+    "interromper a agressão, proteger e acolher a vítima, registrar o ocorrido, informar a gestão e as famílias e acompanhar o caso.",
+    "suspender o agressor imediatamente e encerrar o caso.",
+    "pedir à vítima que evite o agressor e mude de horário de intervalo."
+   ],
+   "a": 2,
+   "e": "O protocolo prevê intervir na hora, acolher a vítima, trabalhar com o autor sem exposição pública, registrar, comunicar as famílias, encaminhar se necessário e monitorar."
+  },
+  {
+   "s": "Na mediação de conflitos escolares:",
+   "o": [
+    "o mediador decide qual das partes tem razão e impõe a solução.",
+    "o mediador propõe a solução, que as partes podem aceitar ou não.",
+    "a participação é obrigatória e a conversa é registrada para punição posterior.",
+    "o mediador, imparcial, facilita o diálogo para que as próprias partes construam um acordo.",
+    "não há participação de terceiros, apenas das partes envolvidas."
+   ],
+   "a": 3,
+   "e": "Na mediação, quem decide são as partes. Propor a solução é próprio da conciliação; decidir, da arbitragem. A mediação é voluntária e confidencial."
+  },
+  {
+   "s": "Assinale a alternativa em que o acento grave indicativo de crase está empregado corretamente:",
+   "o": [
+    "Amanhã vou à Louveira para a prova.",
+    "Os alunos começaram à ler o livro.",
+    "Entreguei o relatório à ele.",
+    "Cheguei à reunião às 8h.",
+    "Fomos à pé até a escola."
+   ],
+   "a": 3,
+   "e": "Chegar a + a reunião = à reunião; horas determinadas = às 8h. Não há crase antes de cidade sem artigo (vou a Louveira), verbo, pronome pessoal nem palavra masculina."
+  },
+  {
+   "s": "Assinale a alternativa que completa corretamente as lacunas, de acordo com a norma-padrão:<br>“Os alunos assistiram ___ apresentação e obedeceram ___ regras combinadas.”",
+   "o": [
+    "a – as",
+    "à – às",
+    "à – as",
+    "a – às",
+    "há – às"
+   ],
+   "a": 1,
+   "e": "Assistir (ver) pede a: assistiram à apresentação. Obedecer pede a: obedeceram às regras."
+  },
+  {
+   "s": "Assinale a frase em que a regência do verbo preferir está de acordo com a norma-padrão:",
+   "o": [
+    "Prefiro mais estudar de manhã do que à noite.",
+    "Prefiro estudar de manhã do que estudar à noite.",
+    "Prefiro mais o estudo em grupo.",
+    "Prefiro muito mais o silêncio que o barulho.",
+    "Prefiro estudar de manhã a estudar à noite."
+   ],
+   "a": 4,
+   "e": "Preferir algo a algo, sem “mais” e sem “do que”."
+  },
+  {
+   "s": "Assinale a alternativa que completa corretamente as lacunas:<br>“O diretor dirigiu-se ___ professoras, falou ___ respeito do projeto e depois voltou ___ sala.”",
+   "o": [
+    "às – a – à",
+    "as – à – à",
+    "às – à – a",
+    "a – a – à",
+    "às – a – a"
+   ],
+   "a": 0,
+   "e": "Dirigir-se a + as professoras = às. Antes de palavra masculina (respeito), não há crase: a respeito. Voltar a + a sala = à sala."
+  }
+ ],
+ "checks": {
+  "c34": {
+   "s": "Pare e responda: pela Lei 14.811/2024, a intimidação sistemática virtual (cyberbullying) tem pena de",
+   "o": [
+    "multa apenas",
+    "advertência",
+    "reclusão de 2 a 4 anos e multa"
+   ],
+   "a": 2,
+   "e": "Bullying presencial (art. 146-A do Código Penal): multa. Cyberbullying (parágrafo único): reclusão de 2 a 4 anos e multa, se não for crime mais grave."
+  },
+  "c35": {
+   "s": "Pare e responda: complete: “Vou ___ Louveira amanhã e, nas férias, ___ Bahia.”",
+   "o": [
+    "à – à",
+    "a – à",
+    "a – a"
+   ],
+   "a": 1,
+   "e": "Volto de Louveira (sem artigo) → vou a Louveira. Volto da Bahia (com artigo) → vou à Bahia."
+  }
+ }
+}

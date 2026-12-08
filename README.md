@@ -22,8 +22,9 @@ O antigo `/aula-gratis/` leva para `/louveira/`.
 
 - O cronograma é recalculado no navegador: 30 aulas distribuídas nos dias escolhidos, até a véspera da prova. Se não couber, as aulas se juntam em alguns dias e a tela avisa.
 - O progresso fica no navegador (`localStorage`). **Sincronizar PC e celular ficou para depois** (corte de 25/11).
-- Aulas prontas hoje (30/11): Dias 1 a 13. As outras aparecem como "chega antes da data marcada".
-- Dia de simulado (o Dia 7 e os próximos): a aula traz `SIM`/`SIMTEXT` em vez de `QUIZ`. O extrator grava em `simulado` no `dia-NN.json`, e o app mostra cronômetro, correção só na entrega, nota por disciplina e manda erros e brancos para "Meus erros".
+- Aulas prontas (08/12): as 30. Aula que ainda não existe aparece como "chega antes da data marcada".
+- Dia de simulado (mini-simulados nos Dias 7, 14 e 21; simulados completos nos Dias 25, 27 e 29): a aula traz `SIM`/`SIMTEXT` em vez de `QUIZ`. O extrator grava em `simulado` no `dia-NN.json`, e o app mostra cronômetro, correção só na entrega, nota por disciplina e manda erros e brancos para "Meus erros".
+- Tempo, meta e posição do texto-base vêm da caixa da aula (`data-min`, `data-meta`, `data-textat`), como no motor da Renata de 07/12. Sem eles: 50 min, meta de 70% e texto antes da 1ª questão de Português. Os simulados completos são de 3 h, com meta de 35 de 50.
 
 ## Como rodar no computador
 
@@ -51,6 +52,8 @@ O extrator lê os dois formatos que a Renata usa (uma aula por arquivo, ou o cad
 > **Aula 1:** a `louveira_aula-1.html` do Drive (editada em 26/11) tem o mesmo texto da publicada, a não ser pelo box "Versão Premium", que o extrator tira. Ela está no formato antigo do caderno (`article.card`), que o extrator não lê; a versão no app veio do caderno de 24/11.
 >
 > **Links fora do ar** saem da aula pela lista `LINKS_QUEBRADOS` do extrator (conferidos em 30/11).
+>
+> **Correções nossas** que ainda não estão no arquivo da Renata ficam na lista `CORRECOES` do extrator e valem a cada nova importação. Hoje: o "fora o VAAR" do Dia 7, **pendente da decisão da Renata** (08/12).
 
 ## Estrutura
 

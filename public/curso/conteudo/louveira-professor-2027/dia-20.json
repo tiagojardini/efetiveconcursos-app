@@ -1,0 +1,206 @@
+{
+ "dia": 20,
+ "titulo": "Direitos humanos e raciocínio lógico",
+ "passos": [
+  "Ler os documentos e os marcos dos direitos humanos",
+  "Estudar princípios, dimensões e formas de inserção",
+  "Assistir ao vídeo sobre a Res. 1/2012",
+  "Estudar sequências e relações arbitrárias e assistir ao vídeo",
+  "Revisar os flashcards",
+  "Fazer o quiz de 10 questões"
+ ],
+ "flash": [
+  [
+   "Documentos da EDH.",
+   "Parecer CNE/CP 8/2012 (fundamentação), Res. CNE/CP 1/2012 (norma) e Caderno de EDH (SDH, 2013)."
+  ],
+  [
+   "Finalidade da EDH (art. 3º).",
+   "Educação para a mudança e a transformação social."
+  ],
+  [
+   "Objetivo central da EDH (art. 5º).",
+   "Formação para a vida e para a convivência, no exercício cotidiano dos direitos humanos."
+  ],
+  [
+   "Os sete princípios da EDH.",
+   "Dignidade humana; igualdade de direitos; diferenças e diversidades; laicidade do Estado; democracia na educação; transversalidade, vivência e globalidade; sustentabilidade socioambiental."
+  ],
+  [
+   "As cinco dimensões da EDH.",
+   "Conhecimentos; valores e atitudes; consciência cidadã; processos metodológicos participativos; práticas de promoção, proteção e defesa."
+  ],
+  [
+   "Formas de inserção no currículo (art. 7º).",
+   "Transversal; conteúdo de disciplina já existente; mista (transversalidade + disciplinaridade)."
+  ],
+  [
+   "EDH na formação docente (art. 8º).",
+   "Componente curricular obrigatório nos cursos de formação dos profissionais da educação."
+  ],
+  [
+   "Marcos dos direitos humanos.",
+   "DUDH 1948; CF 1988; PNEDH 2003/2006; PNDH-3 2009."
+  ],
+  [
+   "Sequência cíclica: qual a figura na posição n?",
+   "Divida n pelo tamanho do ciclo; o resto indica a posição (resto 0 = última figura)."
+  ],
+  [
+   "Alfabeto em questões de sequência.",
+   "26 letras, incluindo K, W e Y."
+  ],
+  [
+   "Relações arbitrárias: método.",
+   "Tabela com ✗ e ✔, começando pela pista mais restritiva; um ✔ por linha e coluna."
+  ],
+  [
+   "Sequência 1, 2, 4, 7, 11, …",
+   "Diferenças +1, +2, +3, +4: próximo termo 16."
+  ]
+ ],
+ "quiz": [
+  {
+   "s": "São princípios da Educação em Direitos Humanos, segundo a Resolução CNE/CP nº 1/2012, todos os abaixo, exceto:",
+   "o": [
+    "dignidade humana.",
+    "laicidade do Estado.",
+    "democracia na educação.",
+    "confessionalidade do ensino.",
+    "sustentabilidade socioambiental."
+   ],
+   "a": 3,
+   "e": "O princípio é a laicidade do Estado, o oposto da confessionalidade."
+  },
+  {
+   "s": "Segundo a Resolução CNE/CP nº 1/2012, a Educação em Direitos Humanos tem como objetivo central:",
+   "o": [
+    "a formação para a vida e para a convivência, no exercício cotidiano dos direitos humanos como forma de vida e de organização social, política, econômica e cultural.",
+    "a memorização dos tratados internacionais de direitos humanos.",
+    "a preparação exclusiva para o mercado de trabalho.",
+    "a formação jurídica dos estudantes.",
+    "a substituição do currículo pela discussão de temas sociais."
+   ],
+   "a": 0,
+   "e": "É o art. 5º. A finalidade, no art. 3º, é a educação para a mudança e a transformação social."
+  },
+  {
+   "s": "Conforme o art. 7º da Resolução CNE/CP nº 1/2012, a inserção dos conhecimentos de Educação em Direitos Humanos nos currículos pode ocorrer, entre outras formas:",
+   "o": [
+    "apenas por meio de uma disciplina obrigatória criada para esse fim.",
+    "somente em atividades extracurriculares.",
+    "pela transversalidade, como conteúdo de uma disciplina já existente ou de maneira mista, combinando transversalidade e disciplinaridade.",
+    "exclusivamente no ensino superior.",
+    "apenas em datas comemorativas."
+   ],
+   "a": 2,
+   "e": "Os três incisos do art. 7º: transversal, disciplinar (em disciplina existente) e misto."
+  },
+  {
+   "s": "Uma das dimensões da Educação em Direitos Humanos previstas no art. 4º da Resolução CNE/CP nº 1/2012 é:",
+   "o": [
+    "a padronização de comportamentos por meio de sanções.",
+    "o desenvolvimento de processos metodológicos participativos e de construção coletiva.",
+    "a neutralidade diante das violações de direitos.",
+    "a avaliação classificatória dos estudantes.",
+    "a restrição do tema às aulas de Filosofia."
+   ],
+   "a": 1,
+   "e": "As cinco dimensões: conhecimentos; valores e atitudes; consciência cidadã; metodologias participativas; práticas de promoção, proteção e defesa."
+  },
+  {
+   "s": "De acordo com a Resolução CNE/CP nº 1/2012, nos cursos destinados à formação de profissionais da educação, a Educação em Direitos Humanos:",
+   "o": [
+    "é tema optativo, a critério de cada instituição.",
+    "só pode ser abordada em pós-graduação.",
+    "é vedada como componente curricular.",
+    "é componente curricular obrigatório.",
+    "depende de autorização do Conselho Tutelar."
+   ],
+   "a": 3,
+   "e": "Art. 8º: a EDH orienta a formação inicial e continuada de todos os profissionais da educação e é componente obrigatório nesses cursos."
+  },
+  {
+   "s": "O documento internacional de 1948, considerado marco fundamental retomado pelo Parecer CNE/CP nº 8/2012, é:",
+   "o": [
+    "a Convenção sobre os Direitos da Criança.",
+    "o Estatuto da Criança e do Adolescente.",
+    "a Declaração de Salamanca.",
+    "o Plano Nacional de Educação em Direitos Humanos.",
+    "a Declaração Universal dos Direitos Humanos."
+   ],
+   "a": 4,
+   "e": "DUDH, ONU, 1948. A Convenção sobre os Direitos da Criança é de 1989; Salamanca, de 1994; o ECA, de 1990; o PNEDH, de 2003/2006."
+  },
+  {
+   "s": "Considere a sequência: 3, 8, 15, 24, 35, … O próximo termo é:",
+   "o": [
+    "46",
+    "48",
+    "47",
+    "49",
+    "50"
+   ],
+   "a": 1,
+   "e": "Diferenças +5, +7, +9, +11; a próxima é +13: 35 + 13 = 48. (Também é n² − 1: 4−1, 9−1, 16−1, 25−1, 36−1, 49−1.)"
+  },
+  {
+   "s": "Considere a sequência de letras B, E, H, K, … Mantido o padrão e considerando o alfabeto de 26 letras, a próxima letra é:",
+   "o": [
+    "L",
+    "M",
+    "O",
+    "N",
+    "P"
+   ],
+   "a": 3,
+   "e": "Cada letra avança 3 posições: B(2), E(5), H(8), K(11), N(14)."
+  },
+  {
+   "s": "Em uma fila de enfeites, as cores se repetem sempre na ordem: vermelho, azul, azul, verde. A cor do 39º enfeite é:",
+   "o": [
+    "vermelho",
+    "verde",
+    "amarelo",
+    "branco",
+    "azul"
+   ],
+   "a": 4,
+   "e": "O ciclo tem 4 cores. 39 ÷ 4 = 9, resto 3. O 39º enfeite é o 3º do ciclo: azul."
+  },
+  {
+   "s": "Luís, Marta e Nair lecionam no 1º, no 2º e no 3º ano, não necessariamente nessa ordem, cada um em um ano diferente. Marta não leciona no 1º nem no 3º ano. Luís não leciona no 1º ano. É correto afirmar que:",
+   "o": [
+    "Luís leciona no 2º ano.",
+    "Marta leciona no 3º ano.",
+    "Nair leciona no 1º ano.",
+    "Nair leciona no 3º ano.",
+    "Luís leciona no 1º ano."
+   ],
+   "a": 2,
+   "e": "Marta só pode estar no 2º ano. Luís não está no 1º e o 2º é de Marta: Luís está no 3º. Sobra o 1º ano para Nair."
+  }
+ ],
+ "checks": {
+  "c42": {
+   "s": "Pare e responda: qual destes é um princípio da Educação em Direitos Humanos (Res. CNE/CP 1/2012)?",
+   "o": [
+    "laicidade do Estado",
+    "neutralidade política do professor",
+    "confessionalidade do ensino"
+   ],
+   "a": 0,
+   "e": "Os sete princípios: dignidade humana; igualdade de direitos; diferenças e diversidades; laicidade do Estado; democracia na educação; transversalidade, vivência e globalidade; sustentabilidade socioambiental."
+  },
+  "c43": {
+   "s": "Pare e responda: qual é o próximo termo de 2, 5, 10, 17, 26, …?",
+   "o": [
+    "35",
+    "37",
+    "39"
+   ],
+   "a": 1,
+   "e": "As diferenças são +3, +5, +7, +9; a próxima é +11: 26 + 11 = 37. (São os quadrados mais 1: 1+1, 4+1, 9+1, 16+1, 25+1, 36+1.)"
+  }
+ }
+}

@@ -1,0 +1,668 @@
+{
+ "dia": 25,
+ "titulo": "Simulado 1",
+ "passos": [
+  "Preparar o ambiente de prova (10 min)",
+  "Fazer o Simulado 1 com cronômetro (3 h)",
+  "Ler a correção comentada de todas as questões (30 min)",
+  "Classificar os erros e anotar as notas por disciplina (10 min)"
+ ],
+ "flash": [],
+ "quiz": [],
+ "checks": {},
+ "simulado": {
+  "questoes": [
+   {
+    "t": "LP",
+    "s": "De acordo com o texto, a atenção:",
+    "o": [
+     "é um dom inato, que alguns alunos têm e outros não.",
+     "é prejudicada exclusivamente pelo uso de livros e jogos.",
+     "não depende do ambiente em que a criança cresce.",
+     "só pode ser desenvolvida fora da escola.",
+     "pode ser desenvolvida, e a escola tem papel importante nesse aprendizado."
+    ],
+    "a": 4,
+    "e": "O texto contesta a ideia de dom (1º parágrafo) e termina afirmando que o hábito da atenção também se ensina."
+   },
+   {
+    "t": "LP",
+    "s": "No segundo parágrafo, a frase “A diferença não está na tela, mas na intenção de quem a usa e na mediação de quem ensina” indica que:",
+    "o": [
+     "toda tecnologia é prejudicial à aprendizagem.",
+     "as telas devem ser proibidas em qualquer situação escolar.",
+     "o efeito da tecnologia depende do uso que se faz dela e do acompanhamento do professor.",
+     "o professor não tem influência sobre o uso das tecnologias.",
+     "a tecnologia é sempre benéfica, independentemente do uso."
+    ],
+    "a": 2,
+    "e": "O parágrafo relativiza: o mesmo aparelho pode servir para criar ou só para preencher o tempo; o que decide é a intenção e a mediação."
+   },
+   {
+    "t": "LP",
+    "s": "No trecho “retirar o celular do recreio, embora necessário em muitas escolas, não resolve tudo”, a expressão “embora necessário” estabelece relação de:",
+    "o": [
+     "concessão.",
+     "causa.",
+     "conclusão.",
+     "finalidade.",
+     "proporção."
+    ],
+    "a": 0,
+    "e": "“Embora” é conjunção concessiva: admite um fato (a medida é necessária) sem que ele impeça a afirmação principal (não resolve tudo)."
+   },
+   {
+    "t": "LP",
+    "s": "Ao afirmar que, sem alternativas no tempo livre, “a ansiedade simplesmente mudará de lugar”, o texto sugere que:",
+    "o": [
+     "a ansiedade das crianças desaparece quando o celular é retirado.",
+     "o recreio deve ser eliminado da rotina escolar.",
+     "as crianças devem ficar sozinhas durante o recreio.",
+     "sem oferecer outras experiências, a escola apenas desloca o problema, que reaparece de outra forma.",
+     "a ansiedade é causada pelos livros e jogos."
+    ],
+    "a": 3,
+    "e": "A retirada do celular, isolada, não cria o hábito de concentração: por isso o texto pede que a escola ofereça jogos, conversas e livros."
+   },
+   {
+    "t": "LP",
+    "s": "No primeiro parágrafo, o pronome “ela”, em “Hoje se sabe que ela também é aprendida”, retoma:",
+    "o": [
+     "a criança.",
+     "a atenção.",
+     "a escola.",
+     "a troca constante.",
+     "a tecnologia."
+    ],
+    "a": 1,
+    "e": "É coesão referencial por anáfora: o pronome retoma “a atenção”, citada na frase anterior."
+   },
+   {
+    "t": "LP",
+    "s": "Assinale a alternativa em que o acento indicativo de crase está empregado corretamente:",
+    "o": [
+     "Entreguei o relatório à ela ontem.",
+     "Os estudantes foram à pé até o museu.",
+     "Os alunos chegaram à escola às sete horas.",
+     "A diretora referiu-se à professores novos.",
+     "Assistimos à um documentário sobre o tema."
+    ],
+    "a": 2,
+    "e": "Há crase em “à escola” (ir a + a escola) e “às sete horas” (hora determinada). Não há crase antes de pronome pessoal, de palavra masculina ou de artigo indefinido."
+   },
+   {
+    "t": "LP",
+    "s": "Assinale a alternativa que está de acordo com a norma-padrão quanto à concordância verbal:",
+    "o": [
+     "Houveram muitas reuniões no início do ano.",
+     "Fazem três meses que a biblioteca foi reformada.",
+     "Haviam vários alunos no pátio.",
+     "Existe muitas dúvidas sobre a nova regra.",
+     "Faz dois anos que a escola adotou o projeto de leitura."
+    ],
+    "a": 4,
+    "e": "“Fazer” indicando tempo e “haver” com sentido de existir são impessoais e ficam no singular. “Existir” é pessoal e concorda com o sujeito: existem muitas dúvidas."
+   },
+   {
+    "t": "LP",
+    "s": "Assinale a alternativa em que a regência verbal está de acordo com a norma-padrão:",
+    "o": [
+     "Prefiro mais estudar de manhã do que à noite.",
+     "Todos devem obedecer o regulamento da escola.",
+     "Os alunos assistiram ao vídeo sobre primeiros socorros.",
+     "Chegamos na escola antes do sinal.",
+     "Esqueci-me o caderno em casa."
+    ],
+    "a": 2,
+    "e": "Assistir, no sentido de ver, pede a preposição “a”. Prefere-se algo a outra coisa (sem “mais” e sem “do que”); obedece-se a algo; chega-se a um lugar; esquecer-se pede “de”."
+   },
+   {
+    "t": "LP",
+    "s": "Segundo o Manual de Redação da Presidência da República (3ª ed., 2018), são atributos da redação oficial:",
+    "o": [
+     "clareza e precisão, objetividade, concisão, coesão e coerência, impessoalidade, formalidade e padronização e uso da norma-padrão.",
+     "originalidade, linguagem figurada, pessoalidade e informalidade.",
+     "prolixidade, rebuscamento vocabular e uso de jargões técnicos.",
+     "subjetividade, linguagem coloquial e criatividade estilística.",
+     "impessoalidade, uso obrigatório de “Vossa Senhoria” e de “Digníssimo”."
+    ],
+    "a": 0,
+    "e": "São os atributos listados no Manual. “Digníssimo” foi abolido, e a redação oficial evita linguagem figurada, coloquial ou rebuscada."
+   },
+   {
+    "t": "LP",
+    "s": "Em um ofício, ao referir-se ao Prefeito sem se dirigir diretamente a ele, o redator deve escrever:",
+    "o": [
+     "Vossa Excelência, o Prefeito, participará da cerimônia.",
+     "Vossa Excelência, o Prefeito, participareis da cerimônia.",
+     "Sua Excelência, o Prefeito, participareis da cerimônia.",
+     "Sua Excelência, o Prefeito, participará da cerimônia.",
+     "Vós, Excelência, o Prefeito, participará da cerimônia."
+    ],
+    "a": 3,
+    "e": "Usa-se “Vossa” para falar com a autoridade e “Sua” para falar sobre ela. O verbo fica sempre na 3ª pessoa."
+   },
+   {
+    "t": "MAT",
+    "s": "Um kit de material escolar custava R$ 80,00 e foi vendido com desconto de 15%. O preço final do kit foi:",
+    "o": [
+     "R$ 65,00",
+     "R$ 72,00",
+     "R$ 12,00",
+     "R$ 68,00",
+     "R$ 92,00"
+    ],
+    "a": 3,
+    "e": "15% de 80 = 0,15 × 80 = 12. Preço final: 80 − 12 = R$ 68,00. Com acréscimo de 15%, seria R$ 92,00."
+   },
+   {
+    "t": "MAT",
+    "s": "Três impressoras iguais imprimem 600 apostilas em 8 horas. Mantido o mesmo ritmo, quatro dessas impressoras imprimirão 800 apostilas em:",
+    "o": [
+     "6 horas",
+     "8 horas",
+     "10 horas",
+     "12 horas",
+     "16 horas"
+    ],
+    "a": 1,
+    "e": "Cada impressora faz 600 ÷ (3 × 8) = 25 apostilas por hora. Quatro fazem 100 por hora. 800 ÷ 100 = 8 horas."
+   },
+   {
+    "t": "MAT",
+    "s": "Uma escola tem 540 alunos, e a razão entre o número de meninos e o de meninas é 4 para 5. O número de meninas é:",
+    "o": [
+     "240",
+     "300",
+     "270",
+     "216",
+     "324"
+    ],
+    "a": 1,
+    "e": "São 4 + 5 = 9 partes; 540 ÷ 9 = 60 por parte. Meninas: 5 × 60 = 300. Meninos: 240."
+   },
+   {
+    "t": "MAT",
+    "s": "A soma das idades de uma mãe e de sua filha é 48 anos. A idade da mãe é o triplo da idade da filha. A filha tem:",
+    "o": [
+     "12 anos",
+     "16 anos",
+     "36 anos",
+     "24 anos",
+     "9 anos"
+    ],
+    "a": 0,
+    "e": "Filha = x; mãe = 3x. x + 3x = 48, logo 4x = 48 e x = 12. A mãe tem 36 anos."
+   },
+   {
+    "t": "MAT",
+    "s": "Um aluno tirou 6, 7 e 8 nas três primeiras avaliações. Para terminar com média aritmética 7,5 nas quatro avaliações, ele precisa tirar na quarta:",
+    "o": [
+     "8",
+     "7,5",
+     "10",
+     "8,5",
+     "9"
+    ],
+    "a": 4,
+    "e": "Média 7,5 em 4 notas exige soma 30. Já tem 6 + 7 + 8 = 21. Falta 30 − 21 = 9."
+   },
+   {
+    "t": "MAT",
+    "s": "O piso de uma sala retangular de 6 m por 8 m será coberto com placas quadradas de 50 cm de lado. O número mínimo de placas necessárias é:",
+    "o": [
+     "96",
+     "48",
+     "384",
+     "112",
+     "192"
+    ],
+    "a": 4,
+    "e": "Área da sala: 6 × 8 = 48 m². Cada placa: 0,5 × 0,5 = 0,25 m². 48 ÷ 0,25 = 192 placas."
+   },
+   {
+    "t": "MAT",
+    "s": "A negação da proposição “Se o aluno estuda, então ele é aprovado” é:",
+    "o": [
+     "Se o aluno não estuda, então ele não é aprovado.",
+     "O aluno estuda e não é aprovado.",
+     "O aluno não estuda e é aprovado.",
+     "Se o aluno é aprovado, então ele estuda.",
+     "O aluno não estuda ou não é aprovado."
+    ],
+    "a": 1,
+    "e": "A condicional só é falsa quando o antecedente é verdadeiro e o consequente é falso: p e não q."
+   },
+   {
+    "t": "MAT",
+    "s": "A proposição “Se chove, então a quadra fica molhada” é equivalente a:",
+    "o": [
+     "Se a quadra fica molhada, então chove.",
+     "Se a quadra não fica molhada, então não chove.",
+     "Se não chove, então a quadra não fica molhada.",
+     "Chove e a quadra não fica molhada.",
+     "Chove e a quadra fica molhada."
+    ],
+    "a": 1,
+    "e": "Equivalência pela contrapositiva: “se p, então q” equivale a “se não q, então não p”."
+   },
+   {
+    "t": "MAT",
+    "s": "Considere as afirmações: “Todos os monitores são alunos do 9º ano” e “Nenhum aluno do 9º ano usa uniforme azul”. Com base nelas, é correto concluir que:",
+    "o": [
+     "nenhum monitor usa uniforme azul.",
+     "todos os alunos do 9º ano são monitores.",
+     "algum monitor usa uniforme azul.",
+     "todos os que usam uniforme azul são monitores.",
+     "nenhum aluno do 9º ano é monitor."
+    ],
+    "a": 0,
+    "e": "O conjunto dos monitores está dentro do 9º ano, que não tem intersecção com quem usa uniforme azul. Logo, nenhum monitor usa uniforme azul."
+   },
+   {
+    "t": "MAT",
+    "s": "Sabendo que a proposição p é verdadeira e que a proposição q é falsa, é verdadeira a proposição:",
+    "o": [
+     "p ∧ q",
+     "q → p",
+     "p → q",
+     "p ↔ q",
+     "¬p ∨ q"
+    ],
+    "a": 1,
+    "e": "q → p é F → V, que é verdadeira. p ∧ q é falsa; p → q é V → F, falsa; p ↔ q é falsa (valores diferentes); ¬p ∨ q é F ∨ F, falsa."
+   },
+   {
+    "t": "INFO",
+    "s": "No Microsoft PowerPoint, a tecla de atalho que inicia a apresentação de slides a partir do primeiro slide é:",
+    "o": [
+     "Shift + F5",
+     "Ctrl + M",
+     "F5",
+     "Ctrl + S",
+     "F7"
+    ],
+    "a": 2,
+    "e": "F5 começa do primeiro slide; Shift + F5, do slide atual. Ctrl + M insere um novo slide."
+   },
+   {
+    "t": "INFO",
+    "s": "No PowerPoint, o efeito visual que ocorre na passagem de um slide para o seguinte durante a apresentação é configurado na guia:",
+    "o": [
+     "Transições.",
+     "Animações.",
+     "Exibir.",
+     "Revisão.",
+     "Design."
+    ],
+    "a": 0,
+    "e": "Transição é o efeito entre slides. Animação é o efeito aplicado a um objeto dentro do slide."
+   },
+   {
+    "t": "INFO",
+    "s": "Em um programa de correio eletrônico, os destinatários incluídos no campo Cco:",
+    "o": [
+     "não recebem a mensagem, apenas uma notificação.",
+     "têm seus endereços exibidos a todos os destinatários.",
+     "recebem apenas os anexos, sem o texto.",
+     "só recebem a mensagem se responderem ao remetente.",
+     "recebem a mensagem, mas seus endereços não são exibidos aos demais destinatários."
+    ],
+    "a": 4,
+    "e": "Cco é a cópia oculta. Em Cc, a cópia é visível para todos."
+   },
+   {
+    "t": "INFO",
+    "s": "Sobre a navegação na internet, é correto afirmar que:",
+    "o": [
+     "o protocolo HTTPS garante que o conteúdo do site é verdadeiro.",
+     "o endereço de uma página na internet é chamado de anexo.",
+     "a busca com aspas exclui o termo pesquisado dos resultados.",
+     "o protocolo HTTPS indica que a comunicação entre o navegador e o site é criptografada.",
+     "o atalho Ctrl + P salva a página nos favoritos."
+    ],
+    "a": 3,
+    "e": "HTTPS protege a conexão (cadeado), mas não garante a veracidade do conteúdo. O endereço é a URL; aspas buscam a frase exata; Ctrl + P imprime."
+   },
+   {
+    "t": "INFO",
+    "s": "Em uma planilha do Excel, a célula B2 contém o valor 5,5 e a célula C2 contém a fórmula =SE(B2>=6;\"Aprovado\";\"Recuperação\"). O resultado exibido em C2 é:",
+    "o": [
+     "Recuperação",
+     "Aprovado",
+     "5,5",
+     "VERDADEIRO",
+     "#VALOR!"
+    ],
+    "a": 0,
+    "e": "A condição 5,5 >= 6 é falsa; a função SE retorna o terceiro argumento: “Recuperação”."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo a Lei nº 15.100/2025, a utilização de aparelhos eletrônicos portáteis pessoais em sala de aula é permitida:",
+    "o": [
+     "livremente, a partir do ensino médio.",
+     "sempre que o estudante tiver autorização escrita da família.",
+     "para fins estritamente pedagógicos, conforme orientação dos profissionais de educação.",
+     "somente nas escolas privadas.",
+     "em nenhuma hipótese."
+    ],
+    "a": 2,
+    "e": "Art. 2º, §1º: uso pedagógico orientado. Há ainda as exceções de perigo, necessidade ou força maior e de acessibilidade, inclusão e saúde."
+   },
+   {
+    "t": "CE",
+    "s": "A Lei nº 15.100/2025 prevê que as redes e os estabelecimentos de ensino elaborem estratégias para tratar do sofrimento psíquico e da saúde mental dos estudantes, incluindo:",
+    "o": [
+     "a suspensão de alunos que usarem o celular.",
+     "a instalação de bloqueadores de sinal em todas as salas.",
+     "a transferência compulsória do estudante para outra escola.",
+     "a comunicação obrigatória de todo uso indevido à polícia.",
+     "treinamentos periódicos das equipes e espaços de escuta e acolhimento, inclusive para quem sofre com o uso excessivo de telas e a nomofobia."
+    ],
+    "a": 4,
+    "e": "É o conteúdo do art. 4º. A lei tem caráter protetivo e preventivo, não punitivo."
+   },
+   {
+    "t": "CE",
+    "s": "O guia Crianças, adolescentes e telas, publicado pelo governo federal em 2024, recomenda que:",
+    "o": [
+     "crianças tenham smartphone próprio a partir dos 6 anos, com controle parental.",
+     "adolescentes de 12 a 17 anos usem redes sociais sem acompanhamento.",
+     "crianças não tenham smartphone próprio antes dos 12 anos.",
+     "o acesso às telas seja usado como recompensa por bom comportamento.",
+     "os pais compartilhem com frequência fotos dos filhos nas redes."
+    ],
+    "a": 2,
+    "e": "O guia desaconselha smartphone próprio antes dos 12 anos, pede acompanhamento dos 12 aos 17, desaconselha usar a tela como moeda de troca e alerta para o sharenting."
+   },
+   {
+    "t": "CE",
+    "s": "Para José Manuel Moran, em A educação que desejamos, são bases de uma educação inovadora, exceto:",
+    "o": [
+     "o conhecimento integrador e inovador.",
+     "o desenvolvimento da autoestima e do autoconhecimento.",
+     "a formação de alunos empreendedores.",
+     "a formação de alunos cidadãos.",
+     "a padronização das atividades e do ritmo de aprendizagem de todos os alunos."
+    ],
+    "a": 4,
+    "e": "Moran defende aprendizagem flexível e personalizada, o oposto da padronização."
+   },
+   {
+    "t": "CE",
+    "s": "O guia Educação digital e midiática: como elaborar e implementar o currículo nas escolas, lançado pelo MEC em 2025, compreende a educação digital e midiática como:",
+    "o": [
+     "um curso técnico de programação destinado ao ensino médio.",
+     "um conteúdo restrito às aulas de Informática.",
+     "uma atividade extracurricular facultativa.",
+     "uma área interdisciplinar que articula saberes sobre tecnologia e sobre mídia, voltada à formação para a cidadania digital.",
+     "a substituição dos livros didáticos por plataformas digitais."
+    ],
+    "a": 3,
+    "e": "O guia trata o tema como área interdisciplinar, com uso crítico, ético, seguro e criativo das tecnologias, articulado à BNCC e à BNCC Computação."
+   },
+   {
+    "t": "CE",
+    "s": "Em Pedagogia da Autonomia, Paulo Freire afirma que ensinar exige reconhecer que a educação é ideológica e que ela é uma forma de intervenção no mundo. Com base nessas ideias, é correto concluir que, para o autor:",
+    "o": [
+     "a prática educativa não é neutra, e o professor não pode se omitir diante da realidade.",
+     "o professor deve manter neutralidade absoluta em sala de aula.",
+     "a escola deve limitar-se a transmitir conteúdos, sem relação com a realidade.",
+     "a ideologia deve ser eliminada do currículo pela técnica.",
+     "a educação não tem relação com a transformação social."
+    ],
+    "a": 0,
+    "e": "Para Freire, a educação é política e ideológica; por isso exige posicionamento ético do educador."
+   },
+   {
+    "t": "CE",
+    "s": "Em Pedagogia da Autonomia, o saber “ensinar exige respeito aos saberes dos educandos” significa que o professor deve:",
+    "o": [
+     "substituir os conteúdos escolares pelos saberes trazidos pelos alunos.",
+     "desconsiderar o que o aluno sabe para evitar erros.",
+     "aceitar todos os saberes populares sem problematizá-los.",
+     "discutir com os alunos a razão de ser desses saberes e relacioná-los aos conteúdos ensinados.",
+     "ensinar apenas o que os alunos já conhecem."
+    ],
+    "a": 3,
+    "e": "Freire propõe aproveitar a experiência dos alunos (por exemplo, a poluição do bairro) para discutir os conteúdos, sem abrir mão do rigor."
+   },
+   {
+    "t": "CE",
+    "s": "Na pedagogia histórico-crítica, a sequência correta dos momentos do método proposto por Saviani é:",
+    "o": [
+     "problematização, prática social, catarse, instrumentalização e avaliação.",
+     "preparação, apresentação, associação, generalização e aplicação.",
+     "prática social inicial, problematização, instrumentalização, catarse e prática social final.",
+     "instrumentalização, catarse, problematização, prática social e síntese.",
+     "atividade, experiência, problema, hipótese e verificação."
+    ],
+    "a": 2,
+    "e": "A sequência de preparação a aplicação lembra os passos formais de Herbart; a de atividade a verificação lembra Dewey. Saviani parte da prática social e a ela retorna."
+   },
+   {
+    "t": "CE",
+    "s": "Em A escola e o conhecimento, Mário Sérgio Cortella entende que o conhecimento:",
+    "o": [
+     "é uma verdade pronta, que apenas espera ser descoberta.",
+     "é neutro e independente da sociedade em que é produzido.",
+     "é uma construção histórica e coletiva, não neutra, marcada por relações de poder.",
+     "deve ser transmitido sem relação com o prazer de aprender.",
+     "é produzido exclusivamente por cientistas, sem relação com a escola."
+    ],
+    "a": 2,
+    "e": "Cortella propõe desmitificar a ciência, recusar a ideia de verdade como simples descoberta e recuperar o prazer de aprender."
+   },
+   {
+    "t": "CE",
+    "s": "Em Filosofia da Educação, Cipriano Luckesi apresenta três tendências de compreensão do sentido da educação na sociedade. A tendência que considera a educação uma instância que apenas reproduz a sociedade, a serviço da manutenção das relações existentes, corresponde à educação como:",
+    "o": [
+     "redenção da sociedade.",
+     "transformação da sociedade.",
+     "mediação crítica.",
+     "reprodução da sociedade.",
+     "autonomia plena."
+    ],
+    "a": 3,
+    "e": "As três tendências são redenção, reprodução e transformação. Luckesi defende a educação como meio de transformação."
+   },
+   {
+    "t": "CE",
+    "s": "Para Vygotsky, a distância entre o nível de desenvolvimento real, determinado pela resolução independente de problemas, e o nível de desenvolvimento potencial, alcançado com a ajuda de um adulto ou de um colega mais experiente, é chamada de:",
+    "o": [
+     "equilibração majorante.",
+     "estágio operatório concreto.",
+     "personalismo.",
+     "zona de desenvolvimento proximal.",
+     "assimilação."
+    ],
+    "a": 3,
+    "e": "A ZDP mostra onde o ensino deve atuar. Equilibração e assimilação são conceitos de Piaget; personalismo é estágio de Wallon."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo Henri Wallon, o estágio do personalismo, que ocorre aproximadamente entre os 3 e os 6 anos, caracteriza-se:",
+    "o": [
+     "pelo raciocínio abstrato e hipotético-dedutivo.",
+     "pela predominância das reações reflexas do recém-nascido.",
+     "pela formação da personalidade e pela construção da consciência de si, com predominância da afetividade.",
+     "pela organização do pensamento em categorias, com predominância da cognição.",
+     "pela ausência de conflitos e crises."
+    ],
+    "a": 2,
+    "e": "No personalismo predomina a afetividade. O pensamento categorial é do estágio seguinte (6 a 11 anos), com predominância da cognição."
+   },
+   {
+    "t": "CE",
+    "s": "Na teoria de Piaget, o processo pelo qual o sujeito modifica seus esquemas para dar conta de um objeto ou situação nova é chamado de:",
+    "o": [
+     "assimilação.",
+     "mediação semiótica.",
+     "catarse.",
+     "acomodação.",
+     "zona de desenvolvimento proximal."
+    ],
+    "a": 3,
+    "e": "Na assimilação, o sujeito incorpora o novo aos esquemas que já tem; na acomodação, modifica os esquemas. A equilibração regula os dois processos."
+   },
+   {
+    "t": "CE",
+    "s": "Uma diretora organiza a escola assim: as decisões são discutidas e tomadas coletivamente no conselho e nas reuniões de equipe; depois, cada membro assume sua parte no trabalho, e há acompanhamento e avaliação. Segundo Libâneo, Oliveira e Toschi, essa organização corresponde à concepção:",
+    "o": [
+     "técnico-científica.",
+     "autogestionária.",
+     "interpretativa.",
+     "democrático-participativa.",
+     "burocrática."
+    ],
+    "a": 3,
+    "e": "Participação nas decisões combinada com direção, responsabilidades e avaliação é a marca da democrático-participativa."
+   },
+   {
+    "t": "CE",
+    "s": "De acordo com a LDB, os sistemas de ensino assegurarão às unidades escolares públicas de educação básica que os integram:",
+    "o": [
+     "autonomia plena e imediata, inclusive para contratar professores.",
+     "progressivos graus de autonomia pedagógica, administrativa e de gestão financeira.",
+     "independência total em relação às normas do sistema de ensino.",
+     "autonomia apenas pedagógica, vedada a gestão financeira.",
+     "a obrigação de seguir um único projeto pedagógico nacional."
+    ],
+    "a": 1,
+    "e": "É o art. 15 da LDB: a autonomia é progressiva, observadas as normas gerais de direito financeiro público."
+   },
+   {
+    "t": "CE",
+    "s": "Um aluno se queima com água quente na cozinha experimental da escola. Segundo o guia de primeiros socorros do MMFDH, a conduta adequada é:",
+    "o": [
+     "aplicar pasta de dente ou manteiga para aliviar a dor.",
+     "resfriar a área o mais rápido possível, retirar anéis e pulseiras e cobrir com curativo, sem aplicar nenhum produto.",
+     "estourar as bolhas para evitar infecção.",
+     "cobrir a área com algodão seco e apertado.",
+     "esperar a dor passar antes de qualquer cuidado."
+    ],
+    "a": 1,
+    "e": "O guia orienta não aplicar produtos e não estourar bolhas. Queimaduras no rosto, mãos ou genitais, extensas ou por choque elétrico devem ir ao hospital."
+   },
+   {
+    "t": "CE",
+    "s": "Uma criança encosta em um fio desencapado e fica presa à corrente elétrica. Segundo o guia de primeiros socorros do MMFDH, a primeira providência é:",
+    "o": [
+     "puxar a criança imediatamente pelas mãos.",
+     "interromper a corrente elétrica antes de tocar na vítima ou, se não for possível, afastá-la com material isolante, como um cabo de vassoura.",
+     "jogar água sobre a criança.",
+     "aguardar a chegada do socorro sem nenhuma ação.",
+     "aplicar compressões abdominais."
+    ],
+    "a": 1,
+    "e": "Tocar a vítima ligada à corrente coloca o socorrista em risco. Depois, verifica-se a respiração e aciona-se o 193 ou o 192."
+   },
+   {
+    "t": "CE",
+    "s": "Durante a aula de Educação Física, um aluno começa a sangrar pelo nariz. Segundo o guia de primeiros socorros do MMFDH, deve-se:",
+    "o": [
+     "inclinar a cabeça do aluno para trás até o sangramento parar.",
+     "pedir que o aluno assoe o nariz com força para liberar os coágulos.",
+     "deitar o aluno de barriga para cima e oferecer água.",
+     "introduzir algodão seco profundamente na narina.",
+     "manter a cabeça do aluno reta e comprimir a narina com os dedos, orientando-o a não assoar o nariz."
+    ],
+    "a": 4,
+    "e": "O guia orienta cabeça reta, compressão da narina e não assoar. Inclinar a cabeça para trás faz o sangue escorrer para a garganta."
+   },
+   {
+    "t": "CE",
+    "s": "A Lei nº 13.722/2018, conhecida como Lei Lucas, determina que:",
+    "o": [
+     "os estabelecimentos de ensino afixem, em local visível, a certificação da capacitação em primeiros socorros, com o nome dos profissionais capacitados.",
+     "apenas os diretores sejam capacitados em primeiros socorros.",
+     "a capacitação ocorra a cada cinco anos.",
+     "as escolas públicas fiquem dispensadas da capacitação.",
+     "a capacitação seja oferecida pelos próprios professores, sem entidade especializada."
+    ],
+    "a": 0,
+    "e": "Art. 3º. A capacitação é anual, atinge professores e funcionários e, nas públicas, é feita por entidades especializadas em urgência e emergência."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo o art. 56 do ECA, os dirigentes de estabelecimentos de ensino fundamental comunicarão ao Conselho Tutelar os casos de:",
+    "o": [
+     "qualquer falta isolada do aluno.",
+     "notas abaixo da média em uma avaliação.",
+     "indisciplina leve em sala de aula.",
+     "atraso no pagamento de taxas escolares.",
+     "reiteração de faltas injustificadas e de evasão escolar, esgotados os recursos escolares."
+    ],
+    "a": 4,
+    "e": "Além das faltas reiteradas, o art. 56 inclui maus-tratos, elevados níveis de repetência e casos de negligência, abuso ou abandono."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo a Lei nº 13.185/2015, caracteriza-se a intimidação sistemática (bullying) quando há:",
+    "o": [
+     "ato de violência física ou psicológica, intencional e repetitivo, sem motivação evidente, em uma relação de desequilíbrio de poder.",
+     "um único desentendimento entre dois colegas.",
+     "uma discussão eventual entre professor e aluno.",
+     "a aplicação de nota baixa a um aluno.",
+     "brincadeiras consentidas entre amigos."
+    ],
+    "a": 0,
+    "e": "A lei exige intenção, repetição e desequilíbrio de poder. Episódio isolado não é bullying."
+   },
+   {
+    "t": "CE",
+    "s": "O Plano Nacional de Educação aprovado pela Lei nº 15.388/2026 estabelece como referência para a alfabetização das crianças:",
+    "o": [
+     "o final do 3º ano do ensino fundamental.",
+     "o final da pré-escola.",
+     "o final do 5º ano do ensino fundamental.",
+     "os 10 anos de idade.",
+     "o final do 2º ano do ensino fundamental."
+    ],
+    "a": 4,
+    "e": "O novo PNE fixa a alfabetização ao fim do 2º ano do EF, em sintonia com a BNCC. O plano anterior falava no 3º ano."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo a Resolução CNE/CEB nº 7/2025, considera-se educação em tempo integral a jornada escolar de, no mínimo:",
+    "o": [
+     "7 horas diárias ou 35 horas semanais.",
+     "5 horas diárias.",
+     "6 horas diárias ou 30 horas semanais.",
+     "8 horas diárias, apenas no ensino médio.",
+     "4 horas diárias com atividades a distância."
+    ],
+    "a": 0,
+    "e": "A resolução também exige currículo integrado, sem divisão entre turno e contraturno."
+   },
+   {
+    "t": "CE",
+    "s": "Conforme o art. 26-A da LDB, o estudo da história e cultura afro-brasileira e indígena:",
+    "o": [
+     "é facultativo nas escolas privadas.",
+     "deve ser ministrado exclusivamente na disciplina de História.",
+     "é obrigatório nos estabelecimentos de ensino fundamental e médio, públicos e privados, e deve ser ministrado no âmbito de todo o currículo escolar.",
+     "restringe-se às comemorações do dia 20 de novembro.",
+     "aplica-se somente ao ensino médio."
+    ],
+    "a": 2,
+    "e": "O conteúdo atravessa todo o currículo, em especial Arte, Literatura e História brasileiras (Leis 10.639/2003 e 11.645/2008)."
+   },
+   {
+    "t": "CE",
+    "s": "Segundo a Resolução CNE/CP nº 1/2012, a inserção dos conhecimentos de Educação em Direitos Humanos na organização dos currículos pode ocorrer:",
+    "o": [
+     "apenas por meio de uma nova disciplina obrigatória.",
+     "de forma transversal, como conteúdo específico de uma disciplina já existente ou de maneira mista, combinando transversalidade e disciplinaridade.",
+     "somente em atividades extracurriculares no contraturno.",
+     "exclusivamente no ensino superior.",
+     "apenas nas datas comemorativas do calendário escolar."
+    ],
+    "a": 1,
+    "e": "São as três formas do art. 7º. A EDH tem sete princípios, entre eles a laicidade do Estado."
+   }
+  ],
+  "texto": "<div class=\"texto\"><h4>A atenção que se aprende</h4><p>Durante muito tempo, acreditou-se que a atenção era um dom: alguns alunos a teriam, outros não. Hoje se sabe que ela também é aprendida e que depende, em boa parte, do ambiente em que a criança cresce. Quem passa o dia alternando entre vídeos curtos, notificações e jogos treina o cérebro para a troca constante, e não para a permanência.</p><p>Isso não significa que a tecnologia seja inimiga da escola. Um mesmo aparelho pode servir para pesquisar, criar e conversar com outras realidades, ou apenas para preencher cada minuto vazio. A diferença não está na tela, mas na intenção de quem a usa e na mediação de quem ensina.</p><p>Por isso, retirar o celular do recreio, embora necessário em muitas escolas, não resolve tudo. Se o tempo livre for devolvido às crianças sem jogos, conversas e livros ao alcance da mão, a ansiedade simplesmente mudará de lugar. A escola precisa oferecer aquilo que a tela promete e raramente entrega: a experiência de concentrar-se em algo e sentir prazer nisso.</p><p>Ler um livro inteiro, terminar uma maquete, ouvir até o fim a história de um colega: são pequenos exercícios de atenção que, repetidos, viram hábito. E hábito, como se sabe, também se ensina.</p><p class=\"src\">Texto escrito para este curso. Use-o nas questões 1 a 5.</p></div>"
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "dia": 30,
+ "titulo": "Revisão final",
+ "passos": [
+  "Comparar as notas dos três simulados e ler a correção do Simulado 3",
+  "Ler as 30 frases que mais valem ponto",
+  "Revisar os flashcards finais",
+  "Fazer a última rodada de 10 questões",
+  "Montar o plano até a prova",
+  "Ler as regras do edital para o dia da prova"
+ ],
+ "flash": [
+  [
+   "Quanto vale cada questão e qual a nota mínima?",
+   "2 pontos cada; habilitado com 50 pontos (25 acertos)."
+  ],
+  [
+   "Títulos: quantos e quanto valem?",
+   "Um só, o de maior valor: especialização 2; mestrado 3,5; doutorado 5 (na área de atuação)."
+  ],
+  [
+   "Desempate depois de idade, títulos e nota total.",
+   "Maior nota em Conhecimentos Específicos."
+  ],
+  [
+   "Portões.",
+   "Abrem 1 hora antes; atraso exclui, sem tolerância."
+  ],
+  [
+   "Documento aceito.",
+   "Original, físico, com foto. Digital e cópia autenticada não valem."
+  ],
+  [
+   "Caneta.",
+   "Esferográfica azul ou preta, preferencialmente azul."
+  ],
+  [
+   "Relógio e celular.",
+   "Nenhum relógio. Celular desligado na embalagem lacrada, embaixo da carteira."
+  ],
+  [
+   "Questão com duas marcas ou rasura.",
+   "Não é computada. A folha de respostas não é substituída."
+  ],
+  [
+   "Levar o caderno de questões.",
+   "Só depois de 2 horas do início da prova."
+  ],
+  [
+   "Recurso contra o gabarito.",
+   "2 dias úteis, só pela internet, na Área do Candidato."
+  ],
+  [
+   "As três palavras que a banca mais troca na lei.",
+   "Exclusivamente × preferencialmente × prioritariamente (e “progressivos”)."
+  ],
+  [
+   "Ordem e tempo sugeridos na prova.",
+   "LP 35 min, MAT 40, INFO 15, CE 70; 20 min para passar para a folha."
+  ]
+ ],
+ "quiz": [
+  {
+   "s": "Segundo a BNCC, são campos de experiências da educação infantil, entre outros:",
+   "o": [
+    "“O eu, o outro e o nós” e “Escuta, fala, pensamento e imaginação”.",
+    "“Linguagens” e “Ciências da Natureza”.",
+    "“Números” e “Grandezas e medidas”.",
+    "“Leitura/escuta” e “Produção de textos”.",
+    "“Conviver” e “Brincar”."
+   ],
+   "a": 0,
+   "e": "São cinco campos: o eu, o outro e o nós; corpo, gestos e movimentos; traços, sons, cores e formas; escuta, fala, pensamento e imaginação; espaços, tempos, quantidades, relações e transformações. Conviver e brincar são direitos de aprendizagem."
+  },
+  {
+   "s": "Na BNCC, o componente Arte considera seis dimensões do conhecimento:",
+   "o": [
+    "artes visuais, dança, música, teatro, artes integradas e cinema.",
+    "leitura, escrita, oralidade, análise, produção e escuta.",
+    "criação, crítica, estesia, expressão, fruição e reflexão.",
+    "observação, associação, expressão, criação, crítica e fruição.",
+    "conviver, brincar, participar, explorar, expressar e conhecer-se."
+   ],
+   "a": 2,
+   "e": "As linguagens da Arte são artes visuais, dança, música e teatro, reunidas também em artes integradas; as dimensões são as seis da alternativa correta."
+  },
+  {
+   "s": "Para David Ausubel, os conhecimentos prévios relevantes da estrutura cognitiva do aluno, nos quais a nova informação se ancora para que haja aprendizagem significativa, são chamados de:",
+   "o": [
+    "organizadores prévios.",
+    "subsunçores.",
+    "reforços positivos.",
+    "esquemas de assimilação.",
+    "zonas de desenvolvimento proximal."
+   ],
+   "a": 1,
+   "e": "Organizadores prévios são materiais introdutórios que preparam essa ancoragem. Reforço é Skinner; assimilação é Piaget; ZDP é Vygotsky."
+  },
+  {
+   "s": "O método dos centros de interesse, citado por Zabala e Arnau entre os métodos para o ensino de competências, foi proposto por Decroly e se organiza nas fases de:",
+   "o": [
+    "problematização, instrumentalização e catarse.",
+    "acolhimento, diagnóstico e decisão.",
+    "preparação, apresentação e aplicação.",
+    "criação, fruição e reflexão.",
+    "observação, associação e expressão."
+   ],
+   "a": 4,
+   "e": "Problematização, instrumentalização e catarse são momentos de Saviani; acolher, diagnosticar e decidir, de Luckesi."
+  },
+  {
+   "s": "Segundo o ECA, a situação de cada criança ou adolescente em programa de acolhimento familiar ou institucional deve ser reavaliada e sua permanência no programa não deve se prolongar, salvo necessidade fundamentada, respectivamente:",
+   "o": [
+    "a cada 6 meses e por mais de 2 anos.",
+    "a cada ano e por mais de 3 anos.",
+    "a cada mês e por mais de 6 meses.",
+    "no máximo a cada 3 meses e por mais de 18 meses.",
+    "a cada 3 meses e por mais de 12 meses."
+   ],
+   "a": 3,
+   "e": "Reavaliação no máximo a cada 3 meses; permanência máxima de 18 meses, salvo necessidade comprovada e fundamentada."
+  },
+  {
+   "s": "Segundo o protocolo do MEC (2025) para o enfrentamento do bullying, a atuação junto ao estudante autor das agressões deve envolver:",
+   "o": [
+    "limites firmes e reflexão sobre a conduta, sem exposição pública.",
+    "exposição do caso à turma, para servir de exemplo.",
+    "transferência imediata para outra escola.",
+    "suspensão automática por 30 dias.",
+    "comunicação exclusiva à polícia, sem participação da escola."
+   ],
+   "a": 0,
+   "e": "O documento trata o bullying como fenômeno relacional: a intervenção responsabiliza sem humilhar e busca mudança de comportamento."
+  },
+  {
+   "s": "A Resolução CNE/CP nº 1/2004, que institui as Diretrizes Curriculares Nacionais para a Educação das Relações Étnico-Raciais, dirige-se em especial:",
+   "o": [
+    "exclusivamente às escolas quilombolas.",
+    "apenas às escolas privadas de educação infantil.",
+    "aos conselhos tutelares.",
+    "somente às universidades federais, nos cursos de História.",
+    "às instituições que desenvolvem programas de formação inicial e continuada de professores."
+   ],
+   "a": 4,
+   "e": "Ela orienta a educação básica e, em especial, as instituições de formação de professores."
+  },
+  {
+   "s": "Para Libâneo, em Didática, a avaliação escolar cumpre as funções:",
+   "o": [
+    "classificatória, seletiva e excludente.",
+    "pedagógico-didática, diagnóstica e de controle.",
+    "somativa, punitiva e comparativa.",
+    "administrativa, burocrática e legal.",
+    "acolhedora, diagnóstica e decisória, apenas."
+   ],
+   "a": 1,
+   "e": "Classificatória, seletiva e excludente descrevem o exame criticado por Luckesi."
+  },
+  {
+   "s": "No Fundeb, conforme a Emenda Constitucional nº 108/2020, a complementação da União na modalidade VAAT tem uma parcela vinculada:",
+   "o": [
+    "ao ensino superior, que deve receber 50% desses recursos.",
+    "ao transporte escolar, que recebe 70%.",
+    "à alimentação escolar, que recebe 25%.",
+    "à educação infantil, que deve receber 50% desses recursos.",
+    "ao ensino médio, que recebe 100%."
+   ],
+   "a": 3,
+   "e": "Metade da complementação VAAT vai para a educação infantil. A VAAR (2,5 pontos) está ligada à melhoria de gestão e resultados."
+  },
+  {
+   "s": "Segundo a Lei nº 15.388/2026, após a publicação do novo PNE, os Municípios devem elaborar ou adequar seus planos de educação no prazo de:",
+   "o": [
+    "12 meses.",
+    "6 meses.",
+    "15 meses.",
+    "24 meses.",
+    "10 anos."
+   ],
+   "a": 2,
+   "e": "Estados e DF têm 12 meses; Municípios, 15 meses."
+  }
+ ],
+ "checks": {
+  "c54": {
+   "s": "Pare e responda: quem acerta 26 das 50 questões na prova objetiva",
+   "o": [
+    "é eliminado, pois a nota mínima é 35 acertos",
+    "é habilitado, com 52 pontos",
+    "é eliminado, pois a nota mínima é 30 acertos"
+   ],
+   "a": 1,
+   "e": "Cada questão vale 2 pontos: 26 × 2 = 52. É habilitado quem faz 50 pontos ou mais (25 acertos). A meta de 35 do curso é para classificar bem, não para habilitar."
+  },
+  "c55": {
+   "s": "Pare e responda: segundo o edital, durante a prova o candidato pode usar",
+   "o": [
+    "um relógio analógico simples",
+    "nenhum tipo de relógio",
+    "um relógio digital sem internet"
+   ],
+   "a": 1,
+   "e": "O edital exclui quem estiver usando qualquer espécie de relógio. O tempo é acompanhado pelo cartaz da sala ou pelo fiscal."
+  }
+ }
+}
